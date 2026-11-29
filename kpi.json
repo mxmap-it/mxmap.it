@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-11-28T13:47:07Z",
+  "generated_at": "2026-11-29T14:24:14Z",
   "run_id": null,
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
     "n_entities": 22934,
-    "n_with_mx": 22317,
-    "coverage_pct": 94.33
+    "n_with_mx": 22313,
+    "coverage_pct": 94.31
   },
   "indices": {
     "isd": 53.42,
     "cloud_act_pct": 46.0,
-    "n_classified": 21633
+    "n_classified": 21629
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 9953,
+      "count": 9951,
       "pct": 43.4,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -25,12 +25,12 @@
       "label": "Europeo (non italiano)"
     },
     "it": {
-      "count": 11556,
+      "count": 11554,
       "pct": 50.4,
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1301,
+      "count": 1305,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -38,7 +38,7 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9785,
+      "count": 9783,
       "pct": 42.7,
       "sovereignty": "it"
     },
@@ -50,13 +50,13 @@
     },
     {
       "name": "Microsoft 365",
-      "count": 3756,
+      "count": 3754,
       "pct": 16.4,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Sconosciuto",
-      "count": 1301,
+      "count": 1305,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
@@ -101,7 +101,7 @@
     {
       "cluster": "Enti territoriali",
       "n_entities": 8006,
-      "usa_pct": 18.7,
+      "usa_pct": 18.6,
       "dominant_provider": "Provider Italiano"
     },
     {
@@ -184,7 +184,7 @@
     }
   ],
   "confidence": {
-    "mean": 0.8089,
-    "high_pct": 88.2
+    "mean": 0.8088,
+    "high_pct": 88.1
   }
 }

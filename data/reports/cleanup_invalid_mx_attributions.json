@@ -1,5 +1,5 @@
 {
-  "n_purged": 501,
+  "n_purged": 503,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -1020,7 +1020,7 @@
       "seed_domain": "ordineveterinaripordenone.org",
       "claimed_domain": "comune.pordenone.it",
       "reject_reason": "unrelated",
-      "old_mx": "mx-01-eu-central-1.prod.hydra.sophos.com",
+      "old_mx": "ms78257242.msv1.invalid",
       "old_provider": "unknown",
       "old_reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
     },
@@ -1045,6 +1045,17 @@
       "old_mx": "smtp1.invallee.it",
       "old_provider": "microsoft",
       "old_reason": "MX is invallee gateway; SPF+DKIM confirm microsoft"
+    },
+    {
+      "id": "IT-C3-aeci",
+      "name": "Aero Club d'Italia",
+      "codice_ipa": "aeci",
+      "seed_domain": "aeci.it",
+      "claimed_domain": "comune.roma.it",
+      "reject_reason": "unrelated",
+      "old_mx": "comune-roma-it.mail.protection.outlook.com",
+      "old_provider": "microsoft",
+      "old_reason": "MX record (comune-roma-it.mail.protection.outlook.com) matches Microsoft"
     },
     {
       "id": "IT-C3-anlpa",
@@ -1782,6 +1793,17 @@
       "old_mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
       "old_provider": "unknown",
       "old_reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+    },
+    {
+      "id": "IT-CONS-cea",
+      "name": "C.E.A. Centro di Educazione Ambientale Delle Serre Salentine",
+      "codice_ipa": "cea",
+      "seed_domain": "ceaserresalentine.it",
+      "claimed_domain": "poggiardo.com",
+      "reject_reason": "unrelated",
+      "old_mx": "mx1.hostinger.com",
+      "old_provider": "independent",
+      "old_reason": "MX (mx1.hostinger.com, mx2.hostinger.com) is self-hosted"
     },
     {
       "id": "IT-CONS-ciptp",
