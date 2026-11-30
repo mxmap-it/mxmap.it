@@ -127169,7 +127169,9 @@
     "district": null,
     "domain": "odcecvelletri.it",
     "osm_relation_id": null,
-    "domain_fallbacks": [],
+    "domain_fallbacks": [
+      "pec.odcecvelletri.it"
+    ],
     "ipa_codice_ipa": "1ODBWQ8Z",
     "ipa_codice_categoria": "C14",
     "ipa_codice_istat": null,
@@ -327377,6 +327379,21 @@
     "ipa_codice_istat": null,
     "ipa_codice_comune_istat": "026040",
     "domain_source": "sito_istituzionale"
+  },
+  {
+    "id": "IT-L36-DJCSM2AQ",
+    "name": "CONSORZIO CIVITAS",
+    "country": "IT",
+    "region": null,
+    "district": null,
+    "domain": "consorzio-civitas.it",
+    "osm_relation_id": null,
+    "domain_fallbacks": [],
+    "ipa_codice_ipa": "DJCSM2AQ",
+    "ipa_codice_categoria": "L36",
+    "ipa_codice_istat": null,
+    "ipa_codice_comune_istat": "058104",
+    "domain_source": "email_non_pec_fallback"
   },
   {
     "id": "IT-L36-DYJHHK62",

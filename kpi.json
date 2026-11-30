@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29T14:24:14Z",
+  "generated_at": "2026-11-30T15:52:57Z",
   "run_id": null,
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
-    "n_entities": 22934,
-    "n_with_mx": 22313,
-    "coverage_pct": 94.31
+    "n_entities": 22935,
+    "n_with_mx": 22295,
+    "coverage_pct": 94.23
   },
   "indices": {
-    "isd": 53.42,
-    "cloud_act_pct": 46.0,
-    "n_classified": 21629
+    "isd": 53.38,
+    "cloud_act_pct": 46.03,
+    "n_classified": 21612
   },
   "sovereignty": {
     "extra_eu": {
@@ -25,50 +25,50 @@
       "label": "Europeo (non italiano)"
     },
     "it": {
-      "count": 11554,
-      "pct": 50.4,
+      "count": 11537,
+      "pct": 50.3,
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1305,
-      "pct": 5.7,
+      "count": 1323,
+      "pct": 5.8,
       "label": "Sconosciuto"
     }
   },
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9783,
-      "pct": 42.7,
+      "count": 9768,
+      "pct": 42.6,
       "sovereignty": "it"
     },
     {
       "name": "Google Workspace",
-      "count": 6190,
+      "count": 6189,
       "pct": 27.0,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Microsoft 365",
-      "count": 3754,
+      "count": 3755,
       "pct": 16.4,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Sconosciuto",
-      "count": 1305,
-      "pct": 5.7,
+      "count": 1323,
+      "pct": 5.8,
       "sovereignty": "unknown"
     },
     {
       "name": "Cloud Italiano",
-      "count": 900,
+      "count": 897,
       "pct": 3.9,
       "sovereignty": "it"
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 871,
+      "count": 872,
       "pct": 3.8,
       "sovereignty": "it"
     },
@@ -95,7 +95,7 @@
     {
       "cluster": "Istruzione",
       "n_entities": 8320,
-      "usa_pct": 77.2,
+      "usa_pct": 77.3,
       "dominant_provider": "Google Workspace"
     },
     {
@@ -107,13 +107,13 @@
     {
       "cluster": "Ordini professionali e Camere",
       "n_entities": 2018,
-      "usa_pct": 22.0,
+      "usa_pct": 21.9,
       "dominant_provider": "Provider Italiano"
     },
     {
       "cluster": "Consorzi e Unioni di enti locali",
-      "n_entities": 1428,
-      "usa_pct": 19.3,
+      "n_entities": 1429,
+      "usa_pct": 19.4,
       "dominant_provider": "Provider Italiano"
     },
     {
@@ -184,7 +184,7 @@
     }
   ],
   "confidence": {
-    "mean": 0.8088,
-    "high_pct": 88.1
+    "mean": 0.8081,
+    "high_pct": 88.0
   }
 }

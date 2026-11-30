@@ -1,7 +1,7 @@
 {
-  "total": 22934,
-  "average_score": 80.6,
-  "high_confidence_pct": 73.8,
+  "total": 22935,
+  "average_score": 80.5,
+  "high_confidence_pct": 73.7,
   "quality_passed": false,
   "entries": {
     "IT-C1-KH5RHFCV": {
@@ -996,7 +996,7 @@
     },
     "IT-C13-aci_lc": {
       "name": "Automobile Club Lecco",
-      "provider": "aruba",
+      "provider": "independent",
       "domain": "lecco.aci.it",
       "confidence": 85,
       "flags": [
@@ -13938,7 +13938,7 @@
     },
     "IT-C14-odap_098": {
       "name": "Ordine Degli Architetti Pianificatori Paesaggisti e Conservatori della Provincia di Lodi",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "lo.archiworld.it",
       "confidence": 95,
       "flags": [
@@ -14069,7 +14069,7 @@
     },
     "IT-C14-odapcn": {
       "name": "Ordine Degli Architetti, Pianificatori, Paesaggisti e Conservatori di Napoli e Provincia",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "na.archiworld.it",
       "confidence": 95,
       "flags": [
@@ -14967,13 +14967,13 @@
     },
     "IT-C14-odcec_at": {
       "name": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di Asti",
-      "provider": "regional-public",
+      "provider": "unknown",
       "domain": "asti.odec.com",
-      "confidence": 88,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-odcec_ba": {
@@ -15935,13 +15935,13 @@
     },
     "IT-C14-oddc_002": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Vercelli",
-      "provider": "regional-public",
+      "provider": "unknown",
       "domain": "vercelli.commercialisti.it",
-      "confidence": 90,
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-oddc_014": {
@@ -15958,15 +15958,15 @@
     },
     "IT-C14-oddc_024": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Vicenza",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "vicenza.commercialisti.it",
-      "confidence": 83,
+      "confidence": 88,
       "flags": [
         "multiple_mx",
         "spf_softfail",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_suggests:microsoft"
+        "autodiscover_confirms"
       ]
     },
     "IT-C14-oddc_033": {
@@ -16005,7 +16005,7 @@
     },
     "IT-C14-oddc_052": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Siena",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "siena.commercialisti.it",
       "confidence": 90,
       "flags": [
@@ -16073,13 +16073,13 @@
     },
     "IT-C14-oddc_060": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Frosinone",
-      "provider": "seeweb",
+      "provider": "unknown",
       "domain": "frosinone.commercialisti.it",
-      "confidence": 73,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-oddc_062": {
@@ -16354,26 +16354,24 @@
     },
     "IT-C14-oddcd_09": {
       "name": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di  Siracusa",
-      "provider": "microsoft",
+      "provider": "unknown",
       "domain": "siracusa.commercialisti.it",
-      "confidence": 83,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "multi_provider_spf:aws+microsoft",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-oddcd_1": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Mantova",
-      "provider": "microsoft",
+      "provider": "unknown",
       "domain": "mantova.commercialisti.it",
-      "confidence": 90,
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-oddcd_2": {
@@ -16483,13 +16481,13 @@
     },
     "IT-C14-oddcd_vb": {
       "name": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di Verbania",
-      "provider": "pa-contractor-private",
+      "provider": "unknown",
       "domain": "verbania.commercialisti.it",
-      "confidence": 90,
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-oddcd_vz": {
@@ -16542,14 +16540,13 @@
     },
     "IT-C14-oddcdf": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Forli'",
-      "provider": "google",
+      "provider": "unknown",
       "domain": "forli.commercialisti.it",
-      "confidence": 95,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-oddcdk": {
@@ -16623,14 +16620,13 @@
     },
     "IT-C14-oddcds": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Sanremo",
-      "provider": "microsoft",
+      "provider": "unknown",
       "domain": "sanremo.odcec.com",
-      "confidence": 93,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-oddcdtp": {
@@ -23508,13 +23504,13 @@
     },
     "IT-C3-aeci": {
       "name": "Aero Club d'Italia",
-      "provider": "unknown",
-      "domain": "aeci.it",
-      "confidence": 15,
+      "provider": "register-it",
+      "domain": "pec.aeci.it",
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-C3-afrstas": {
@@ -79816,14 +79812,13 @@
     },
     "IT-COM-057026": {
       "name": "Comune di Cottanello",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "comune.cottanello.it",
-      "confidence": 83,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-COM-057027": {
@@ -97973,14 +97968,13 @@
     },
     "IT-COM-077006": {
       "name": "Comune di Colobraro",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "colobraro.gov.it",
-      "confidence": 83,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-COM-077007": {
@@ -112885,7 +112879,8 @@
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "IT-COM-108025": {
@@ -119504,7 +119499,8 @@
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "IT-CONS-crsarde": {
@@ -119901,7 +119897,7 @@
     },
     "IT-CONS-r_crli": {
       "name": "Consiglio Regionale della Liguria",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "consiglio.regione.liguria.it",
       "confidence": 85,
       "flags": [
@@ -119913,7 +119909,7 @@
     },
     "IT-CONS-r_friuli": {
       "name": "Consiglio Regionale Friuli Venezia Giulia",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "consiglio.regione.fvg.it",
       "confidence": 85,
       "flags": [
@@ -120447,15 +120443,15 @@
     },
     "IT-L1-aiplv_bz": {
       "name": "Agenzia per i contratti pubblici - ACP",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "acp.provincia.bz.it",
-      "confidence": 85,
+      "confidence": 90,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_suggests:microsoft"
+        "autodiscover_confirms"
       ]
     },
     "IT-L1-aisg_048": {
@@ -121756,15 +121752,15 @@
     },
     "IT-L1-assapcbz": {
       "name": "Agenzia per la protezione civile",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "protezione-civile.provincia.bz.it",
-      "confidence": 85,
+      "confidence": 90,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_suggests:microsoft"
+        "autodiscover_confirms"
       ]
     },
     "IT-L1-assb": {
@@ -125956,7 +125952,8 @@
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "IT-L12-cmdf": {
@@ -131911,15 +131908,13 @@
     },
     "IT-L18-udcvt": {
       "name": "Unione Dei Comuni Valle del Tevere Soratte",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "santoreste.rm.gov.it",
-      "confidence": 100,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L18-udcvt_0": {
@@ -132039,7 +132034,7 @@
     },
     "IT-L18-udpdis": {
       "name": "Unione 'Madonie'",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "unionemadonie.gov.it",
       "confidence": 90,
       "flags": [
@@ -133049,14 +133044,13 @@
     },
     "IT-L18-upm_082": {
       "name": "Unione dei comuni Pizzo Marabito",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "marabito.comune.mezzojuso.pa.it",
-      "confidence": 83,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L18-upn": {
@@ -138851,15 +138845,15 @@
     },
     "IT-L33-Sgf_Bz": {
       "name": "Sozialwissenschaftliches Gymnasium Und Fachoberschule Fuer Tourismus",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "soz-gym.bz.it",
-      "confidence": 85,
+      "confidence": 90,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_suggests:microsoft"
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-TGO49CB0": {
@@ -210806,13 +210800,13 @@
     },
     "IT-L33-istsc_rmtf15000d": {
       "name": "ISTITUTO TECNICO INDUSTRIALE - STANISLAO CANNIZZARO COLLEFERRO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "itiscannizzarocolleferro.edu.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "itiscannizzarocolleferro.it",
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -231108,13 +231102,13 @@
     },
     "IT-L34-crca": {
       "name": "Casa di Riposo Citta' di Asti",
-      "provider": "regional-public",
+      "provider": "unknown",
       "domain": "casadiriposo.asti.it",
-      "confidence": 88,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L34-crcgs": {
@@ -232986,13 +232980,13 @@
     },
     "IT-L34-ivillabe": {
       "name": "Ipab Villa Betania",
-      "provider": "local-isp",
+      "provider": "unknown",
       "domain": "villabetania.agrigento.it",
-      "confidence": 80,
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L34-ivsvi": {
@@ -234593,6 +234587,17 @@
         "provider_classified"
       ]
     },
+    "IT-L36-DJCSM2AQ": {
+      "name": "CONSORZIO CIVITAS",
+      "provider": "local-isp",
+      "domain": "consorzio-civitas.it",
+      "confidence": 88,
+      "flags": [
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
+      ]
+    },
     "IT-L36-DYJHHK62": {
       "name": "CONSORZIO MARCHE POLIZIA LOCALE E SERVIZI",
       "provider": "aruba",
@@ -236022,14 +236027,13 @@
     },
     "IT-L36-cpgd": {
       "name": "Consorzio del Parco Grazia Deledda",
-      "provider": "google",
+      "provider": "unknown",
       "domain": "old.comune.nuoro.it",
-      "confidence": 93,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L36-cpl_024": {
@@ -239207,8 +239211,8 @@
     },
     "IT-L37-F21ME6OU": {
       "name": "FLEGREA LAVORO SPA",
-      "provider": "local-isp",
-      "domain": "flegrealavoro.portaletrasparenza.net",
+      "provider": "independent",
+      "domain": "flegrealavoro.com",
       "confidence": 88,
       "flags": [
         "spf_softfail",
@@ -239549,13 +239553,14 @@
     "IT-L37-GPK9BU0B": {
       "name": "Azienda Territoriale Edilizia Residenziale della Provincia di Padova",
       "provider": "pa-contractor-private",
-      "domain": "aterpadova.org",
+      "domain": "aterpadova.it",
       "confidence": 95,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L37-GR9L9H2S": {
@@ -240440,14 +240445,13 @@
     },
     "IT-L37-ML34846M": {
       "name": "Azienda Speciale Milazzo Servizi",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "milazzo.servizi.it",
-      "confidence": 83,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L37-MOO2BXHE": {
@@ -241828,11 +241832,10 @@
       "name": "Azienda Territoriale per l'Edilizia Residenziale di Gorizia",
       "provider": "unknown",
       "domain": "gorizia.aterfvg.it",
-      "confidence": 85,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_strict",
-        "mx_spf_match",
+        "no_mx",
+        "no_spf",
         "provider_unknown"
       ]
     },
@@ -242647,7 +242650,7 @@
     "IT-L37-ZV7OSJOH": {
       "name": "UNILAV SCPA",
       "provider": "aruba",
-      "domain": "unilavspa.portaletrasparenza.net",
+      "domain": "unilavspa.it",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -244359,14 +244362,13 @@
     },
     "IT-L37-azspclca": {
       "name": "Azienda di Servizi alla Persona Casa Leandra di Canneto Sull' Oglio",
-      "provider": "pa-contractor-private",
+      "provider": "unknown",
       "domain": "asp.canneto.mn.it",
-      "confidence": 95,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L37-barsas": {
@@ -249107,7 +249109,7 @@
     },
     "IT-L38-cnz_pvdt": {
       "name": "Parco Lombardo della Valle del Ticino",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "ente.parcoticino.it",
       "confidence": 90,
       "flags": [
@@ -253918,15 +253920,13 @@
     },
     "IT-L47-8FL5MZFG": {
       "name": "STRUTTURA DEL COMMISSARIO STRAORDINARIO ART. 42 BIS D.L. 23/2020",
-      "provider": "microsoft",
+      "provider": "unknown",
       "domain": "nos.ospedale.siracusa.it",
-      "confidence": 83,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "multi_provider_spf:aws+microsoft",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L47-8UIFPO9K": {
@@ -259913,7 +259913,8 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "IT-SA-0D7QKFH5": {
@@ -262142,14 +262143,13 @@
     },
     "IT-SA-GIQCXIL5": {
       "name": "Fondazione per la Promozione dell'Università nel Ponente Ligure (P.U.PO.LI.)",
-      "provider": "pa-contractor-private",
+      "provider": "unknown",
       "domain": "imperia.unige.it",
-      "confidence": 95,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-SA-GMBRXP8Q": {
