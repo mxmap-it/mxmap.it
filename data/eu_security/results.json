@@ -1133,7 +1133,7 @@
     "mx": [
      "mail.granpol.gov.ba"
     ],
-    "spf": "v=spf1 mx a:mail.granpol.gov.ba ip4:195.222.55.38 ip4:195.222.55.42 -all",
+    "spf": "v=spf1 mx a:mail.granpol.gov.ba ip4:195.222.55.38 ip4:195.222.55.42 ip4:195.222.55.45 ip4:195.222.55.37 -all",
     "provider": "local-isp",
     "reason": "MX (mail.granpol.gov.ba) hosted on Local ISP (BH Telecom (BA))",
     "mx_countries": [
@@ -4795,7 +4795,7 @@
      "mx07.statens-it.dk",
      "mx08.statens-it.dk"
     ],
-    "spf": "v=spf1 ip4:194.182.109.192/26 ip4:188.64.157.0/28 include:box.gobasic.org -all",
+    "spf": "v=spf1 ip4:194.182.109.192/26 ip4:188.64.157.0/28 include:box.gobasic.org include:direct.mail.gobasic.org ~all",
     "provider": "google",
     "reason": "MX (mx01.statens-it.dk, mx02.statens-it.dk) is local gateway; DKIM reveals google backend",
     "mx_countries": [
@@ -5378,10 +5378,10 @@
   ],
   "primary_domain": "incibe.es",
   "provider": "local-isp",
-  "reason": "MX (correo.incibe.es, correo2.incibe.es) hosted on Local ISP (Telefonica (ES))",
+  "reason": "MX (smtp.incibe.es, smtp2.incibe.es) hosted on Local ISP (Telefonica (ES))",
   "mx": [
-   "correo.incibe.es",
-   "correo2.incibe.es"
+   "smtp.incibe.es",
+   "smtp2.incibe.es"
   ],
   "mx_countries": [
    "ES"
@@ -5391,12 +5391,12 @@
    {
     "domain": "incibe.es",
     "mx": [
-     "correo.incibe.es",
-     "correo2.incibe.es"
+     "smtp.incibe.es",
+     "smtp2.incibe.es"
     ],
-    "spf": "v=spf1 mx ip4:193.146.253.148 ip4:195.53.165.57 -all",
+    "spf": "v=spf1 ip4:195.53.165.148 ip4:193.146.253.148 ip4:195.53.165.57 mx -all",
     "provider": "local-isp",
-    "reason": "MX (correo.incibe.es, correo2.incibe.es) hosted on Local ISP (Telefonica (ES))",
+    "reason": "MX (smtp.incibe.es, smtp2.incibe.es) hosted on Local ISP (Telefonica (ES))",
     "mx_countries": [
      "ES"
     ]
@@ -10112,28 +10112,35 @@
    "utn.is"
   ],
   "primary_domain": "utn.is",
-  "provider": "independent",
-  "reason": "MX (funi.stjr.is, neisti.stjr.is) is self-hosted",
+  "provider": "microsoft",
+  "reason": "MX is proofpoint gateway; SPF+autodiscover confirm microsoft",
   "mx": [
    "funi.stjr.is",
+   "mxa-00aabc01.gslb.pphosted.com",
+   "mxb-00aabc01.gslb.pphosted.com",
    "neisti.stjr.is"
   ],
   "mx_countries": [
-   "IS"
+   "IS",
+   "US"
   ],
-  "gateway": null,
+  "gateway": "proofpoint",
   "scans": [
    {
     "domain": "utn.is",
     "mx": [
      "funi.stjr.is",
+     "mxa-00aabc01.gslb.pphosted.com",
+     "mxb-00aabc01.gslb.pphosted.com",
      "neisti.stjr.is"
     ],
     "spf": "v=spf1 mx a:relay.utn.is include:spf.protection.outlook.com include:spf-00aabc01.pphosted.com -all",
-    "provider": "independent",
-    "reason": "MX (funi.stjr.is, neisti.stjr.is) is self-hosted",
+    "provider": "microsoft",
+    "reason": "MX is proofpoint gateway; SPF+autodiscover confirm microsoft",
+    "gateway": "proofpoint",
     "mx_countries": [
-     "IS"
+     "IS",
+     "US"
     ]
    }
   ],
@@ -14749,18 +14756,31 @@
    "strazgraniczna.pl"
   ],
   "primary_domain": "strazgraniczna.pl",
-  "provider": "unknown",
-  "reason": "No MX records found",
-  "mx": [],
-  "mx_countries": [],
+  "provider": "independent",
+  "reason": "MX (mx.strazgraniczna.pl, mx2.strazgraniczna.pl) is self-hosted",
+  "mx": [
+   "mx.strazgraniczna.pl",
+   "mx2.strazgraniczna.pl",
+   "mx3.strazgraniczna.pl"
+  ],
+  "mx_countries": [
+   "PL"
+  ],
   "gateway": null,
   "scans": [
    {
     "domain": "strazgraniczna.pl",
-    "mx": [],
-    "spf": "",
-    "provider": "unknown",
-    "reason": "No MX records found"
+    "mx": [
+     "mx.strazgraniczna.pl",
+     "mx2.strazgraniczna.pl",
+     "mx3.strazgraniczna.pl"
+    ],
+    "spf": "v=spf1 mx -all",
+    "provider": "independent",
+    "reason": "MX (mx.strazgraniczna.pl, mx2.strazgraniczna.pl) is self-hosted",
+    "mx_countries": [
+     "PL"
+    ]
    }
   ],
   "domain_evidence": {
@@ -15603,8 +15623,8 @@
    "defesa.pt"
   ],
   "primary_domain": "defesa.pt",
-  "provider": "independent",
-  "reason": "MX (mail.defesa.pt) is self-hosted",
+  "provider": "local-isp",
+  "reason": "MX (mail.defesa.pt) hosted on Local ISP (NOS (PT))",
   "mx": [
    "mail.defesa.pt"
   ],
@@ -15619,8 +15639,8 @@
      "mail.defesa.pt"
     ],
     "spf": "v=spf1 ip4:194.140.232.51 ip4:194.140.232.22 a:mail.defesa.pt mx -all",
-    "provider": "independent",
-    "reason": "MX (mail.defesa.pt) is self-hosted",
+    "provider": "local-isp",
+    "reason": "MX (mail.defesa.pt) hosted on Local ISP (NOS (PT))",
     "mx_countries": [
      "PT"
     ]
@@ -22667,7 +22687,7 @@
   ],
   "primary_domain": "civilprotection.gr",
   "provider": "local-isp",
-  "reason": "MX (praxitelis.civilprotection.gr, praxitelis2.civilprotection.gr) hosted on Local ISP (OTE (GR))",
+  "reason": "MX (praxitelis.civilprotection.gr, praxitelis2.civilprotection.gr) hosted on Local ISP (OTE (GR), GRNET/gov.gr (GR))",
   "mx": [
    "praxitelis.civilprotection.gr",
    "praxitelis2.civilprotection.gr"
@@ -22685,7 +22705,7 @@
     ],
     "spf": "v=spf1 mx ip4:84.205.193.139/32  ip4:10.16.39.5/32 a:praxitelis.civilprotection.gr -all",
     "provider": "local-isp",
-    "reason": "MX (praxitelis.civilprotection.gr, praxitelis2.civilprotection.gr) hosted on Local ISP (OTE (GR))",
+    "reason": "MX (praxitelis.civilprotection.gr, praxitelis2.civilprotection.gr) hosted on Local ISP (OTE (GR), GRNET/gov.gr (GR))",
     "mx_countries": [
      "GR"
     ]
@@ -24766,7 +24786,7 @@
     "mx": [
      "dsa-no.mail.protection.outlook.com"
     ],
-    "spf": "v=spf1 mx a:msg-out.onevoice.no include:_spf.nhn.no include:spf.protection.outlook.com include:spf.flowmailer.net ip4:185.56.187.28 ip4:148.139.0.8/29 ip4:148.139.1.8/29 ip4:10.249.51.132/32 include:mailgun.org -all",
+    "spf": "v=spf1 a:msg-out.onevoice.no include:_spf.nhn.no include:spf.protection.outlook.com include:spf.flowmailer.net ip4:185.56.187.28 ip4:148.139.0.8/29 ip4:148.139.1.8/29 ip4:10.249.51.132/32 include:mailgun.org -all",
     "provider": "microsoft",
     "reason": "MX record (dsa-no.mail.protection.outlook.com) matches Microsoft",
     "mx_countries": [
