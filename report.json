@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T15:52:58Z",
-  "run_id": null,
-  "edition": "novembre 2026",
+  "generated_at": "2026-12-01T23:43:41Z",
+  "run_id": "2026-05-05",
+  "edition": "dicembre 2026",
   "title": "Stato della sovranità digitale della posta elettronica della PA italiana",
   "headline": "Quasi una pubblica amministrazione su due affida la posta a provider extra-UE soggetti al CLOUD Act statunitense.",
   "license": "CC BY-SA 4.0",
@@ -11,28 +11,28 @@
       "title": "Sintesi per i decisori",
       "kind": "executive",
       "findings": [
-        "Il 46.03% delle PA usa provider extra-UE soggetti al CLOUD Act statunitense.",
-        "I provider italiani restano la prima scelta (53.38%), ma frammentati.",
-        "Scarto tra controllo legale (53.38%) e collocazione tecnica dell'MX (domestico 45.31%): è esso stesso un segnale.",
-        "Settori più esposti al CLOUD Act: Istruzione 77.82% · Sanità 60.98% · Ricerca 56.06%.",
-        "Divario territoriale: Valle d'Aosta guida la sovranità (ISD 79.56%), Friuli-Venezia Giulia è la più esposta al CLOUD Act (62.21%)."
+        "Il 46.08% delle PA usa provider extra-UE soggetti al CLOUD Act statunitense.",
+        "I provider italiani restano la prima scelta (53.33%), ma frammentati.",
+        "Scarto tra controllo legale (53.33%) e collocazione tecnica dell'MX (domestico 45.4%): è esso stesso un segnale.",
+        "Settori più esposti al CLOUD Act: Istruzione 77.77% · Sanità 61.76% · Ricerca 56.06%.",
+        "Divario territoriale: Molise guida la sovranità (ISD 73.44%), Friuli-Venezia Giulia è la più esposta al CLOUD Act (61.92%)."
       ],
       "metrics": [
         {
           "label": "Enti monitorati",
-          "value": "22.935"
+          "value": "22.934"
         },
         {
           "label": "Sovranità italiana (ISD)",
-          "value": "53.38%"
+          "value": "53.33%"
         },
         {
           "label": "Soggette al CLOUD Act",
-          "value": "46.03%"
+          "value": "46.08%"
         },
         {
           "label": "Copertura del dato",
-          "value": "94.23%"
+          "value": "94.3%"
         }
       ],
       "recommendations": [
@@ -62,7 +62,7 @@
           "key": "it",
           "label": "Italiano",
           "pct": 50.3,
-          "count": 11537
+          "count": 11534
         },
         {
           "key": "eu_non_it",
@@ -73,51 +73,51 @@
         {
           "key": "extra_eu",
           "label": "Extra-UE (CLOUD Act)",
-          "pct": 43.4,
-          "count": 9951
+          "pct": 43.5,
+          "count": 9968
         },
         {
           "key": "unknown",
           "label": "Sconosciuto",
-          "pct": 5.8,
-          "count": 1323
+          "pct": 5.7,
+          "count": 1308
         }
       ],
       "top_providers": [
         {
           "name": "Provider Italiano",
-          "count": 9768,
-          "pct": 42.6,
+          "count": 9789,
+          "pct": 42.7,
           "sovereignty": "it"
         },
         {
           "name": "Google Workspace",
-          "count": 6189,
+          "count": 6197,
           "pct": 27.0,
           "sovereignty": "extra_eu"
         },
         {
           "name": "Microsoft 365",
-          "count": 3755,
+          "count": 3764,
           "pct": 16.4,
           "sovereignty": "extra_eu"
         },
         {
           "name": "Sconosciuto",
-          "count": 1323,
-          "pct": 5.8,
+          "count": 1308,
+          "pct": 5.7,
           "sovereignty": "unknown"
         },
         {
           "name": "Cloud Italiano",
-          "count": 897,
+          "count": 901,
           "pct": 3.9,
           "sovereignty": "it"
         },
         {
           "name": "Infrastruttura autonoma",
-          "count": 872,
-          "pct": 3.8,
+          "count": 844,
+          "pct": 3.7,
           "sovereignty": "it"
         },
         {
@@ -142,28 +142,28 @@
       "jurisdiction": [
         {
           "key": "domestic",
-          "count": 10392,
-          "pct": 45.31
+          "count": 10412,
+          "pct": 45.4
         },
         {
           "key": "foreign",
-          "count": 11554,
-          "pct": 50.38
+          "count": 11575,
+          "pct": 50.47
         },
         {
           "key": "mixed",
-          "count": 238,
-          "pct": 1.04
+          "count": 243,
+          "pct": 1.06
         },
         {
           "key": "unknown",
-          "count": 751,
-          "pct": 3.27
+          "count": 704,
+          "pct": 3.07
         }
       ],
       "market": {
-        "top3_pct": 65.74,
-        "hhi": 1791.2
+        "top3_pct": 65.87,
+        "hhi": 1794.9
       }
     },
     {
@@ -173,45 +173,45 @@
       "clusters": [
         {
           "cluster": "Istruzione (Scuole, Università, AFAM)",
-          "n_entities": 8320,
-          "usa_pct": 77.82,
-          "isd": 21.83
+          "n_entities": 8319,
+          "usa_pct": 77.77,
+          "isd": 21.88
         },
         {
           "cluster": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
           "n_entities": 8006,
-          "usa_pct": 20.13,
-          "isd": 79.53
+          "usa_pct": 20.37,
+          "isd": 79.29
         },
         {
           "cluster": "Ordini professionali, Camere di commercio, ACI",
           "n_entities": 2018,
-          "usa_pct": 23.62,
-          "isd": 73.7
+          "usa_pct": 23.76,
+          "isd": 73.57
         },
         {
           "cluster": "Consorzi, Unioni di Comuni, Comunità montane",
           "n_entities": 1429,
-          "usa_pct": 23.61,
-          "isd": 76.13
+          "usa_pct": 23.45,
+          "isd": 76.3
         },
         {
           "cluster": "Società partecipate e fondazioni pubbliche",
           "n_entities": 1170,
-          "usa_pct": 46.9,
-          "isd": 52.25
+          "usa_pct": 46.96,
+          "isd": 52.2
         },
         {
           "cluster": "Stazioni appaltanti",
           "n_entities": 628,
-          "usa_pct": 51.17,
-          "isd": 48.0
+          "usa_pct": 51.0,
+          "isd": 48.17
         },
         {
           "cluster": "Welfare, ASP/IPAB e case popolari",
           "n_entities": 466,
-          "usa_pct": 28.13,
-          "isd": 71.16
+          "usa_pct": 27.83,
+          "isd": 71.46
         },
         {
           "cluster": "Ambiente, parchi e bacini",
@@ -222,8 +222,8 @@
         {
           "cluster": "Sanità (ASL, Aziende ospedaliere)",
           "n_entities": 234,
-          "usa_pct": 60.98,
-          "isd": 39.02
+          "usa_pct": 61.76,
+          "isd": 38.24
         },
         {
           "cluster": "Previdenza e casse",
@@ -265,12 +265,12 @@
       "spotlight": [
         {
           "cluster": "Istruzione (Scuole, Università, AFAM)",
-          "usa_pct": 77.82,
-          "n_entities": 8320
+          "usa_pct": 77.77,
+          "n_entities": 8319
         },
         {
           "cluster": "Sanità (ASL, Aziende ospedaliere)",
-          "usa_pct": 60.98,
+          "usa_pct": 61.76,
           "n_entities": 234
         },
         {
@@ -285,14 +285,8 @@
       "title": "Analisi per aree — la geografia della sovranità",
       "kind": "areas",
       "status": "active",
-      "n_total": 22935,
+      "n_total": 22934,
       "regions": [
-        {
-          "regione": "Valle d'Aosta",
-          "n": 167,
-          "isd": 79.56,
-          "usa_pct": 20.44
-        },
         {
           "regione": "Molise",
           "n": 276,
@@ -300,22 +294,28 @@
           "usa_pct": 26.17
         },
         {
+          "regione": "Valle d'Aosta",
+          "n": 167,
+          "isd": 72.26,
+          "usa_pct": 27.74
+        },
+        {
           "regione": "Basilicata",
           "n": 340,
-          "isd": 71.99,
-          "usa_pct": 28.01
+          "isd": 72.07,
+          "usa_pct": 27.93
         },
         {
           "regione": "Piemonte",
           "n": 2271,
-          "isd": 69.06,
-          "usa_pct": 30.66
+          "isd": 69.15,
+          "usa_pct": 30.58
         },
         {
           "regione": "Sardegna",
           "n": 903,
-          "isd": 66.32,
-          "usa_pct": 32.87
+          "isd": 66.13,
+          "usa_pct": 33.06
         },
         {
           "regione": "Abruzzo",
@@ -326,20 +326,20 @@
         {
           "regione": "Calabria",
           "n": 927,
-          "isd": 65.7,
-          "usa_pct": 33.85
+          "isd": 65.81,
+          "usa_pct": 33.74
         },
         {
           "regione": "Liguria",
           "n": 592,
-          "isd": 58.88,
-          "usa_pct": 40.6
+          "isd": 59.4,
+          "usa_pct": 40.07
         },
         {
           "regione": "Sicilia",
           "n": 1780,
           "isd": 57.82,
-          "usa_pct": 41.89
+          "usa_pct": 41.88
         },
         {
           "regione": "Marche",
@@ -350,14 +350,14 @@
         {
           "regione": "Campania",
           "n": 1915,
-          "isd": 54.9,
-          "usa_pct": 44.84
+          "isd": 55.0,
+          "usa_pct": 44.73
         },
         {
           "regione": "Toscana",
           "n": 1172,
-          "isd": 50.14,
-          "usa_pct": 49.22
+          "isd": 50.37,
+          "usa_pct": 48.99
         },
         {
           "regione": "Lazio",
@@ -368,81 +368,81 @@
         {
           "regione": "Puglia",
           "n": 1219,
-          "isd": 47.49,
-          "usa_pct": 51.66
+          "isd": 47.36,
+          "usa_pct": 51.79
         },
         {
           "regione": "Umbria",
           "n": 344,
-          "isd": 47.42,
-          "usa_pct": 51.98
+          "isd": 46.48,
+          "usa_pct": 52.91
         },
         {
           "regione": "Veneto",
           "n": 1669,
-          "isd": 44.02,
-          "usa_pct": 55.41
+          "isd": 43.83,
+          "usa_pct": 55.6
         },
         {
           "regione": "Emilia-Romagna",
-          "n": 1315,
-          "isd": 43.55,
-          "usa_pct": 55.97
+          "n": 1314,
+          "isd": 43.58,
+          "usa_pct": 55.93
         },
         {
           "regione": "Lombardia",
           "n": 3364,
-          "isd": 42.92,
-          "usa_pct": 56.92
+          "isd": 42.75,
+          "usa_pct": 57.09
         },
         {
           "regione": "Trentino-Alto Adige",
           "n": 893,
-          "isd": 40.05,
-          "usa_pct": 56.47
+          "isd": 40.17,
+          "usa_pct": 56.35
         },
         {
           "regione": "Friuli-Venezia Giulia",
           "n": 578,
-          "isd": 37.21,
-          "usa_pct": 62.21
+          "isd": 37.5,
+          "usa_pct": 61.92
         }
       ],
       "macroaree": [
         {
           "macroarea": "Isole",
           "n": 2683,
-          "isd": 60.72,
-          "usa_pct": 38.81
+          "isd": 60.65,
+          "usa_pct": 38.88
         },
         {
           "macroarea": "Sud",
           "n": 5385,
-          "isd": 58.49,
-          "usa_pct": 40.97
+          "isd": 58.52,
+          "usa_pct": 40.94
         },
         {
           "macroarea": "Centro",
           "n": 4018,
-          "isd": 51.0,
-          "usa_pct": 48.31
+          "isd": 50.99,
+          "usa_pct": 48.33
         },
         {
           "macroarea": "Nord",
-          "n": 10849,
-          "isd": 49.8,
-          "usa_pct": 49.6
+          "n": 10848,
+          "isd": 49.7,
+          "usa_pct": 49.71
         }
       ],
       "most_sovereign": {
-        "regione": "Valle d'Aosta",
-        "isd": 79.56,
-        "usa_pct": 20.44
+        "regione": "Molise",
+        "isd": 73.44,
+        "usa_pct": 26.17
       },
       "most_exposed": {
         "regione": "Friuli-Venezia Giulia",
-        "isd": 37.21,
-        "usa_pct": 62.21
+        "isd": 37.5,
+        "usa_pct": 61.92
       },
       "note": "Sovranità per regione e macroarea: dato territoriale ricostruito dal crosswalk ufficiale ISTAT sul comune-sede di ogni ente (copertura 100%), non dal campo territoriale sporco di IndicePA (vedi mxmap.it#2)."
     },
@@ -453,8 +453,8 @@
       "status": "just_started",
       "series": [
         {
-          "date": "2026-11",
-          "isd": 53.38
+          "date": "2026-12",
+          "isd": 53.33
         }
       ],
       "note": "Monitoraggio appena avviato: la serie storica parte da questa edizione; i trend compariranno dai prossimi rilevamenti."
@@ -463,8 +463,8 @@
       "id": "metodologia",
       "title": "Metodologia, limiti e dati aperti",
       "kind": "methodology",
-      "coverage_pct": 94.23,
-      "mean_confidence": 0.8081,
+      "coverage_pct": 94.3,
+      "mean_confidence": 0.8088,
       "limits": "IndicePA non è una base dati pulita da cui inferire in modo immediato e senza rielaborazioni i domini email (non-PEC) degli enti: la bonifica continua è una dipendenza funzionale core, tracciata in mxmap.it#2.",
       "license": "CC BY-SA 4.0"
     }

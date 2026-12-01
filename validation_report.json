@@ -1,7 +1,7 @@
 {
-  "total": 22935,
-  "average_score": 80.5,
-  "high_confidence_pct": 73.7,
+  "total": 22934,
+  "average_score": 80.6,
+  "high_confidence_pct": 73.8,
   "quality_passed": false,
   "entries": {
     "IT-C1-KH5RHFCV": {
@@ -996,7 +996,7 @@
     },
     "IT-C13-aci_lc": {
       "name": "Automobile Club Lecco",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "lecco.aci.it",
       "confidence": 85,
       "flags": [
@@ -6377,12 +6377,13 @@
     },
     "IT-C14-cndt": {
       "name": "Consiglio Notarile Distrettuale di Trani",
-      "provider": "independent",
+      "provider": "unknown",
       "domain": "consiglionotariletrani.it",
-      "confidence": 50,
+      "confidence": 15,
       "flags": [
+        "no_mx",
         "no_spf",
-        "provider_classified"
+        "provider_unknown"
       ]
     },
     "IT-C14-cndtr": {
@@ -8705,13 +8706,14 @@
     },
     "IT-C14-cpgglo": {
       "name": "Collegio Provinciale Geometri e Geometri Laureati di Lodi",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "collegio.geometri.lo.it",
-      "confidence": 88,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-C14-cpgglpi": {
@@ -10081,11 +10083,13 @@
     },
     "IT-C14-cpoclve": {
       "name": "Consiglio Provinciale Ordine Consulenti del Lavoro di Venezia",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "consulentidellavoro.venezia.it",
-      "confidence": 50,
+      "confidence": 95,
       "flags": [
-        "no_spf",
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -13938,7 +13942,7 @@
     },
     "IT-C14-odap_098": {
       "name": "Ordine Degli Architetti Pianificatori Paesaggisti e Conservatori della Provincia di Lodi",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "lo.archiworld.it",
       "confidence": 95,
       "flags": [
@@ -14069,7 +14073,7 @@
     },
     "IT-C14-odapcn": {
       "name": "Ordine Degli Architetti, Pianificatori, Paesaggisti e Conservatori di Napoli e Provincia",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "na.archiworld.it",
       "confidence": 95,
       "flags": [
@@ -14967,13 +14971,13 @@
     },
     "IT-C14-odcec_at": {
       "name": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di Asti",
-      "provider": "unknown",
+      "provider": "regional-public",
       "domain": "asti.odec.com",
-      "confidence": 15,
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-C14-odcec_ba": {
@@ -15935,13 +15939,13 @@
     },
     "IT-C14-oddc_002": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Vercelli",
-      "provider": "unknown",
+      "provider": "regional-public",
       "domain": "vercelli.commercialisti.it",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-C14-oddc_014": {
@@ -15958,15 +15962,15 @@
     },
     "IT-C14-oddc_024": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Vicenza",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "vicenza.commercialisti.it",
-      "confidence": 88,
+      "confidence": 83,
       "flags": [
         "multiple_mx",
         "spf_softfail",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_confirms"
+        "autodiscover_suggests:microsoft"
       ]
     },
     "IT-C14-oddc_033": {
@@ -16005,7 +16009,7 @@
     },
     "IT-C14-oddc_052": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Siena",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "siena.commercialisti.it",
       "confidence": 90,
       "flags": [
@@ -16073,13 +16077,13 @@
     },
     "IT-C14-oddc_060": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Frosinone",
-      "provider": "unknown",
+      "provider": "seeweb",
       "domain": "frosinone.commercialisti.it",
-      "confidence": 15,
+      "confidence": 73,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "provider_classified"
       ]
     },
     "IT-C14-oddc_062": {
@@ -16354,24 +16358,26 @@
     },
     "IT-C14-oddcd_09": {
       "name": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di  Siracusa",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "siracusa.commercialisti.it",
-      "confidence": 15,
+      "confidence": 83,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "multi_provider_spf:aws+microsoft",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-C14-oddcd_1": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Mantova",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "mantova.commercialisti.it",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-C14-oddcd_2": {
@@ -16481,13 +16487,13 @@
     },
     "IT-C14-oddcd_vb": {
       "name": "Ordine dei Dottori Commercialisti e degli Esperti Contabili di Verbania",
-      "provider": "unknown",
+      "provider": "pa-contractor-private",
       "domain": "verbania.commercialisti.it",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-C14-oddcd_vz": {
@@ -16540,13 +16546,14 @@
     },
     "IT-C14-oddcdf": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Forli'",
-      "provider": "unknown",
+      "provider": "google",
       "domain": "forli.commercialisti.it",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-C14-oddcdk": {
@@ -16620,13 +16627,14 @@
     },
     "IT-C14-oddcds": {
       "name": "Ordine Dei Dottori Commercialisti e Degli Esperti Contabili di Sanremo",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "sanremo.odcec.com",
-      "confidence": 15,
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-C14-oddcdtp": {
@@ -19074,7 +19082,7 @@
     },
     "IT-C14-odtar_cb": {
       "name": "Ordine dei Tecnologi Alimentari della Regione Molise",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "otamolise.it",
       "confidence": 88,
       "flags": [
@@ -20928,7 +20936,7 @@
     },
     "IT-C14-opmcp": {
       "name": "Ordine Provinciale Dei Medici Chirurghi e Degli Odontoiatri di Pordenone",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "omceo.pn.it",
       "confidence": 90,
       "flags": [
@@ -21651,7 +21659,7 @@
     },
     "IT-C14-orfap_fr": {
       "name": "Ordine dei Farmacisti della Provincia di Frosinone",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "ordinefarmacistifr.it",
       "confidence": 88,
       "flags": [
@@ -22026,13 +22034,15 @@
     },
     "IT-C14-orfap_tr": {
       "name": "Ordine dei Farmacisti della Provincia di Terni",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "ordinefarmacistiterni.com",
-      "confidence": 90,
+      "confidence": 75,
       "flags": [
+        "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "independent_mx_with_cloud_spf",
+        "provider_unknown",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-C14-orfap_ts": {
@@ -22226,7 +22236,7 @@
     },
     "IT-C14-orgibasi": {
       "name": "Ordine dei Giornalisti della Regione Basilicata",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "odg.basilicata.it",
       "confidence": 88,
       "flags": [
@@ -22490,9 +22500,9 @@
       "name": "Ordine degli Ingegneri della Provincia di Modena",
       "provider": "register-it",
       "domain": "ordineingegnerimodena.it",
-      "confidence": 50,
+      "confidence": 68,
       "flags": [
-        "no_spf",
+        "spf_softfail",
         "provider_classified"
       ]
     },
@@ -30249,7 +30259,7 @@
     },
     "IT-COM-002121": {
       "name": "Comune di Rossa",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "comune.rossa.vc.it",
       "confidence": 90,
       "flags": [
@@ -35209,12 +35219,12 @@
     },
     "IT-COM-005073": {
       "name": "Comune di Montafia",
-      "provider": "google",
+      "provider": "register-it",
       "domain": "comune.montafia.asti.it",
-      "confidence": 88,
+      "confidence": 48,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
+        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -37889,13 +37899,13 @@
     },
     "IT-COM-007001": {
       "name": "Comune di Allein",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.allein.ao.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -38003,26 +38013,26 @@
     },
     "IT-COM-007010": {
       "name": "Comune di Bionaz",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.bionaz.ao.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
     },
     "IT-COM-007011": {
       "name": "Comune di Brissogne",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.brissogne.ao.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -38211,26 +38221,25 @@
     },
     "IT-COM-007026": {
       "name": "Comune di Etroubles",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.etroubles.ao.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
     },
     "IT-COM-007027": {
       "name": "Comune di Fenis",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.fenis.ao.it",
-      "confidence": 95,
+      "confidence": 80,
       "flags": [
         "multiple_mx",
-        "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -38263,26 +38272,26 @@
     },
     "IT-COM-007030": {
       "name": "Comune di Gignod",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.gignod.ao.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
     },
     "IT-COM-007031": {
       "name": "Comune di Gressan",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.gressan.ao.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -38367,13 +38376,13 @@
     },
     "IT-COM-007038": {
       "name": "Comune di Jovencan",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.jovencan.ao.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -38705,13 +38714,13 @@
     },
     "IT-COM-007064": {
       "name": "Comune di Saint Rhemy en Bosses",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.saintrhemyenbosses.ao.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -40392,13 +40401,13 @@
     },
     "IT-COM-009069": {
       "name": "Comune di Zuccarello",
-      "provider": "local-isp",
+      "provider": "unknown",
       "domain": "comunezuccarello.it",
-      "confidence": 88,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-COM-010001": {
@@ -40751,7 +40760,7 @@
     },
     "IT-COM-010031": {
       "name": "Comune di Lumarzo",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "comune.lumarzo.genova.it",
       "confidence": 95,
       "flags": [
@@ -41474,14 +41483,13 @@
     },
     "IT-COM-011029": {
       "name": "Comune di Varese Ligure",
-      "provider": "microsoft",
+      "provider": "register-it",
       "domain": "comune.vareseligure.sp.it",
-      "confidence": 95,
+      "confidence": 48,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "spf_softfail",
+        "mx_spf_mismatch",
+        "provider_classified"
       ]
     },
     "IT-COM-011030": {
@@ -42756,15 +42764,13 @@
     },
     "IT-COM-012109": {
       "name": "Comune di Origgio",
-      "provider": "aruba",
+      "provider": "microsoft",
       "domain": "comune.origgio.va.it",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "IT-COM-012110": {
@@ -48158,11 +48164,12 @@
     },
     "IT-COM-016062": {
       "name": "Comune di Castelli Calepio",
-      "provider": "register-it",
+      "provider": "microsoft",
       "domain": "comune.castellicalepio.bg.it",
-      "confidence": 68,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -54233,15 +54240,14 @@
     },
     "IT-COM-018126": {
       "name": "Comune di Rocca Susella",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.roccasusella.pv.it",
       "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf"
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-018127": {
@@ -59160,13 +59166,14 @@
     },
     "IT-COM-022095": {
       "name": "Comune di Grigno",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "comunegrigno.it",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-022097": {
@@ -60954,7 +60961,7 @@
     },
     "IT-COM-023044": {
       "name": "Comune di Legnago",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "comune.legnago.vr.it",
       "confidence": 88,
       "flags": [
@@ -62877,11 +62884,11 @@
       "name": "Comune di Zugliano",
       "provider": "pa-contractor-private",
       "domain": "comune.zugliano.vi.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -63438,13 +63445,11 @@
     },
     "IT-COM-025056": {
       "name": "Comune di Sospirolo",
-      "provider": "pa-contractor-private",
+      "provider": "google",
       "domain": "comune.sospirolo.bl.it",
-      "confidence": 85,
+      "confidence": 65,
       "flags": [
-        "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "IT-COM-025057": {
@@ -63471,7 +63476,7 @@
     },
     "IT-COM-025059": {
       "name": "Comune di Taibon Agordino",
-      "provider": "pa-contractor-private",
+      "provider": "google",
       "domain": "comune.taibonagordino.bl.it",
       "confidence": 85,
       "flags": [
@@ -64034,13 +64039,11 @@
     },
     "IT-COM-026038": {
       "name": "Comune di Mareno di Piave",
-      "provider": "pa-contractor-private",
+      "provider": "google",
       "domain": "comune.marenodipiave.tv.it",
-      "confidence": 85,
+      "confidence": 65,
       "flags": [
-        "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "IT-COM-026039": {
@@ -64627,13 +64630,11 @@
     },
     "IT-COM-026090": {
       "name": "Comune di Vidor",
-      "provider": "pa-contractor-private",
+      "provider": "google",
       "domain": "comune.vidor.tv.it",
-      "confidence": 85,
+      "confidence": 65,
       "flags": [
-        "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "IT-COM-026091": {
@@ -64719,13 +64720,11 @@
       "name": "Comune di Campagna Lupia",
       "provider": "microsoft",
       "domain": "comune.campagnalupia.ve.it",
-      "confidence": 83,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-COM-027003": {
@@ -64791,13 +64790,14 @@
     },
     "IT-COM-027008": {
       "name": "Comune di Chioggia",
-      "provider": "independent",
-      "domain": "pec.chioggia.org",
-      "confidence": 80,
+      "provider": "microsoft",
+      "domain": "comune.chioggia.ve.it",
+      "confidence": 95,
       "flags": [
         "spf_strict",
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-027009": {
@@ -67058,10 +67058,10 @@
       "name": "Comune di Aiello del Friuli",
       "provider": "unknown",
       "domain": "comune.aiellodelfriuli.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67071,10 +67071,10 @@
       "name": "Comune di Amaro",
       "provider": "unknown",
       "domain": "comune.amaro.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67084,10 +67084,10 @@
       "name": "Comune di Ampezzo",
       "provider": "unknown",
       "domain": "comune.ampezzo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67097,10 +67097,10 @@
       "name": "Comune di Aquileia",
       "provider": "unknown",
       "domain": "comune.aquileia.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67110,10 +67110,10 @@
       "name": "Comune di Arta Terme",
       "provider": "unknown",
       "domain": "comune.arta-terme.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67123,10 +67123,10 @@
       "name": "Comune di Artegna",
       "provider": "unknown",
       "domain": "comune.artegna.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67136,10 +67136,10 @@
       "name": "Comune di Attimis",
       "provider": "unknown",
       "domain": "comune.attimis.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67149,9 +67149,9 @@
       "name": "Comune di Bagnaria Arsa",
       "provider": "aruba",
       "domain": "comune.bagnariaarsa.ud.it",
-      "confidence": 78,
+      "confidence": 80,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
@@ -67160,10 +67160,10 @@
       "name": "Comune di Basiliano",
       "provider": "unknown",
       "domain": "comune.basiliano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67173,10 +67173,10 @@
       "name": "Comune di Bertiolo",
       "provider": "unknown",
       "domain": "comune.bertiolo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67186,10 +67186,10 @@
       "name": "Comune di Bicinicco",
       "provider": "unknown",
       "domain": "comune.bicinicco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67199,10 +67199,10 @@
       "name": "Comune di Bordano",
       "provider": "unknown",
       "domain": "comune.bordano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67212,10 +67212,10 @@
       "name": "Comune di Buja",
       "provider": "unknown",
       "domain": "comune.buja.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67225,10 +67225,10 @@
       "name": "Comune di Buttrio",
       "provider": "unknown",
       "domain": "comune.buttrio.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67238,10 +67238,10 @@
       "name": "Comune di Camino Al Tagliamento",
       "provider": "unknown",
       "domain": "comune.caminoaltagliamento.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67251,10 +67251,10 @@
       "name": "Comune di Campoformido",
       "provider": "unknown",
       "domain": "comune.campoformido.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67264,10 +67264,10 @@
       "name": "Comune di Carlino",
       "provider": "unknown",
       "domain": "comune.carlino.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67277,10 +67277,10 @@
       "name": "Comune di Cassacco",
       "provider": "unknown",
       "domain": "comune.cassacco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67464,10 +67464,10 @@
       "name": "Comune di Drenchia",
       "provider": "unknown",
       "domain": "comune.drenchia.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67477,10 +67477,10 @@
       "name": "Comune di Enemonzo",
       "provider": "unknown",
       "domain": "comune.enemonzo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67490,10 +67490,10 @@
       "name": "Comune di Faedis",
       "provider": "unknown",
       "domain": "comune.faedis.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67503,10 +67503,10 @@
       "name": "Comune di Fagagna",
       "provider": "unknown",
       "domain": "comune.fagagna.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67516,10 +67516,10 @@
       "name": "Comune di Flaibano",
       "provider": "unknown",
       "domain": "comune.flaibano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67529,10 +67529,10 @@
       "name": "Comune di Forni Avoltri",
       "provider": "unknown",
       "domain": "comune.forni-avoltri.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67542,10 +67542,10 @@
       "name": "Comune di Forni di Sopra",
       "provider": "unknown",
       "domain": "comune.fornidisopra.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67555,10 +67555,10 @@
       "name": "Comune di Forni di Sotto",
       "provider": "unknown",
       "domain": "comune.fornidisotto.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67579,10 +67579,10 @@
       "name": "Comune di Gonars",
       "provider": "unknown",
       "domain": "comune.gonars.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67592,10 +67592,10 @@
       "name": "Comune di Grimacco",
       "provider": "unknown",
       "domain": "comune.grimacco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67605,10 +67605,10 @@
       "name": "Comune di Latisana",
       "provider": "unknown",
       "domain": "comune.latisana.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67618,10 +67618,10 @@
       "name": "Comune di Lauco",
       "provider": "unknown",
       "domain": "comune.lauco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67631,10 +67631,10 @@
       "name": "Comune di Lestizza",
       "provider": "unknown",
       "domain": "comune.lestizza.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67655,10 +67655,10 @@
       "name": "Comune di Lusevera",
       "provider": "unknown",
       "domain": "comune.lusevera.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67679,10 +67679,10 @@
       "name": "Comune di Majano",
       "provider": "unknown",
       "domain": "comune.majano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67692,10 +67692,10 @@
       "name": "Comune di Malborghetto Valbruna",
       "provider": "unknown",
       "domain": "comune.malborghettovalbruna.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67705,10 +67705,10 @@
       "name": "Comune di Manzano",
       "provider": "unknown",
       "domain": "comune.manzano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67718,10 +67718,10 @@
       "name": "Comune di Marano Lagunare",
       "provider": "unknown",
       "domain": "comune.maranolagunare.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67731,10 +67731,10 @@
       "name": "Comune di Martignacco",
       "provider": "unknown",
       "domain": "comune.martignacco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67744,10 +67744,10 @@
       "name": "Comune di Mereto di Tomba",
       "provider": "unknown",
       "domain": "comune.meretoditomba.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67757,10 +67757,10 @@
       "name": "Comune di Moggio Udinese",
       "provider": "unknown",
       "domain": "comune.moggioudinese.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67770,10 +67770,10 @@
       "name": "Comune di Moimacco",
       "provider": "unknown",
       "domain": "comune.moimacco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67783,10 +67783,10 @@
       "name": "Comune di Montenars",
       "provider": "unknown",
       "domain": "comune.montenars.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67806,10 +67806,10 @@
       "name": "Comune di Moruzzo",
       "provider": "unknown",
       "domain": "comune.moruzzo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67819,10 +67819,10 @@
       "name": "Comune di Muzzana del Turgnano",
       "provider": "unknown",
       "domain": "comune.muzzanadelturgnano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67832,10 +67832,10 @@
       "name": "Comune di Nimis",
       "provider": "unknown",
       "domain": "comune.nimis.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67845,10 +67845,10 @@
       "name": "Comune di Osoppo",
       "provider": "unknown",
       "domain": "comune.osoppo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67858,10 +67858,10 @@
       "name": "Comune di Ovaro",
       "provider": "unknown",
       "domain": "comune.ovaro.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67871,10 +67871,10 @@
       "name": "Comune di Pagnacco",
       "provider": "unknown",
       "domain": "comune.pagnacco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67884,10 +67884,10 @@
       "name": "Comune di Palazzolo dello Stella",
       "provider": "unknown",
       "domain": "comune.palazzolodellostella.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67897,10 +67897,10 @@
       "name": "Comune di Palmanova",
       "provider": "unknown",
       "domain": "comune.palmanova.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67910,10 +67910,10 @@
       "name": "Comune di Paluzza",
       "provider": "unknown",
       "domain": "comune.paluzza.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67936,10 +67936,10 @@
       "name": "Comune di Paularo",
       "provider": "unknown",
       "domain": "comune.paularo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67949,10 +67949,10 @@
       "name": "Comune di Pavia di Udine",
       "provider": "unknown",
       "domain": "comune.paviadiudine.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67962,10 +67962,10 @@
       "name": "Comune di Pocenia",
       "provider": "unknown",
       "domain": "comune.pocenia.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67975,10 +67975,10 @@
       "name": "Comune di Pontebba",
       "provider": "unknown",
       "domain": "comune.pontebba.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -67988,10 +67988,10 @@
       "name": "Comune di Porpetto",
       "provider": "unknown",
       "domain": "comune.porpetto.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68025,10 +68025,10 @@
       "name": "Comune di Pradamano",
       "provider": "unknown",
       "domain": "comune.pradamano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68038,10 +68038,10 @@
       "name": "Comune di Prato Carnico",
       "provider": "unknown",
       "domain": "comune.prato-carnico.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68051,10 +68051,10 @@
       "name": "Comune di Precenicco",
       "provider": "unknown",
       "domain": "comune.precenicco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68064,10 +68064,10 @@
       "name": "Comune di Premariacco",
       "provider": "unknown",
       "domain": "comune.premariacco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68077,10 +68077,10 @@
       "name": "Comune di Preone",
       "provider": "unknown",
       "domain": "comune.preone.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68090,10 +68090,10 @@
       "name": "Comune di Prepotto",
       "provider": "unknown",
       "domain": "comune.prepotto.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68103,10 +68103,10 @@
       "name": "Comune di Pulfero",
       "provider": "unknown",
       "domain": "comune.pulfero.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68116,10 +68116,10 @@
       "name": "Comune di Ragogna",
       "provider": "unknown",
       "domain": "comune.ragogna.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68129,10 +68129,10 @@
       "name": "Comune di Ravascletto",
       "provider": "unknown",
       "domain": "comune.ravascletto.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68142,10 +68142,10 @@
       "name": "Comune di Raveo",
       "provider": "unknown",
       "domain": "comune.raveo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68155,10 +68155,10 @@
       "name": "Comune di Reana del Rojale",
       "provider": "unknown",
       "domain": "comune.reanadelrojale.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68180,10 +68180,10 @@
       "name": "Comune di Resia",
       "provider": "unknown",
       "domain": "comune.resia.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68193,10 +68193,10 @@
       "name": "Comune di Resiutta",
       "provider": "unknown",
       "domain": "comune.resiutta.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68206,10 +68206,10 @@
       "name": "Comune di Rigolato",
       "provider": "unknown",
       "domain": "comune.rigolato.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68219,10 +68219,10 @@
       "name": "Comune di Rive D'Arcano",
       "provider": "unknown",
       "domain": "comune.rivedarcano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68232,10 +68232,10 @@
       "name": "Comune di Ronchis",
       "provider": "unknown",
       "domain": "comune.ronchis.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68245,10 +68245,10 @@
       "name": "Comune di Ruda",
       "provider": "unknown",
       "domain": "comunediruda.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68401,10 +68401,10 @@
       "name": "Comune di Socchieve",
       "provider": "unknown",
       "domain": "comune.socchieve.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68414,10 +68414,10 @@
       "name": "Comune di Stregna",
       "provider": "unknown",
       "domain": "comune.stregna.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68427,10 +68427,10 @@
       "name": "Comune di Sutrio",
       "provider": "unknown",
       "domain": "comune.sutrio.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68440,10 +68440,10 @@
       "name": "Comune di Taipana",
       "provider": "unknown",
       "domain": "comune.taipana.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68453,10 +68453,10 @@
       "name": "Comune di Talmassons",
       "provider": "unknown",
       "domain": "comune.talmassons.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68477,10 +68477,10 @@
       "name": "Comune di Tarvisio",
       "provider": "unknown",
       "domain": "comune.tarvisio.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68490,10 +68490,10 @@
       "name": "Comune di Tavagnacco",
       "provider": "unknown",
       "domain": "comune.tavagnacco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68503,10 +68503,10 @@
       "name": "Comune di Terzo di Aquileia",
       "provider": "unknown",
       "domain": "comune.terzodiaquileia.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68516,10 +68516,10 @@
       "name": "Comune di Tolmezzo",
       "provider": "unknown",
       "domain": "comune.tolmezzo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68529,10 +68529,10 @@
       "name": "Comune di Torreano",
       "provider": "unknown",
       "domain": "comune.torreano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68542,10 +68542,10 @@
       "name": "Comune di Torviscosa",
       "provider": "unknown",
       "domain": "comune.torviscosa.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68555,10 +68555,10 @@
       "name": "Comune di Trasaghis",
       "provider": "unknown",
       "domain": "comune.trasaghis.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68568,10 +68568,10 @@
       "name": "Comune di Treppo Grande",
       "provider": "unknown",
       "domain": "comune.treppogrande.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68581,10 +68581,10 @@
       "name": "Comune di Tricesimo",
       "provider": "unknown",
       "domain": "comune.tricesimo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68617,10 +68617,10 @@
       "name": "Comune di Varmo",
       "provider": "unknown",
       "domain": "comune.varmo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68641,10 +68641,10 @@
       "name": "Comune di Verzegnis",
       "provider": "unknown",
       "domain": "comune.verzegnis.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68654,10 +68654,10 @@
       "name": "Comune di Villa Santina",
       "provider": "unknown",
       "domain": "comune.villasantina.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68667,10 +68667,10 @@
       "name": "Comune di Visco",
       "provider": "unknown",
       "domain": "comune.visco.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68680,10 +68680,10 @@
       "name": "Comune di Zuglio",
       "provider": "unknown",
       "domain": "comune.zuglio.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68693,10 +68693,10 @@
       "name": "Comune di Forgaria nel Friuli",
       "provider": "unknown",
       "domain": "comune.forgarianelfriuli.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68706,10 +68706,10 @@
       "name": "Comune di Campolongo Tapogliano",
       "provider": "unknown",
       "domain": "comune.campolongotapogliano.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68719,10 +68719,10 @@
       "name": "Comune di Rivignano Teor",
       "provider": "unknown",
       "domain": "comune.rivignanoteor.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68758,10 +68758,10 @@
       "name": "Comune di Treppo Ligosullo",
       "provider": "unknown",
       "domain": "comune.treppoligosullo.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68771,10 +68771,10 @@
       "name": "Comune di Capriva del Friuli",
       "provider": "unknown",
       "domain": "comune.caprivadelfriuli.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68823,10 +68823,10 @@
       "name": "Comune di Farra d'Isonzo",
       "provider": "unknown",
       "domain": "comune.farradisonzo.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68848,10 +68848,10 @@
       "name": "Comune di Gorizia",
       "provider": "unknown",
       "domain": "comune.gorizia.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68884,10 +68884,10 @@
       "name": "Comune di Mariano del Friuli",
       "provider": "unknown",
       "domain": "comune.marianodelfriuli.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68897,10 +68897,10 @@
       "name": "Comune di Medea",
       "provider": "unknown",
       "domain": "comune.medea.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68921,10 +68921,10 @@
       "name": "Comune di Moraro",
       "provider": "unknown",
       "domain": "comune.moraro.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68934,10 +68934,10 @@
       "name": "Comune di Mossa",
       "provider": "unknown",
       "domain": "comune.mossa.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68947,10 +68947,10 @@
       "name": "Comune di Romans d'Isonzo",
       "provider": "unknown",
       "domain": "comune.romans.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -68972,10 +68972,10 @@
       "name": "Comune di Sagrado",
       "provider": "unknown",
       "domain": "comune.sagrado.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -69036,10 +69036,10 @@
       "name": "Comune di Savogna d'Isonzo Sovodnje ob Soci",
       "provider": "unknown",
       "domain": "comune.savogna.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -69071,10 +69071,10 @@
       "name": "Comune di Villesse",
       "provider": "unknown",
       "domain": "comune.villesse.go.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -69084,10 +69084,10 @@
       "name": "Comune di Duino-Aurisina/Devin Nabrezina",
       "provider": "unknown",
       "domain": "comune.duino-aurisina.ts.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -69998,7 +69998,7 @@
     },
     "IT-COM-034031": {
       "name": "Comune di Sala Baganza",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "comune.sala-baganza.pr.it",
       "confidence": 90,
       "flags": [
@@ -74727,7 +74727,7 @@
     },
     "IT-COM-044065": {
       "name": "Comune di Rotella",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "comunerotella.net",
       "confidence": 88,
       "flags": [
@@ -75409,14 +75409,14 @@
     },
     "IT-COM-047010": {
       "name": "Comune di Montale",
-      "provider": "unknown",
+      "provider": "pa-contractor-private",
       "domain": "comune.montale.pt.it",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_unknown",
+        "provider_classified",
         "provider_via_gateway_spf"
       ]
     },
@@ -75988,7 +75988,7 @@
     },
     "IT-COM-048050": {
       "name": "Comune di Vinci",
-      "provider": "independent",
+      "provider": "regional-public",
       "domain": "comune.vinci.fi.it",
       "confidence": 88,
       "flags": [
@@ -78004,15 +78004,15 @@
     },
     "IT-COM-054018": {
       "name": "Comune di Foligno",
-      "provider": "pa-contractor-private",
+      "provider": "unknown",
       "domain": "comune.foligno.pg.it",
-      "confidence": 75,
+      "confidence": 65,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "multi_provider_spf:aruba+google+mailchimp+microsoft",
-        "provider_classified",
+        "provider_unknown",
         "provider_via_gateway_spf"
       ]
     },
@@ -78087,7 +78087,7 @@
     },
     "IT-COM-054025": {
       "name": "Comune di Lisciano Niccone",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "lisciano.org",
       "confidence": 93,
       "flags": [
@@ -78439,7 +78439,7 @@
     },
     "IT-COM-054056": {
       "name": "Comune di Umbertide",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "comune.umbertide.pg.it",
       "confidence": 83,
       "flags": [
@@ -78723,13 +78723,14 @@
     },
     "IT-COM-055022": {
       "name": "Comune di Narni",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "comune.narni.tr.it",
-      "confidence": 78,
+      "confidence": 93,
       "flags": [
         "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-055023": {
@@ -79812,13 +79813,14 @@
     },
     "IT-COM-057026": {
       "name": "Comune di Cottanello",
-      "provider": "unknown",
+      "provider": "aruba",
       "domain": "comune.cottanello.it",
-      "confidence": 15,
+      "confidence": 83,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-057027": {
@@ -81525,13 +81527,15 @@
     },
     "IT-COM-058103": {
       "name": "Comune di Subiaco",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "comune.subiaco.rm.it",
-      "confidence": 15,
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "multi_provider_spf:aws+hubspot+microsoft",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-058104": {
@@ -87449,11 +87453,12 @@
     },
     "IT-COM-064105": {
       "name": "Comune di Summonte",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "comune.summonte.av.it",
-      "confidence": 50,
+      "confidence": 78,
       "flags": [
-        "no_spf",
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -92387,11 +92392,12 @@
       "name": "Comune di Palena",
       "provider": "aruba",
       "domain": "comune.palena.ch.it",
-      "confidence": 90,
+      "confidence": 83,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-069061": {
@@ -92725,7 +92731,7 @@
     },
     "IT-COM-069090": {
       "name": "Comune di Tollo",
-      "provider": "local-isp",
+      "provider": "aruba",
       "domain": "comune.tollo.ch.it",
       "confidence": 88,
       "flags": [
@@ -94109,9 +94115,9 @@
       "name": "Comune di Foggia",
       "provider": "aruba",
       "domain": "comune.foggia.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
         "autodiscover_confirms"
@@ -97968,13 +97974,14 @@
     },
     "IT-COM-077006": {
       "name": "Comune di Colobraro",
-      "provider": "unknown",
+      "provider": "aruba",
       "domain": "colobraro.gov.it",
-      "confidence": 15,
+      "confidence": 83,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-077007": {
@@ -98345,10 +98352,11 @@
     },
     "IT-COM-078008": {
       "name": "Comune di Altilia",
-      "provider": "local-isp",
+      "provider": "aruba",
       "domain": "comune.altilia.cs.it",
-      "confidence": 88,
+      "confidence": 93,
       "flags": [
+        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -106304,7 +106312,7 @@
     },
     "IT-COM-088008": {
       "name": "Comune di Pozzallo",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "comune.pozzallo.rg.it",
       "confidence": 88,
       "flags": [
@@ -106609,10 +106617,10 @@
       "name": "Comune di Andreis",
       "provider": "unknown",
       "domain": "comune.andreis.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106622,10 +106630,10 @@
       "name": "Comune di Arba",
       "provider": "unknown",
       "domain": "comune.arba.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106635,10 +106643,10 @@
       "name": "Comune di Aviano",
       "provider": "unknown",
       "domain": "comune.aviano.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106648,10 +106656,10 @@
       "name": "Comune di Azzano Decimo",
       "provider": "unknown",
       "domain": "comune.azzanodecimo.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106661,10 +106669,10 @@
       "name": "Comune di Barcis",
       "provider": "unknown",
       "domain": "comune.barcis.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106674,10 +106682,10 @@
       "name": "Comune di Brugnera",
       "provider": "unknown",
       "domain": "comune.brugnera.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106687,10 +106695,10 @@
       "name": "Comune di Budoia",
       "provider": "unknown",
       "domain": "comune.budoia.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106700,10 +106708,10 @@
       "name": "Comune di Caneva",
       "provider": "unknown",
       "domain": "comune.caneva.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106713,10 +106721,10 @@
       "name": "Comune di Casarsa della Delizia",
       "provider": "unknown",
       "domain": "comune.casarsadelladelizia.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106726,10 +106734,10 @@
       "name": "Comune di Castelnovo del Friuli",
       "provider": "unknown",
       "domain": "comune.castelnovo-del-friuli.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106830,10 +106838,10 @@
       "name": "Comune di Erto e Casso",
       "provider": "unknown",
       "domain": "comune.ertoecasso.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106843,10 +106851,10 @@
       "name": "Comune di Fanna",
       "provider": "unknown",
       "domain": "comune.fanna.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106856,10 +106864,10 @@
       "name": "Comune di Fiume Veneto",
       "provider": "unknown",
       "domain": "comune.fiumeveneto.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106869,10 +106877,10 @@
       "name": "Comune di Fontanafredda",
       "provider": "unknown",
       "domain": "comune.fontanafredda.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106882,10 +106890,10 @@
       "name": "Comune di Frisanco",
       "provider": "unknown",
       "domain": "comune.frisanco.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106908,10 +106916,10 @@
       "name": "Comune di Meduno",
       "provider": "unknown",
       "domain": "comune.meduno.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106921,10 +106929,10 @@
       "name": "Comune di Montereale Valcellina",
       "provider": "unknown",
       "domain": "comune.monterealevalcellina.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106934,10 +106942,10 @@
       "name": "Comune di Morsano al Tagliamento",
       "provider": "unknown",
       "domain": "comune.morsanoaltagliamento.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106947,10 +106955,10 @@
       "name": "Comune di Pasiano di Pordenone",
       "provider": "unknown",
       "domain": "comune.pasiano.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106960,10 +106968,10 @@
       "name": "Comune di Pinzano al Tagliamento",
       "provider": "unknown",
       "domain": "comune.pinzanoaltagliamento.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106973,10 +106981,10 @@
       "name": "Comune di Polcenigo",
       "provider": "unknown",
       "domain": "comune.polcenigo.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106986,10 +106994,10 @@
       "name": "Comune di Porcia",
       "provider": "unknown",
       "domain": "comune.porcia.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -106999,10 +107007,10 @@
       "name": "Comune di Pordenone",
       "provider": "unknown",
       "domain": "comune.pordenone.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107012,10 +107020,10 @@
       "name": "Comune di Prata di Pordenone",
       "provider": "unknown",
       "domain": "comune.prata.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107025,10 +107033,10 @@
       "name": "Comune di Pravisdomini",
       "provider": "unknown",
       "domain": "comune.pravisdomini.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107038,10 +107046,10 @@
       "name": "Comune di Roveredo In Piano",
       "provider": "unknown",
       "domain": "comune.roveredo.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107051,10 +107059,10 @@
       "name": "Comune di Sacile",
       "provider": "unknown",
       "domain": "comune.sacile.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107137,10 +107145,10 @@
       "name": "Comune di Spilimbergo",
       "provider": "unknown",
       "domain": "comune.spilimbergo.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107150,10 +107158,10 @@
       "name": "Comune di Tramonti di Sopra",
       "provider": "unknown",
       "domain": "comune.tramontidisopra.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107163,10 +107171,10 @@
       "name": "Comune di Tramonti di Sotto",
       "provider": "unknown",
       "domain": "comune.tramontidisotto.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107176,10 +107184,10 @@
       "name": "Comune di Travesio",
       "provider": "unknown",
       "domain": "comune.travesio.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107189,10 +107197,10 @@
       "name": "Comune di Vito D'Asio",
       "provider": "unknown",
       "domain": "comune.vitodasio.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107202,10 +107210,10 @@
       "name": "Comune di Vivaro",
       "provider": "unknown",
       "domain": "comune.vivaro.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107215,10 +107223,10 @@
       "name": "Comune di Zoppola",
       "provider": "unknown",
       "domain": "comune.zoppola.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -107228,10 +107236,10 @@
       "name": "Comune di Vajont",
       "provider": "unknown",
       "domain": "comune.vajont.pn.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -115203,10 +115211,10 @@
       "name": "Comune di Oliena",
       "provider": "aruba",
       "domain": "comune.oliena.nu.it",
-      "confidence": 88,
+      "confidence": 78,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -116588,7 +116596,7 @@
     "IT-COM-116008": {
       "name": "Comune di Ilbono",
       "provider": "local-isp",
-      "domain": "comune.ilbono.og.it",
+      "domain": "comune.ilbono.nu.it",
       "confidence": 83,
       "flags": [
         "multiple_mx",
@@ -117665,11 +117673,13 @@
     "IT-COM-118050": {
       "name": "Comune di Senorbi'",
       "provider": "aruba",
-      "domain": "pec.comune.senorbi.ca.it",
-      "confidence": 68,
+      "domain": "comune.senorbi.su.it",
+      "confidence": 83,
       "flags": [
         "spf_softfail",
-        "provider_classified"
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-118051": {
@@ -118053,7 +118063,7 @@
     "IT-COM-119013": {
       "name": "Comune di Nuxis",
       "provider": "microsoft",
-      "domain": "comune.nuxis.ci.it",
+      "domain": "comune.nuxis.su.it",
       "confidence": 95,
       "flags": [
         "spf_strict",
@@ -119284,7 +119294,7 @@
     },
     "IT-CONS-cogesa": {
       "name": "Co.Ge.Sa. Consorzio Gestione Servizi Socio Assistenziali",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "consorziocogesa.net",
       "confidence": 85,
       "flags": [
@@ -119493,14 +119503,13 @@
     },
     "IT-CONS-crpuglia": {
       "name": "Consiglio Regionale della Puglia",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "consiglio.puglia.it",
       "confidence": 78,
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-CONS-crsarde": {
@@ -119897,7 +119906,7 @@
     },
     "IT-CONS-r_crli": {
       "name": "Consiglio Regionale della Liguria",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "consiglio.regione.liguria.it",
       "confidence": 85,
       "flags": [
@@ -119909,7 +119918,7 @@
     },
     "IT-CONS-r_friuli": {
       "name": "Consiglio Regionale Friuli Venezia Giulia",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "consiglio.regione.fvg.it",
       "confidence": 85,
       "flags": [
@@ -120443,15 +120452,15 @@
     },
     "IT-L1-aiplv_bz": {
       "name": "Agenzia per i contratti pubblici - ACP",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "acp.provincia.bz.it",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_confirms"
+        "autodiscover_suggests:microsoft"
       ]
     },
     "IT-L1-aisg_048": {
@@ -121752,15 +121761,15 @@
     },
     "IT-L1-assapcbz": {
       "name": "Agenzia per la protezione civile",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "protezione-civile.provincia.bz.it",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_confirms"
+        "autodiscover_suggests:microsoft"
       ]
     },
     "IT-L1-assb": {
@@ -125195,10 +125204,10 @@
       "name": "Comunità di Montagna delle Prealpi Friulane Orientali",
       "provider": "unknown",
       "domain": "pfo.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -125219,10 +125228,10 @@
       "name": "Magnifica Comunità di Montagna Dolomiti Friulane, Cavallo e Cansiglio",
       "provider": "unknown",
       "domain": "magnificamontagna.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -126425,10 +126434,10 @@
       "name": "Comunita' di montagna Canal del Ferro e Val Canale",
       "provider": "unknown",
       "domain": "cdferro-vcanale.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -126438,10 +126447,10 @@
       "name": "Comunita' di Montagna della Carnia",
       "provider": "unknown",
       "domain": "carnia.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -126451,10 +126460,10 @@
       "name": "Comunita' di Montagna del Natisone e Torre",
       "provider": "unknown",
       "domain": "natisone-torre.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -126464,10 +126473,10 @@
       "name": "Comunita'  di Montagna del Gemonese",
       "provider": "unknown",
       "domain": "gemonese.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -126821,10 +126830,10 @@
       "name": "Agenzia Regionale per il Diritto allo Studio",
       "provider": "unknown",
       "domain": "ardis.fvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -127290,7 +127299,7 @@
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:google+microsoft",
+        "multi_provider_spf:aws+google+microsoft",
         "provider_classified"
       ]
     },
@@ -127636,11 +127645,11 @@
       "name": "Universita' Degli Studi G. d'Annunzio di Chieti",
       "provider": "local-isp",
       "domain": "unich.it",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -128222,10 +128231,10 @@
       "name": "Comunità del Collio",
       "provider": "unknown",
       "domain": "collio.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -128601,13 +128610,13 @@
     },
     "IT-L18-cm_monem": {
       "name": "Unione dei Comuni Valdostani Mont - Emilius",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "cm-montemilius.vda.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -131908,13 +131917,15 @@
     },
     "IT-L18-udcvt": {
       "name": "Unione Dei Comuni Valle del Tevere Soratte",
-      "provider": "unknown",
+      "provider": "aruba",
       "domain": "santoreste.rm.gov.it",
-      "confidence": 15,
+      "confidence": 100,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L18-udcvt_0": {
@@ -132034,7 +132045,7 @@
     },
     "IT-L18-udpdis": {
       "name": "Unione 'Madonie'",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "unionemadonie.gov.it",
       "confidence": 90,
       "flags": [
@@ -132072,10 +132083,10 @@
       "name": "Comunita' Riviera Friulana",
       "provider": "unknown",
       "domain": "rivierafriulana.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -133044,13 +133055,14 @@
     },
     "IT-L18-upm_082": {
       "name": "Unione dei comuni Pizzo Marabito",
-      "provider": "unknown",
+      "provider": "aruba",
       "domain": "marabito.comune.mezzojuso.pa.it",
-      "confidence": 15,
+      "confidence": 83,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L18-upn": {
@@ -133148,10 +133160,10 @@
       "name": "Unione Territoriale Intercomunale Collinare",
       "provider": "unknown",
       "domain": "collinare.utifvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -133161,10 +133173,10 @@
       "name": "Unione Territoriale Intercomunale Carso Isonzo Adriatico",
       "provider": "unknown",
       "domain": "carsoisonzoadriatico.utifvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -133185,10 +133197,10 @@
       "name": "COMUNITA' DEL FRIULI ORIENTALE",
       "provider": "unknown",
       "domain": "friuliorientale.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -133198,10 +133210,10 @@
       "name": "Comunita' Sile",
       "provider": "unknown",
       "domain": "sile.comunitafvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -133673,10 +133685,10 @@
       "name": "Agenzia Regionale per la Protezione dell'Ambiente del Friuli Venezia Giulia",
       "provider": "unknown",
       "domain": "arpa.fvg.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -134257,10 +134269,10 @@
       "name": "Consorzio dei Comuni del Bacino Imbrifero Montano della Drava",
       "provider": "unknown",
       "domain": "consorziobim-drava.ud.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -135173,7 +135185,7 @@
     },
     "IT-L31-ftsu": {
       "name": "Fondazione Teatro Stabile dell'Umbria",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "teatrostabile.umbria.it",
       "confidence": 85,
       "flags": [
@@ -136309,9 +136321,10 @@
       "name": "ISTITUTO SUPERIORE MASULLO-THETI",
       "provider": "google",
       "domain": "masullotheti.edu.it",
-      "confidence": 50,
+      "confidence": 88,
       "flags": [
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -136931,11 +136944,11 @@
       "name": "LICEO \"CARO-PREZIOTTI LICINI\"",
       "provider": "google",
       "domain": "liceocaropreziottilicini.edu.it",
-      "confidence": 55,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "spf_strict",
-        "mx_spf_mismatch",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -137235,14 +137248,13 @@
     },
     "IT-L33-HOBQFJ85": {
       "name": "ISTITUTO D'ARTE LICEO ARTISTICO \"V. CALO\"",
-      "provider": "microsoft",
+      "provider": "google",
       "domain": "liceoartisticocalo.edu.it",
-      "confidence": 95,
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "IT-L33-HQJ8EK2A": {
@@ -138183,9 +138195,8 @@
       "name": "ISTITUTO COMPRENSIVO STATALE SANT'ORSO FANO",
       "provider": "google",
       "domain": "santorsofano.edu.it",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -138845,15 +138856,15 @@
     },
     "IT-L33-Sgf_Bz": {
       "name": "Sozialwissenschaftliches Gymnasium Und Fachoberschule Fuer Tourismus",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "soz-gym.bz.it",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_confirms"
+        "autodiscover_suggests:microsoft"
       ]
     },
     "IT-L33-TGO49CB0": {
@@ -144239,11 +144250,13 @@
     },
     "IT-L33-icgale": {
       "name": "Istituto Comprensivo Garibaldi Leone",
-      "provider": "independent",
+      "provider": "istruzione-miur-tenant",
       "domain": "icgaribaldileone.edu.it",
-      "confidence": 50,
+      "confidence": 80,
       "flags": [
-        "no_spf",
+        "spf_strict",
+        "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -145948,13 +145961,11 @@
     },
     "IT-L33-icnrc": {
       "name": "Istituto Comprensivo N. Romeo - 1 Cd Sant'Antimo",
-      "provider": "google",
+      "provider": "independent",
       "domain": "romeocammisa.it",
-      "confidence": 53,
+      "confidence": 50,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_mismatch",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -147669,9 +147680,10 @@
     "IT-L33-icspm": {
       "name": "Istituto Comprensivo San Prospero - Medolla",
       "provider": "google",
-      "domain": "icsanprosperomedolla.edu.it",
-      "confidence": 88,
+      "domain": "ic2ravarino.edu.it",
+      "confidence": 93,
       "flags": [
+        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -156344,13 +156356,11 @@
     },
     "IT-L33-istsc_anic806004": {
       "name": "ISTITUTO COMPRENSIVO - SASSOFERRATO 'BARTOLO DA SASS.'",
-      "provider": "istruzione-miur-tenant",
+      "provider": "google",
       "domain": "icsassoferrato.edu.it",
-      "confidence": 80,
+      "confidence": 50,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -157709,9 +157719,8 @@
       "name": "ISTITUTO COMPRENSIVO - I.C. LOMBARDO RADICE-OVIDIO",
       "provider": "google",
       "domain": "icradiceovidio.edu.it",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -158144,12 +158153,14 @@
     },
     "IT-L33-istsc_aric83700g": {
       "name": "ISTITUTO COMPRENSIVO - IV NOVEMBRE",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "ic4novembre.edu.it",
-      "confidence": 50,
+      "confidence": 83,
       "flags": [
-        "no_spf",
-        "provider_classified"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_aric83800b": {
@@ -162607,14 +162618,12 @@
     },
     "IT-L33-istsc_bnic812008": {
       "name": "Istituto Comprensivo Settembrini",
-      "provider": "aruba",
+      "provider": "google",
       "domain": "icsanleuciodelsannio.edu.it",
-      "confidence": 83,
+      "confidence": 50,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-L33-istsc_bnic813004": {
@@ -162878,7 +162887,7 @@
     },
     "IT-L33-istsc_bnic855006": {
       "name": "Istituto Comprensivo Statale Ilaria Alpi",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "icalpimontesarchio.edu.it",
       "confidence": 88,
       "flags": [
@@ -166025,7 +166034,7 @@
     },
     "IT-L33-istsc_bsps11000a": {
       "name": "LICEO SCIENTIFICO - LEONARDO - BRESCIA",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "liceoleonardobs.it",
       "confidence": 93,
       "flags": [
@@ -174500,13 +174509,13 @@
     },
     "IT-L33-istsc_fepc01000e": {
       "name": "LICEO CLASSICO - LC LICEO GINNASIO 'G.CEVOLANI'",
-      "provider": "istruzione-miur-tenant",
-      "domain": "liceocevolani.edu.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "liceocevolani.it",
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -175928,16 +175937,26 @@
         "provider_classified"
       ]
     },
-    "IT-L33-istsc_fiic868003": {
-      "name": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO VINCI",
+    "IT-L33-istsc_fiic867007": {
+      "name": "ISTITUTO COMPRENSIVO CERRETO GUIDI",
       "provider": "google",
-      "domain": "virgilioempoli.edu.it",
-      "confidence": 93,
+      "domain": "iccerretoguidi.edu.it",
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
+      ]
+    },
+    "IT-L33-istsc_fiic868003": {
+      "name": "I.C. Vinci e Capraia e Limite",
+      "provider": "pa-contractor-private",
+      "domain": "icvinci.edu.it",
+      "confidence": 85,
+      "flags": [
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L33-istsc_fiis00100r": {
@@ -176003,7 +176022,7 @@
     "IT-L33-istsc_fiis00700q": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO TECNICO AGRARIO STATALE",
       "provider": "google",
-      "domain": "agrariofirenze.edu.it",
+      "domain": "agrariofirenze.eu",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -180500,12 +180519,14 @@
     },
     "IT-L33-istsc_leic87500x": {
       "name": "Istituto Comprensivo Statale TRICASE",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "apuliascuola.edu.it",
-      "confidence": 50,
+      "confidence": 95,
       "flags": [
-        "no_spf",
-        "provider_classified"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_leic87700g": {
@@ -181088,14 +181109,13 @@
     },
     "IT-L33-istsc_liee076005": {
       "name": "DIREZIONE DIDATTICA - CD LOC. GHIACCIONI",
-      "provider": "istruzione-miur-tenant",
-      "domain": "2circolopiombino.edu.it",
-      "confidence": 80,
+      "provider": "pa-contractor-private",
+      "domain": "22ddalbertomario.it",
+      "confidence": 85,
       "flags": [
-        "spf_strict",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L33-istsc_liic803009": {
@@ -186070,11 +186090,11 @@
       "name": "ISTITUTO COMPRENSIVO - RICCARDO MASSA",
       "provider": "google",
       "domain": "icriccardomassa.edu.it",
-      "confidence": 53,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
         "spf_softfail",
-        "mx_spf_mismatch",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -189228,17 +189248,6 @@
       "name": "ISTITUTO COMPRENSIVO FIORANO",
       "provider": "google",
       "domain": "icbursi.edu.it",
-      "confidence": 88,
-      "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
-      ]
-    },
-    "IT-L33-istsc_moic83300x": {
-      "name": "ISTITUTO COMPRENSIVO - I.C. FERRARI MARANELLO",
-      "provider": "google",
-      "domain": "icferrarimaranello.edu.it",
       "confidence": 88,
       "flags": [
         "spf_softfail",
@@ -199066,13 +199075,12 @@
     },
     "IT-L33-istsc_pgic842001": {
       "name": "ISTITUTO COMPRENSIVO - 'DELLA GENGA-ALIGHIERI'",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icdellagengaalighieri.gov.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "icspoleto1.edu.it",
+      "confidence": 55,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -200419,14 +200427,13 @@
     },
     "IT-L33-istsc_poic80800b": {
       "name": "ISTITUTO COMPRENSIVO - P. MASCAGNI",
-      "provider": "google",
+      "provider": "pa-contractor-private",
       "domain": "mascagniprato.edu.it",
-      "confidence": 93,
+      "confidence": 85,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L33-istsc_poic809007": {
@@ -200760,13 +200767,12 @@
     },
     "IT-L33-istsc_pric813002": {
       "name": "ISTITUTO COMPRENSIVO - I.C. DI FONTANELLATO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icfontanellatoefontevivo.gov.it",
-      "confidence": 80,
+      "provider": "microsoft",
+      "domain": "icfontanellatoefontevivo.edu.it",
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -200828,13 +200834,12 @@
     },
     "IT-L33-istsc_pric819001": {
       "name": "ISTITUTO COMPRENSIVO - IST. COMPRENSIVO TRAVERSETOLO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "ictraversetolo.gov.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "ictraversetolo.edu.it",
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -201219,9 +201224,8 @@
       "name": "DIREZIONE DIDATTICA - CD FANO S.ORSO",
       "provider": "google",
       "domain": "santorsofano.edu.it",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -204247,15 +204251,12 @@
     },
     "IT-L33-istsc_rcis03200c": {
       "name": "Istituto Istruzione Superiore \"Einaudi-Alvaro\"",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "iiseinaudialvaropalmi.edu.it",
-      "confidence": 58,
+      "confidence": 50,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_mismatch",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-L33-istsc_rcis033008": {
@@ -207071,7 +207072,7 @@
     },
     "IT-L33-istsc_rmic8at005": {
       "name": "ISTITUTO COMPRENSIVO - DON LORENZO MILANI",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "icdonlorenzomilani.edu.it",
       "confidence": 88,
       "flags": [
@@ -209227,10 +209228,11 @@
       "name": "Istituto Comprensivo Enea",
       "provider": "google",
       "domain": "ic-enea.edu.it",
-      "confidence": 73,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
         "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -211290,9 +211292,10 @@
       "name": "ISTITUTO COMPRENSIVO - POLESELLA",
       "provider": "google",
       "domain": "icpolesella.net.in",
-      "confidence": 90,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -212067,18 +212070,6 @@
         "autodiscover_confirms"
       ]
     },
-    "IT-L33-istsc_saic89600t": {
-      "name": "ISTITUTO COMPRENSIVO - IST.COMPR. SALA CONSILINA",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icsalaconsilina.edu.it",
-      "confidence": 80,
-      "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
-        "provider_classified"
-      ]
-    },
     "IT-L33-istsc_saic89700n": {
       "name": "ISTITUTO COMPRENSIVO - IST.COMPR. TEGGIANO",
       "provider": "google",
@@ -212665,11 +212656,10 @@
     },
     "IT-L33-istsc_saps15000v": {
       "name": "LICEO SCIENTIFICO - 'RENATO CACCIOPPOLI'",
-      "provider": "google",
+      "provider": "independent",
       "domain": "liceoscafati.it",
-      "confidence": 55,
+      "confidence": 50,
       "flags": [
-        "multiple_mx",
         "no_spf",
         "provider_classified"
       ]
@@ -214257,12 +214247,13 @@
     },
     "IT-L33-istsc_ssic805004": {
       "name": "ISTITUTO COMPRENSIVO - ANNA COMPAGNONE",
-      "provider": "aruba",
+      "provider": "istruzione-miur-tenant",
       "domain": "istitutocomprensivopalau.edu.it",
-      "confidence": 90,
+      "confidence": 80,
       "flags": [
         "spf_strict",
         "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -214861,13 +214852,11 @@
     },
     "IT-L33-istsc_svic80100e": {
       "name": "ISTITUTO COMPRENSIVO - IST. COMPRENSIVO DI SASSELLO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icsassello.gov.it",
-      "confidence": 80,
+      "provider": "aruba",
+      "domain": "icsassello.edu.it",
+      "confidence": 50,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -216659,13 +216648,12 @@
     },
     "IT-L33-istsc_toic84200d": {
       "name": "ISTITUTO COMPRENSIVO - I. C. BRICHERASIO - A. CAFFARO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "iccaffarobricherasio.edu.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "icbricherasio.edu.it",
+      "confidence": 55,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -222579,10 +222567,11 @@
       "name": "I.C LIVORNO-TRONZANO",
       "provider": "google",
       "domain": "iclf.edu.it",
-      "confidence": 55,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -224555,11 +224544,10 @@
     },
     "IT-L33-istsc_viis00900n": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - IS 'MARTINI' SCHIO",
-      "provider": "google",
+      "provider": "independent",
       "domain": "martini.edu.it",
-      "confidence": 55,
+      "confidence": 50,
       "flags": [
-        "multiple_mx",
         "no_spf",
         "provider_classified"
       ]
@@ -226485,13 +226473,12 @@
     },
     "IT-L33-istsc_vvic824005": {
       "name": "ISTITUTO COMPRENSIVO - I.C. I.LARUSSA",
-      "provider": "istruzione-miur-tenant",
-      "domain": "ictedeschi.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "ictedeschi.edu.it",
+      "confidence": 55,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -226730,10 +226717,10 @@
       "name": "Istituto Tecnico Commerciale di Brunico",
       "provider": "google",
       "domain": "wfo-bruneck.info",
-      "confidence": 55,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -227527,11 +227514,12 @@
     },
     "IT-L33-lff_TN": {
       "name": "Liceo Fabio Filzi di Rovereto",
-      "provider": "independent",
-      "domain": "filzi.it",
-      "confidence": 90,
+      "provider": "google",
+      "domain": "liceofilzi.it",
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -228812,7 +228800,7 @@
     },
     "IT-L34-acrfs": {
       "name": "Apsp Casa di Riposo Fie allo Sciliar",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "seniorenzentrum.it",
       "confidence": 90,
       "flags": [
@@ -229785,9 +229773,9 @@
       "name": "Azienda Pubblica di Servizi alla Persona Seneca",
       "provider": "regional-public",
       "domain": "asp-seneca.it",
-      "confidence": 75,
+      "confidence": 85,
       "flags": [
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -230362,10 +230350,10 @@
       "name": "ASP Solidarieta' - Mons. D. Cadore",
       "provider": "unknown",
       "domain": "aspsolidarieta.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -231102,13 +231090,13 @@
     },
     "IT-L34-crca": {
       "name": "Casa di Riposo Citta' di Asti",
-      "provider": "unknown",
+      "provider": "regional-public",
       "domain": "casadiriposo.asti.it",
-      "confidence": 15,
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-L34-crcgs": {
@@ -232597,10 +232585,9 @@
       "name": "I.P.A.B. Opera Pia Collegio di Maria",
       "provider": "local-isp",
       "domain": "operapiacinisi.it",
-      "confidence": 88,
+      "confidence": 50,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -232980,13 +232967,13 @@
     },
     "IT-L34-ivillabe": {
       "name": "Ipab Villa Betania",
-      "provider": "unknown",
+      "provider": "local-isp",
       "domain": "villabetania.agrigento.it",
-      "confidence": 15,
+      "confidence": 80,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "independent_mx_with_cloud_spf",
+        "provider_classified"
       ]
     },
     "IT-L34-ivsvi": {
@@ -233237,14 +233224,13 @@
     },
     "IT-L34-oprdm": {
       "name": "Opere Pie Riunite Devoto Marini Sivori",
-      "provider": "google",
+      "provider": "unknown",
       "domain": "operepielavagna.it",
-      "confidence": 93,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-L34-oprs_028": {
@@ -236027,13 +236013,14 @@
     },
     "IT-L36-cpgd": {
       "name": "Consorzio del Parco Grazia Deledda",
-      "provider": "unknown",
+      "provider": "google",
       "domain": "old.comune.nuoro.it",
-      "confidence": 15,
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-L36-cpl_024": {
@@ -236833,10 +236820,10 @@
       "name": "SOCIETA' ECOLOGIA TERRITORIO AMBIENTE SPA",
       "provider": "independent",
       "domain": "setaspa.com",
-      "confidence": 50,
+      "confidence": 80,
       "flags": [
         "spf_strict",
-        "mx_spf_mismatch",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "autodiscover_suggests:microsoft"
       ]
@@ -239211,8 +239198,8 @@
     },
     "IT-L37-F21ME6OU": {
       "name": "FLEGREA LAVORO SPA",
-      "provider": "independent",
-      "domain": "flegrealavoro.com",
+      "provider": "local-isp",
+      "domain": "flegrealavoro.portaletrasparenza.net",
       "confidence": 88,
       "flags": [
         "spf_softfail",
@@ -240445,13 +240432,14 @@
     },
     "IT-L37-ML34846M": {
       "name": "Azienda Speciale Milazzo Servizi",
-      "provider": "unknown",
+      "provider": "aruba",
       "domain": "milazzo.servizi.it",
-      "confidence": 15,
+      "confidence": 83,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L37-MOO2BXHE": {
@@ -241239,7 +241227,7 @@
     },
     "IT-L37-QYUU47Q3": {
       "name": "Società Trasporti Pubblici Brindisi s.p.a",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "stpbrindisi.it",
       "confidence": 90,
       "flags": [
@@ -241832,10 +241820,11 @@
       "name": "Azienda Territoriale per l'Edilizia Residenziale di Gorizia",
       "provider": "unknown",
       "domain": "gorizia.aterfvg.it",
-      "confidence": 15,
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
         "provider_unknown"
       ]
     },
@@ -241907,13 +241896,14 @@
     },
     "IT-L37-V22ARJHU": {
       "name": "AZIENDA SPECIALE MULTISERVIZI NARNI",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "aspemnarni.it",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L37-V30O93S6": {
@@ -242094,14 +242084,14 @@
     },
     "IT-L37-VX1SBGZN": {
       "name": "CONGREGAZIONE DELLE SUORE INFERMIERE DELL'ADDOLORATA",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "valduce.it",
       "confidence": 83,
       "flags": [
         "multiple_mx",
         "spf_softfail",
-        "mx_spf_match",
-        "provider_unknown",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
         "provider_via_gateway_spf"
       ]
     },
@@ -242650,7 +242640,7 @@
     "IT-L37-ZV7OSJOH": {
       "name": "UNILAV SCPA",
       "provider": "aruba",
-      "domain": "unilavspa.it",
+      "domain": "unilavspa.portaletrasparenza.net",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -244362,13 +244352,14 @@
     },
     "IT-L37-azspclca": {
       "name": "Azienda di Servizi alla Persona Casa Leandra di Canneto Sull' Oglio",
-      "provider": "unknown",
+      "provider": "pa-contractor-private",
       "domain": "asp.canneto.mn.it",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-L37-barsas": {
@@ -244421,7 +244412,7 @@
     },
     "IT-L37-bmspa": {
       "name": "Brescia Mobilita' Spa",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "bresciamobilita.it",
       "confidence": 85,
       "flags": [
@@ -244433,7 +244424,7 @@
     },
     "IT-L37-bstspa": {
       "name": "Brescia Trasporti S.P.A.",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "bresciamobilita.it",
       "confidence": 85,
       "flags": [
@@ -247262,7 +247253,7 @@
     },
     "IT-L37-mbsrl": {
       "name": "Metro Brescia Srl",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "bresciamobilita.it",
       "confidence": 85,
       "flags": [
@@ -249109,7 +249100,7 @@
     },
     "IT-L38-cnz_pvdt": {
       "name": "Parco Lombardo della Valle del Ticino",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "ente.parcoticino.it",
       "confidence": 90,
       "flags": [
@@ -249430,7 +249421,7 @@
     },
     "IT-L38-eordc_": {
       "name": "Ente Parco Regionale dei Campi Flegrei",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "parcodeicampiflegrei.it",
       "confidence": 88,
       "flags": [
@@ -251856,9 +251847,11 @@
       "name": "Conservatorio di Como",
       "provider": "google",
       "domain": "conservatoriocomo.it",
-      "confidence": 70,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -252489,7 +252482,7 @@
     },
     "IT-L43-isl_058": {
       "name": "Istituto Superiore per Le Industrie Artistiche di Roma",
-      "provider": "independent",
+      "provider": "google",
       "domain": "isiaroma.it",
       "confidence": 50,
       "flags": [
@@ -253458,9 +253451,11 @@
       "name": "Consiglio di Bacino Sinistra Piave",
       "provider": "independent",
       "domain": "bacinosp.it",
-      "confidence": 50,
+      "confidence": 93,
       "flags": [
-        "no_spf",
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -253920,13 +253915,15 @@
     },
     "IT-L47-8FL5MZFG": {
       "name": "STRUTTURA DEL COMMISSARIO STRAORDINARIO ART. 42 BIS D.L. 23/2020",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "nos.ospedale.siracusa.it",
-      "confidence": 15,
+      "confidence": 83,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "multi_provider_spf:aws+microsoft",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L47-8UIFPO9K": {
@@ -254713,7 +254710,7 @@
     },
     "IT-L7-R6I7ZSER": {
       "name": "AZIENDA SANITARIA TERRITORIALE DI PESARO E URBINO",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "astpu.marche.it",
       "confidence": 90,
       "flags": [
@@ -255279,7 +255276,7 @@
     },
     "IT-L7-asl_na2n": {
       "name": "Azienda Sanitaria Locale Napoli 2 Nord",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "aslnapoli2nord.it",
       "confidence": 90,
       "flags": [
@@ -255424,7 +255421,7 @@
     },
     "IT-L7-asp_cz": {
       "name": "Azienda Sanitaria Provinciale di Catanzaro",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "asp.cz.it",
       "confidence": 90,
       "flags": [
@@ -255645,10 +255642,12 @@
       "name": "Azienda Unita' Sanitaria Locale di Frosinone",
       "provider": "aruba",
       "domain": "asl.fr.it",
-      "confidence": 85,
+      "confidence": 83,
       "flags": [
-        "mx_spf_match",
-        "provider_classified"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L7-ausl_mo": {
@@ -255771,7 +255770,7 @@
     },
     "IT-L8-092": {
       "name": "ARNAS G. Brotzu",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "aobrotzu.it",
       "confidence": 50,
       "flags": [
@@ -256081,7 +256080,7 @@
     },
     "IT-L8-aosca_pz": {
       "name": "Azienda Ospedaliera San Carlo di Potenza",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "ospedalesancarlo.it",
       "confidence": 80,
       "flags": [
@@ -256092,13 +256091,14 @@
     },
     "IT-L8-aoscc_cn": {
       "name": "AZIENDA OSPEDALIERA SANTA CROCE E CARLE",
-      "provider": "pa-contractor-private",
+      "provider": "unknown",
       "domain": "ospedale.cuneo.it",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
+        "provider_unknown",
         "provider_via_gateway_spf"
       ]
     },
@@ -256374,7 +256374,7 @@
     },
     "IT-L8-asstb": {
       "name": "Azienda Socio Sanitaria Territoriale Degli Spedali Civili di Brescia",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "asst-spedalicivili.it",
       "confidence": 88,
       "flags": [
@@ -256670,7 +256670,7 @@
     },
     "IT-L8-asstvo": {
       "name": "Azienda Socio Sanitaria Territoriale della Valle Olona",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "asst-valleolona.it",
       "confidence": 80,
       "flags": [
@@ -256790,7 +256790,7 @@
     },
     "IT-L8-ftgml_0": {
       "name": "Fondazione Toscana Gabriele Monasterio per La Ricerca Medica e di Sanita Pubblica",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "monasterio.it",
       "confidence": 78,
       "flags": [
@@ -256865,10 +256865,10 @@
       "name": "IRCCS Burlo Garofolo di Trieste",
       "provider": "unknown",
       "domain": "burlo.trieste.it",
-      "confidence": 83,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_unknown",
         "provider_via_gateway_spf"
@@ -258843,7 +258843,7 @@
     },
     "IT-S01-bsi": {
       "name": "Brescia Infrastrutture S.R.L.",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "bresciainfrastrutture.it",
       "confidence": 95,
       "flags": [
@@ -262143,13 +262143,14 @@
     },
     "IT-SA-GIQCXIL5": {
       "name": "Fondazione per la Promozione dell'Università nel Ponente Ligure (P.U.PO.LI.)",
-      "provider": "unknown",
+      "provider": "pa-contractor-private",
       "domain": "imperia.unige.it",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-SA-GMBRXP8Q": {
@@ -263019,14 +263020,13 @@
     },
     "IT-SA-MJ1QCYCA": {
       "name": "Campus Reggio SRL",
-      "provider": "microsoft",
+      "provider": "unknown",
       "domain": "campusreggio.comune.re.it",
-      "confidence": 93,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-SA-MJSP89IF": {

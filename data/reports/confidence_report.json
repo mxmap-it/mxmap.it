@@ -1,50 +1,49 @@
 {
   "country": "IT",
-  "n": 22935,
-  "mean": 0.808,
+  "n": 22934,
+  "mean": 0.809,
   "median": 0.9,
   "mean_nonzero": 0.858,
   "buckets": {
-    "0.90-1.00 (molto alta)": 12090,
-    "0.80-0.89 (alta)": 8101,
-    "0.60-0.79 (media)": 1307,
-    "0.00 (nulla / unknown)": 1323,
-    "0.01-0.59 (bassa)": 114
+    "0.90-1.00 (molto alta)": 12116,
+    "0.80-0.89 (alta)": 8090,
+    "0.60-0.79 (media)": 1304,
+    "0.00 (nulla / unknown)": 1308,
+    "0.01-0.59 (bassa)": 116
   },
   "rules": {
-    "mx_spf": 12090,
-    "dom_mx_spf": 2186,
-    "spf_gw": 277,
-    "mx_only": 5915,
-    "no_mx": 642,
+    "mx_spf": 12116,
+    "dom_mx_spf": 2155,
+    "spf_gw": 288,
+    "mx_only": 5935,
+    "no_mx": 626,
     "dkim_gw": 7,
-    "gateway_no_primary": 681,
-    "fallback": 43,
-    "frgn_mx_spf": 791,
-    "dom_mx_only": 228,
-    "frgn_mx_only": 69,
-    "dkim_spf": 4,
-    "spf_only": 2
+    "gateway_no_primary": 682,
+    "fallback": 47,
+    "frgn_mx_spf": 784,
+    "dom_mx_only": 225,
+    "frgn_mx_only": 69
   },
   "jurisdiction": {
-    "foreign": 11554,
-    "domestic": 10392,
-    "mixed": 238,
-    "unknown": 751
+    "foreign": 11575,
+    "domestic": 10412,
+    "mixed": 243,
+    "unknown": 704
   },
-  "domestic_mx_override": 198,
-  "bounce_candidates": 114,
+  "domestic_mx_override": 203,
+  "bounce_candidates": 116,
   "bounce_by_provider": {
-    "pa-contractor-private": 17,
+    "pa-contractor-private": 20,
     "independent": 63,
     "ovh": 1,
     "aruba": 23,
-    "microsoft": 10
+    "microsoft": 8,
+    "google": 1
   },
   "bounce_by_jurisdiction": {
-    "unknown": 46,
-    "foreign": 40,
-    "domestic": 28
+    "domestic": 34,
+    "unknown": 40,
+    "foreign": 42
   },
   "provider_confidence": {
     "microsoft": 0.923,
@@ -52,15 +51,15 @@
     "local-isp": 0.801,
     "unknown": 0.0,
     "google": 0.871,
-    "aruba": 0.885,
+    "aruba": 0.884,
     "seeweb": 0.842,
-    "pa-contractor-private": 0.745,
+    "pa-contractor-private": 0.744,
     "register-it": 0.8,
     "ovh": 0.894,
     "ionos": 0.9,
+    "regional-public": 0.866,
     "aws": 0.86,
     "gandi": 0.9,
-    "regional-public": 0.866,
     "zoho": 0.9,
     "infomaniak": 0.9,
     "hetzner": 0.8,
