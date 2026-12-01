@@ -1,0 +1,302 @@
+{
+  "n_purged": 27,
+  "items": [
+    {
+      "id": "IT-L1-asde",
+      "name": "Agenzia Sarda Delle Entrate",
+      "codice_ipa": "asde",
+      "seed_domain": "agenziasardaentrate.it",
+      "claimed_domain": "pec.regione.sardegna.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.sardegna.it",
+      "old_mx": "mx.pec.aruba.it",
+      "old_provider": "aruba",
+      "old_reason": "MX record (mx.pec.aruba.it) matches Aruba"
+    },
+    {
+      "id": "IT-L1-usrpsaq",
+      "name": "Ufficio Speciale per La Ricostruzione Post Sisma 2016 per La Regione Abruzzo",
+      "codice_ipa": "usrpsaq",
+      "seed_domain": "sisma2016abruzzo.it",
+      "claimed_domain": "pec.regione.abruzzo.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.abruzzo.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L18-uc_vigno",
+      "name": "Unione Terre di Castelli",
+      "codice_ipa": "uc_vigno",
+      "seed_domain": "unione.terredicastelli.mo.it",
+      "claimed_domain": "unione-terre-di-castelli.it",
+      "reject_reason": "unrelated",
+      "old_mx": "",
+      "old_provider": "independent",
+      "old_reason": "MX () is self-hosted"
+    },
+    {
+      "id": "IT-L19-arilavo",
+      "name": "Agenzia Regionale per Il Lavoro",
+      "codice_ipa": "arilavo",
+      "seed_domain": "agenzialavoro.emr.it",
+      "claimed_domain": "postacert.regione.emilia-romagna.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.emilia-romagna.it",
+      "old_mx": "mx.cert.legalmail.it",
+      "old_provider": "independent",
+      "old_reason": "MX (mx.cert.legalmail.it) is self-hosted"
+    },
+    {
+      "id": "IT-L2-arcdc_sa",
+      "name": "Agenzia Regionale Conservatoria Delle Coste della Sardegna",
+      "codice_ipa": "arcdc_sa",
+      "seed_domain": "sardegnaambiente.it",
+      "claimed_domain": "regione.sardegna.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.sardegna.it",
+      "old_mx": "mx-ras.regione.sardegna.it",
+      "old_provider": "independent",
+      "old_reason": "MX (mx-ras.regione.sardegna.it) is self-hosted"
+    },
+    {
+      "id": "IT-L2-arpas_ca",
+      "name": "Agenzia Regionale per la Protezione dell'Ambiente della Sardegna",
+      "codice_ipa": "arpas_ca",
+      "seed_domain": "sardegnaambiente.it",
+      "claimed_domain": "regione.sardegna.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.sardegna.it",
+      "old_mx": "mx-ras.regione.sardegna.it",
+      "old_provider": "independent",
+      "old_reason": "MX (mx-ras.regione.sardegna.it) is self-hosted"
+    },
+    {
+      "id": "IT-L33-EEYO9QFD",
+      "name": "Centro Regionale Istruzione Adulti",
+      "codice_ipa": "eeyo9qfd",
+      "seed_domain": "cria.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-ICBO",
+      "name": "Istituto Comprensivo Bolzano 4 - Oltrisarco",
+      "codice_ipa": "icbo",
+      "seed_domain": "icbz4.edu.it",
+      "claimed_domain": "scuola.alto-adige.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it",
+      "old_mx": "mx07-0067de01.pphosted.com",
+      "old_provider": "microsoft",
+      "old_reason": "MX is proofpoint gateway; SPF+DKIM confirm microsoft"
+    },
+    {
+      "id": "IT-L33-ITECB",
+      "name": "Istituto di Istruzione Secondaria di II Grado Cesare Battisti",
+      "codice_ipa": "itecb",
+      "seed_domain": "iisscesarebattisti.edu.it",
+      "claimed_domain": "scuola.alto-adige.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it",
+      "old_mx": "mx07-0067de01.pphosted.com",
+      "old_provider": "microsoft",
+      "old_reason": "MX is proofpoint gateway; SPF+DKIM confirm microsoft"
+    },
+    {
+      "id": "IT-L33-icbcs_bz",
+      "name": "Istituto Comprensivo Bolzano 1 Centro Storico",
+      "codice_ipa": "icbcs_bz",
+      "seed_domain": "icbz1.edu.it",
+      "claimed_domain": "scuola.alto-adige.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it",
+      "old_mx": "mx07-0067de01.pphosted.com",
+      "old_provider": "microsoft",
+      "old_reason": "MX is proofpoint gateway; SPF+DKIM confirm microsoft"
+    },
+    {
+      "id": "IT-L33-icsvm_bz",
+      "name": "Istituto Comprensivo San Vigilio di Marebbe",
+      "codice_ipa": "icsvm_bz",
+      "seed_domain": "direziunalplan.it",
+      "claimed_domain": "schule.suedtirol.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:schule.suedtirol.it",
+      "old_mx": "mx07-0067de01.pphosted.com",
+      "old_provider": "microsoft",
+      "old_reason": "MX is proofpoint gateway; SPF+DKIM confirm microsoft"
+    },
+    {
+      "id": "IT-L33-ipbp_",
+      "name": "Istituto Pluricomprensivo Brunico-val Pusteria",
+      "codice_ipa": "ipbp_",
+      "seed_domain": "ipcbrunico.it",
+      "claimed_domain": "scuola.alto-adige.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it",
+      "old_mx": "mx07-0067de01.pphosted.com",
+      "old_provider": "microsoft",
+      "old_reason": "MX is proofpoint gateway; SPF+DKIM confirm microsoft"
+    },
+    {
+      "id": "IT-L33-isajm_",
+      "name": "Istituzione Scolastica Abbe J.M. Treves",
+      "codice_ipa": "isajm_",
+      "seed_domain": "ajmtreves.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-isapdcao",
+      "name": "Istituzione scolastica Abbé Prosper Duc",
+      "codice_ipa": "isapdcao",
+      "seed_domain": "prosperduc.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-iscme_",
+      "name": "Istituzione scolastica Ottavio Jacquemet",
+      "codice_ipa": "iscme_",
+      "seed_domain": "ojacquemet.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-iscmm_",
+      "name": "Istituzione Scolastica Unite Des Communes Valdotaines Mont Rose A.",
+      "codice_ipa": "iscmm_",
+      "seed_domain": "mrosea.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-iscmm_bv",
+      "name": "Istituzione Scolastica Unite Des Communes Valdotaines Mont Emilius 1",
+      "codice_ipa": "iscmm_bv",
+      "seed_domain": "memilius1.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-iscmv_",
+      "name": "Istituzione Scolastica Valdigne Mont-Blanc",
+      "codice_ipa": "iscmv_",
+      "seed_domain": "valdignemb.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-isem_",
+      "name": "Istituzione Scolastica Eugenia Martinet",
+      "codice_ipa": "isem_",
+      "seed_domain": "eugeniamartinet.it",
+      "claimed_domain": "regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "smtp1.invallee.it",
+      "old_provider": "microsoft",
+      "old_reason": "MX is invallee gateway; SPF+DKIM confirm microsoft"
+    },
+    {
+      "id": "IT-L33-isjc_",
+      "name": "Istituzione Scolastica Jean-baptiste Cerlogne",
+      "codice_ipa": "isjc_",
+      "seed_domain": "jbcerlogne.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-isle",
+      "name": "Istituzione Scolastica Luigi Einaudi",
+      "codice_ipa": "isle",
+      "seed_domain": "leinaudi.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-iswm_",
+      "name": "ISTITUZIONE SCOLASTICA ELIO REINOTTI",
+      "codice_ipa": "iswm_",
+      "seed_domain": "ereinotti.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-itr",
+      "name": "Istituto Tecnico-professionale Regionale",
+      "codice_ipa": "itr",
+      "seed_domain": "cgex.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L33-lseb_",
+      "name": "Liceo Scientifico Edouard Berard",
+      "codice_ipa": "lseb_",
+      "seed_domain": "lberard.edu.it",
+      "claimed_domain": "pec.regione.vda.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:regione.vda.it",
+      "old_mx": "mail.telecompost.it",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.telecompost.it) hosted on Local ISP (Telecom Italia IDC (IT))"
+    },
+    {
+      "id": "IT-L35-ucc",
+      "name": "Unioncamere Calabria",
+      "codice_ipa": "ucc",
+      "seed_domain": "uc-cal.camcom.gov.it",
+      "claimed_domain": "unioncamere-calabria.it",
+      "reject_reason": "unrelated",
+      "old_mx": "alt1.aspmx.l.google.com",
+      "old_provider": "google",
+      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+    },
+    {
+      "id": "IT-L37-eal",
+      "name": "Ecologia e Ambiente",
+      "codice_ipa": "eal",
+      "seed_domain": "atopa5.it",
+      "claimed_domain": "ecologia-e-ambiente.it",
+      "reject_reason": "unrelated",
+      "old_mx": "fb.mail.gandi.net",
+      "old_provider": "independent",
+      "old_reason": "MX (fb.mail.gandi.net, spool.mail.gandi.net) is self-hosted"
+    },
+    {
+      "id": "IT-L38-egdap",
+      "name": "Ente di Gestione Delle Aree Protette Delle Alpi Cozie",
+      "codice_ipa": "egdap",
+      "seed_domain": "parchialpicozie.it",
+      "claimed_domain": "cert.ruparpiemonte.it",
+      "reject_reason": "pa_shared_platform_out_of_scope:ruparpiemonte.it",
+      "old_mx": "mx.cert.legalmail.it",
+      "old_provider": "independent",
+      "old_reason": "MX (mx.cert.legalmail.it) is self-hosted"
+    }
+  ]
+}
