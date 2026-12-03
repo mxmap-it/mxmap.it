@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-01 23:43 UTC",
+ "generated_at": "2026-12-03 04:27 UTC",
  "country": "IT",
- "total_entities": 22934,
- "anomalies_total": 1463,
- "anomalies_pct": 6.38,
+ "total_entities": 22935,
+ "anomalies_total": 1461,
+ "anomalies_pct": 6.37,
  "by_type": {
   "no_mx": 623,
-  "gateway_no_primary": 685,
-  "low_confidence": 116,
-  "geo_unknown": 81
+  "gateway_no_primary": 686,
+  "low_confidence": 115,
+  "geo_unknown": 79
  },
  "by_type_label": {
   "no_mx": "Nessun MX",
@@ -17,15 +17,15 @@
   "low_confidence": "Bassa confidenza (<0,60)"
  },
  "by_provider": {
-  "unknown": 1308,
-  "independent": 93,
+  "unknown": 1309,
+  "independent": 91,
   "aruba": 23,
   "pa-contractor-private": 20,
-  "microsoft": 16,
+  "microsoft": 15,
   "google": 2,
   "ovh": 1
  },
- "classified_but_anomalous": 155,
+ "classified_but_anomalous": 152,
  "entries": [
   {
    "name": "ISTITUTO COMPRENSIVO  SANTE GIUFFRIDA - DON LA MELA",
@@ -3868,6 +3868,17 @@
    "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
+   "name": "Comune di Crevalcore",
+   "domain": "comune.crevalcore.bo.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "gateway_no_primary"
+   ],
+   "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
+   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+  },
+  {
    "name": "Comune di Crognaleto",
    "domain": "comune.crognaleto.te.it",
    "provider": "unknown",
@@ -3877,17 +3888,6 @@
    ],
    "mx": null,
    "reason": "cleared by is_legit gate: unrelated"
-  },
-  {
-   "name": "Comune di Cureggio",
-   "domain": "comune.cureggio.no.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "no_mx"
-   ],
-   "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Dignano",
@@ -4514,7 +4514,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Guiglia",
@@ -4580,7 +4580,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 6 candidates; none yielded MX"
+   "reason": "search engine returned 5 candidates; none yielded MX"
   },
   {
    "name": "Comune di Lapedona",
@@ -4591,7 +4591,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Latisana",
@@ -4679,7 +4679,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "search engine returned 6 candidates; none yielded MX"
   },
   {
    "name": "Comune di Lozio",
@@ -4910,7 +4910,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 6 candidates; none yielded MX"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Martignacco",
@@ -6637,7 +6637,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 6 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Sagrado",
@@ -7102,17 +7102,6 @@
    "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
-   "name": "Comune di Scanno",
-   "domain": "comune.scanno.aq.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "no_mx"
-   ],
-   "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
-  },
-  {
    "name": "Comune di Schilpario",
    "domain": "comune.schilpario.bg.it",
    "provider": "unknown",
@@ -7342,6 +7331,17 @@
    ],
    "mx": "mx-01-eu-central-1.prod.hydra.sophos.com",
    "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+  },
+  {
+   "name": "Comune di Subiaco",
+   "domain": "comune.subiaco.rm.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "no_mx"
+   ],
+   "mx": null,
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Sulzano",
@@ -8199,7 +8199,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "search engine returned 6 candidates; none yielded MX"
   },
   {
    "name": "Comune di Ruda",
@@ -8309,7 +8309,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Picciano",
@@ -8453,17 +8453,6 @@
    ],
    "mx": null,
    "reason": "cleared by is_legit gate: unrelated"
-  },
-  {
-   "name": "Comune di Zuccarello",
-   "domain": "comunezuccarello.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "no_mx"
-   ],
-   "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comunica Soc Cons a R L",
@@ -9434,6 +9423,17 @@
    "reason": "cleared by is_legit gate: unrelated"
   },
   {
+   "name": "Scuola Professionale per L'Economia Domestica e Agroalimentare Corces e Scuola Professionale per L'Agricoltura Fuerstenburg Con Sede a Burgusio",
+   "domain": "fachschule-direktion-fuerstenburg.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "no_mx"
+   ],
+   "mx": null,
+   "reason": "cleared by is_legit gate: unrelated"
+  },
+  {
    "name": "Scuola Professionale per La Frutti- Viti- e Orticoltura Laimburg Con Sede a Vadena",
    "domain": "fachschule-laimburg.it",
    "provider": "unknown",
@@ -9464,7 +9464,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Consorzio Acquedotto Intercomunale del Peschiera",
@@ -10756,6 +10756,17 @@
   {
    "name": "Istituzione Scolastica Unite Des Communes Valdotaines Mont Rose A.",
    "domain": "mrosea.edu.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "no_mx"
+   ],
+   "mx": null,
+   "reason": "cleared by is_legit gate: unrelated"
+  },
+  {
+   "name": "Fondazione Museo di Fotografia Contemporanea",
+   "domain": "mufoco.org",
    "provider": "unknown",
    "confidence": 0.0,
    "anomaly": [
@@ -12731,7 +12742,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Agenzia Regionale per la Protezione dell'Ambiente della Sardegna",
@@ -12742,7 +12753,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Agenzia Forestale Regionale per Lo Sviluppo del Territorio e dell'Ambiente della Sardegna",
@@ -14418,6 +14429,17 @@
    "reason": "cleared by is_legit gate: unrelated"
   },
   {
+   "name": "ARAP SERVIZI S.R.L.",
+   "domain": "arapservizi.it",
+   "provider": "aruba",
+   "confidence": 0.4,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "cloudscan24.ilger.com",
+   "reason": "MX is ilger gateway; autodiscover points to aruba"
+  },
+  {
    "name": "Azienda di Servizi alla Persona Casa Leandra di Canneto Sull' Oglio",
    "domain": "asp.canneto.mn.it",
    "provider": "pa-contractor-private",
@@ -14504,17 +14526,6 @@
    ],
    "mx": "le.epublic.it",
    "reason": "MX is epublic vendor relay; mail managed by the PA vendor (no primary cloud signal)"
-  },
-  {
-   "name": "Comune di Cavarzere",
-   "domain": "comune.cavarzere.ve.it",
-   "provider": "aruba",
-   "confidence": 0.4,
-   "anomaly": [
-    "low_confidence"
-   ],
-   "mx": "mx01.hornetsecurity.com",
-   "reason": "MX is hornetsecurity gateway; autodiscover points to aruba"
   },
   {
    "name": "Comune di Guidonia Montecelio",
@@ -15027,17 +15038,6 @@
    ],
    "mx": "as1.consorzioterrecablate.it",
    "reason": "MX (as1.consorzioterrecablate.it, as2.consorzioterrecablate.it) is self-hosted"
-  },
-  {
-   "name": "Comune di Colledimacine",
-   "domain": "comune.colledimacine.ch.it",
-   "provider": "independent",
-   "confidence": 0.5,
-   "anomaly": [
-    "low_confidence"
-   ],
-   "mx": "mx.comune.colledimacine.ch.it",
-   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
    "name": "Comune di Corno di Rosazzo",
@@ -15734,17 +15734,6 @@
    "reason": "MX (mail.parktons.com) is self-hosted"
   },
   {
-   "name": "Agenzia Regionale per La Lingua Friulana",
-   "domain": "arlef.it",
-   "provider": "independent",
-   "confidence": 0.6,
-   "anomaly": [
-    "geo_unknown"
-   ],
-   "mx": "mail.arlef.it",
-   "reason": "MX (mail.arlef.it) is self-hosted"
-  },
-  {
    "name": "Assemblea Territoriale Idrica di Siracusa",
    "domain": "atisiracusa.it",
    "provider": "independent",
@@ -15831,17 +15820,6 @@
    ],
    "mx": "localhost",
    "reason": "MX (localhost) is self-hosted"
-  },
-  {
-   "name": "Fondazione Teatro Pirandello - Valle Dei Templi",
-   "domain": "fondazioneteatropirandello.it",
-   "provider": "independent",
-   "confidence": 0.6,
-   "anomaly": [
-    "geo_unknown"
-   ],
-   "mx": "mail.fondazioneteatropirandello.it",
-   "reason": "MX (mail.fondazioneteatropirandello.it) is self-hosted"
   },
   {
    "name": "ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO SUPERIORE STATALE'G. GALILEI'",
@@ -16009,6 +15987,17 @@
    "reason": "MX (_dc-mx.fc9eddbc7616.liceorsettimo.edu.it) is self-hosted"
   },
   {
+   "name": "MIRABILIA NETWORK",
+   "domain": "mirabilianetwork.eu",
+   "provider": "independent",
+   "confidence": 0.6,
+   "anomaly": [
+    "geo_unknown"
+   ],
+   "mx": "_dc-mx.68cf6eeb2b5d.mirabilianetwork.eu",
+   "reason": "MX (_dc-mx.68cf6eeb2b5d.mirabilianetwork.eu) is self-hosted"
+  },
+  {
    "name": "ORDINE DELLE PROFESSIONI INFERMIERISTICHE PALERMO",
    "domain": "opipalermo.it",
    "provider": "independent",
@@ -16150,17 +16139,6 @@
    ],
    "mx": "istitutoberenini-edu-it.mail.protection.outlook.com",
    "reason": "MX record (istitutoberenini-edu-it.mail.protection.outlook.com) matches Microsoft"
-  },
-  {
-   "name": "Technologies for Water Services S.p.A.",
-   "domain": "twsacea.com",
-   "provider": "microsoft",
-   "confidence": 0.94,
-   "anomaly": [
-    "geo_unknown"
-   ],
-   "mx": "twsacea-com.mail.protection.outlook.com",
-   "reason": "MX record (twsacea-com.mail.protection.outlook.com) matches Microsoft"
   }
  ]
 }

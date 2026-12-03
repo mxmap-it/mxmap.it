@@ -1,5 +1,5 @@
 {
-  "n_purged": 504,
+  "n_purged": 506,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -2125,6 +2125,17 @@
       "old_reason": "MX record (comune-torino-it.mail.protection.outlook.com) matches Microsoft"
     },
     {
+      "id": "IT-L1-fmfc",
+      "name": "Fondazione Museo di Fotografia Contemporanea",
+      "codice_ipa": "fmfc",
+      "seed_domain": "mufoco.org",
+      "claimed_domain": "comune.cinisello-balsamo.mi.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
+      "old_provider": "unknown",
+      "old_reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+    },
+    {
       "id": "IT-L1-icm_rg9v",
       "name": "Istituto Culturale Mocheno",
       "codice_ipa": "icm_rg9v",
@@ -2229,6 +2240,17 @@
       "codice_ipa": "splalsav",
       "seed_domain": "fachschule-salern.it",
       "claimed_domain": "comune.varna.bz.it",
+      "reject_reason": "unrelated",
+      "old_mx": "es1.gvcc.net",
+      "old_provider": "regional-public",
+      "old_reason": "MX record (es1.gvcc.net, es2.gvcc.net) matches Italian regional public ICT"
+    },
+    {
+      "id": "IT-L1-spledbf",
+      "name": "Scuola Professionale per L'Economia Domestica e Agroalimentare Corces e Scuola Professionale per L'Agricoltura Fuerstenburg Con Sede a Burgusio",
+      "codice_ipa": "spledbf",
+      "seed_domain": "fachschule-direktion-fuerstenburg.it",
+      "claimed_domain": "comune.malles.bz.it",
       "reject_reason": "unrelated",
       "old_mx": "es1.gvcc.net",
       "old_provider": "regional-public",
@@ -2417,9 +2439,9 @@
       "seed_domain": "montanacigno.com",
       "claimed_domain": "casacalendacomune.it",
       "reject_reason": "unrelated",
-      "old_mx": "mail.h-email.net",
-      "old_provider": "local-isp",
-      "old_reason": "MX (mail.h-email.net) hosted on Local ISP (Hetzner (DE))"
+      "old_mx": "alltheemails.com",
+      "old_provider": "independent",
+      "old_reason": "MX (alltheemails.com) is self-hosted"
     },
     {
       "id": "IT-L12-CMMC",
@@ -2802,9 +2824,9 @@
       "seed_domain": "unionecastellodigerionecb.it",
       "claimed_domain": "casacalendacomune.it",
       "reject_reason": "unrelated",
-      "old_mx": "mail.h-email.net",
-      "old_provider": "local-isp",
-      "old_reason": "MX (mail.h-email.net) hosted on Local ISP (Hetzner (DE))"
+      "old_mx": "alltheemails.com",
+      "old_provider": "independent",
+      "old_reason": "MX (alltheemails.com) is self-hosted"
     },
     {
       "id": "IT-L18-uco",
@@ -4936,9 +4958,9 @@
       "seed_domain": "virgiliosrl.eu",
       "claimed_domain": "comune.anzoladellemilia.bo.it",
       "reject_reason": "unrelated",
-      "old_mx": "mx.cittametropolitana.bo.it",
-      "old_provider": "regional-public",
-      "old_reason": "MX (mx.cittametropolitana.bo.it) on AS31638 (?) -> regional-public (ASN-based override)"
+      "old_mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
+      "old_provider": "unknown",
+      "old_reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
     },
     {
       "id": "IT-L37-vspa",
