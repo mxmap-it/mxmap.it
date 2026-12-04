@@ -1,5 +1,5 @@
 {
-  "total": 22935,
+  "total": 22939,
   "average_score": 80.6,
   "high_confidence_pct": 73.8,
   "quality_passed": false,
@@ -17691,7 +17691,7 @@
     },
     "IT-C14-odipnu": {
       "name": "Ordine Degli Ingegneri della Provincia di Nuoro",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "nuoro.ordingegneri.it",
       "confidence": 88,
       "flags": [
@@ -25103,6 +25103,19 @@
         "autodiscover_confirms"
       ]
     },
+    "IT-C8-7YO9MONM": {
+      "name": "Centro Italiano di Ricerca per l'Automotive \"Fondazione AI4Iindustry",
+      "provider": "microsoft",
+      "domain": "ai4i.it",
+      "confidence": 85,
+      "flags": [
+        "spf_strict",
+        "mx_spf_match",
+        "multi_provider_spf:aws+microsoft",
+        "provider_classified",
+        "autodiscover_confirms"
+      ]
+    },
     "IT-C8-8W0Q4VWZ": {
       "name": "Agenzia  Nazionale per la Meteorologia e Climatologia - ItaliaMeteo",
       "provider": "microsoft",
@@ -30878,13 +30891,13 @@
     },
     "IT-COM-003058": {
       "name": "Comune di Cureggio",
-      "provider": "independent",
-      "domain": "cert.ruparpiemonte.it",
-      "confidence": 80,
+      "provider": "unknown",
+      "domain": "comune.cureggio.no.it",
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-COM-003060": {
@@ -81738,14 +81751,12 @@
     },
     "IT-COM-058122": {
       "name": "Comune di Fonte Nuova",
-      "provider": "microsoft",
-      "domain": "comune.fontenuova.rm.it",
-      "confidence": 95,
+      "provider": "independent",
+      "domain": "cert.fonte-nuova.it",
+      "confidence": 50,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-COM-059001": {
@@ -90498,12 +90509,13 @@
     },
     "IT-COM-066093": {
       "name": "Comune di Scanno",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "comune.scanno.aq.it",
-      "confidence": 68,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-COM-066094": {
@@ -99111,7 +99123,7 @@
     "IT-COM-078075": {
       "name": "Comune di Mangone",
       "provider": "aruba",
-      "domain": "mangone.asmenet.it",
+      "domain": "comune.mangone.cs.it",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -102496,7 +102508,7 @@
     "IT-COM-082008": {
       "name": "Comune di Baucina",
       "provider": "aruba",
-      "domain": "comune.baucina.pa.it",
+      "domain": "egov.comune.baucina.pa.it",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -110477,12 +110489,14 @@
     },
     "IT-COM-099006": {
       "name": "Comune di Mondaino",
-      "provider": "register-it",
-      "domain": "mondaino.com",
-      "confidence": 68,
+      "provider": "microsoft",
+      "domain": "comune.mondaino.rn.it",
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
-        "provider_classified"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-099008": {
@@ -112885,8 +112899,7 @@
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-COM-108025": {
@@ -118964,7 +118977,7 @@
     "IT-CONS-cfi": {
       "name": "Consorzio Farmaceutico Intercomunale",
       "provider": "aruba",
-      "domain": "consorfarm.it",
+      "domain": "consofarm.it",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -125970,8 +125983,7 @@
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-L12-cmdf": {
@@ -135762,13 +135774,12 @@
     },
     "IT-L33-58PR4QPT": {
       "name": "IC 39 LEOPARDI DORIA MINNITI",
-      "provider": "istruzione-miur-tenant",
-      "domain": "scuolaleopardi.edu.it",
-      "confidence": 80,
+      "provider": "local-isp",
+      "domain": "ic39leopardidoriaminniti.edu.it",
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -136026,13 +136037,13 @@
     },
     "IT-L33-7DUP2M8Y": {
       "name": "ISTITUTO COMPRENSIVO GUBBIO 2",
-      "provider": "unknown",
-      "domain": "secondocircologubbio.edu.it",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "icgubbio2.edu.it",
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-L33-7HSE7NE1": {
@@ -137233,14 +137244,14 @@
     },
     "IT-L33-HJ5M9AHL": {
       "name": "I.C. 3 CATULLO",
-      "provider": "aruba",
+      "provider": "independent",
       "domain": "ic3catullo.edu.it",
-      "confidence": 83,
+      "confidence": 78,
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_confirms"
+        "autodiscover_suggests:aruba"
       ]
     },
     "IT-L33-HO3UNG48": {
@@ -138706,6 +138717,17 @@
         "spf_softfail",
         "mx_spf_mismatch",
         "provider_classified"
+      ]
+    },
+    "IT-L33-RGSX0P68": {
+      "name": "ISTITUTO COMPRENSIVO NEIVE - SANTO STEFANO BELBO",
+      "provider": "pa-contractor-private",
+      "domain": "istitutopavesefenoglio.edu.it",
+      "confidence": 85,
+      "flags": [
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L33-RHQ88HKD": {
@@ -154573,13 +154595,12 @@
     },
     "IT-L33-istsc_NAIC8BP001": {
       "name": "ISTITUTO COMPRENSIVO - PORTICI - 3",
-      "provider": "istruzione-miur-tenant",
-      "domain": "istitutocomprensivoportici3.gov.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "istitutocomprensivoportici3.edu.it",
+      "confidence": 75,
       "flags": [
+        "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -164290,13 +164311,13 @@
     },
     "IT-L33-istsc_bric811008": {
       "name": "ISTITUTO COMPRENSIVO - I.C. 'SANT'ELIA - COMMENDA",
-      "provider": "istruzione-miur-tenant",
-      "domain": "comprensivosanteliacommenda.gov.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "istitutocomprensivosanteliacommenda.edu.it",
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -170035,13 +170056,13 @@
     },
     "IT-L33-istsc_coic82100l": {
       "name": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO DI TURATE",
-      "provider": "istruzione-miur-tenant",
+      "provider": "google",
       "domain": "icturate.edu.it",
-      "confidence": 80,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -176032,7 +176053,7 @@
     "IT-L33-istsc_fiis00700q": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO TECNICO AGRARIO STATALE",
       "provider": "google",
-      "domain": "agrariofirenze.eu",
+      "domain": "agrariofirenze.edu.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -176938,14 +176959,14 @@
     },
     "IT-L33-istsc_fric827005": {
       "name": "IC WILLY MONTEIRO DUARTE",
-      "provider": "google",
-      "domain": "icpaliano.edu.it",
-      "confidence": 93,
+      "provider": "aruba",
+      "domain": "icwillymonteiroduarte.edu.it",
+      "confidence": 83,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_fric828001": {
@@ -191719,13 +191740,12 @@
     },
     "IT-L33-istsc_naic8by00r": {
       "name": "ISTITUTO COMPRENSIVO - NA IC 29 MIRAGLIA - SOGLIANO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "ic29miragliasogliano.gov.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "ic29miragliasogliano.edu.it",
+      "confidence": 73,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "spf_softfail",
         "provider_classified"
       ]
     },
@@ -197058,7 +197078,7 @@
     "IT-L33-istsc_pcps02000t": {
       "name": "LICEO SCIENTIFICO - LS LORENZO RESPIGHI",
       "provider": "google",
-      "domain": "liceorespighi.it",
+      "domain": "liceorespighi.edu.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -201225,17 +201245,6 @@
       "confidence": 93,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
-      ]
-    },
-    "IT-L33-istsc_psee03900q": {
-      "name": "DIREZIONE DIDATTICA - CD FANO S.ORSO",
-      "provider": "google",
-      "domain": "santorsofano.edu.it",
-      "confidence": 88,
-      "flags": [
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -218984,7 +218993,7 @@
     "IT-L33-istsc_tris00100e": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - NARNI I.I.S. SC. MAG. GEOM. GANDHI",
       "provider": "google",
-      "domain": "gandhinarni.it",
+      "domain": "gandhinarni.edu.it",
       "confidence": 73,
       "flags": [
         "multiple_mx",
@@ -234582,17 +234591,6 @@
         "provider_classified"
       ]
     },
-    "IT-L36-DJCSM2AQ": {
-      "name": "CONSORZIO CIVITAS",
-      "provider": "local-isp",
-      "domain": "consorzio-civitas.it",
-      "confidence": 88,
-      "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
-      ]
-    },
     "IT-L36-DYJHHK62": {
       "name": "CONSORZIO MARCHE POLIZIA LOCALE E SERVIZI",
       "provider": "aruba",
@@ -237419,6 +237417,18 @@
       "flags": [
         "spf_softfail",
         "provider_classified"
+      ]
+    },
+    "IT-L37-4K4SRKVX": {
+      "name": "SRR TRAPANI PROVINCIA SUD",
+      "provider": "aruba",
+      "domain": "srrtrapaniprovinciasud.it",
+      "confidence": 83,
+      "flags": [
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L37-4KM8UAYZ": {
@@ -259922,8 +259932,7 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-SA-0D7QKFH5": {
@@ -261517,6 +261526,18 @@
         "provider_classified"
       ]
     },
+    "IT-SA-C84PGQ2U": {
+      "name": "DEPURA SRL",
+      "provider": "google",
+      "domain": "teaspa.it",
+      "confidence": 93,
+      "flags": [
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
+      ]
+    },
     "IT-SA-CAV9SBL2": {
       "name": "AREA IMPIANTI SPA",
       "provider": "microsoft",
@@ -262061,6 +262082,18 @@
       "name": "LE ASSICURAZIONI DI ROMA",
       "provider": "microsoft",
       "domain": "adir.it",
+      "confidence": 93,
+      "flags": [
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
+      ]
+    },
+    "IT-SA-FWVD5VQB": {
+      "name": "TEA RETELUCE SRL",
+      "provider": "google",
+      "domain": "teaspa.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -264379,6 +264412,18 @@
         "no_mx",
         "no_spf",
         "provider_unknown"
+      ]
+    },
+    "IT-SA-VVWTJBJF": {
+      "name": "SEI SERVIZI ENERGETICI INTEGRATI SRL",
+      "provider": "google",
+      "domain": "seimantova.it",
+      "confidence": 93,
+      "flags": [
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-SA-VZXHMF59": {
