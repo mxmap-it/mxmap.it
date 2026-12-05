@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-04T05:48:06Z",
+  "generated_at": "2026-12-05T13:46:03Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
-    "n_entities": 22939,
-    "n_with_mx": 22315,
-    "coverage_pct": 94.29
+    "n_entities": 22941,
+    "n_with_mx": 22320,
+    "coverage_pct": 94.31
   },
   "indices": {
     "isd": 53.32,
     "cloud_act_pct": 46.1,
-    "n_classified": 21629
+    "n_classified": 21635
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 9972,
+      "count": 9976,
       "pct": 43.5,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -25,12 +25,12 @@
       "label": "Europeo (non italiano)"
     },
     "it": {
-      "count": 11533,
+      "count": 11535,
       "pct": 50.3,
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1310,
+      "count": 1306,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -38,25 +38,25 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9788,
+      "count": 9789,
       "pct": 42.7,
       "sovereignty": "it"
     },
     {
       "name": "Google Workspace",
-      "count": 6203,
-      "pct": 27.0,
+      "count": 6206,
+      "pct": 27.1,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Microsoft 365",
-      "count": 3762,
+      "count": 3763,
       "pct": 16.4,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Sconosciuto",
-      "count": 1310,
+      "count": 1306,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
@@ -68,7 +68,7 @@
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 843,
+      "count": 844,
       "pct": 3.7,
       "sovereignty": "it"
     },
@@ -118,20 +118,20 @@
     },
     {
       "cluster": "Gestori di pubblici servizi",
-      "n_entities": 1171,
-      "usa_pct": 42.9,
+      "n_entities": 1172,
+      "usa_pct": 42.8,
       "dominant_provider": "Microsoft 365"
     },
     {
       "cluster": "Stazioni Appaltanti",
-      "n_entities": 631,
+      "n_entities": 632,
       "usa_pct": 49.1,
       "dominant_provider": "Microsoft 365"
     },
     {
       "cluster": "Welfare e politiche sociali",
       "n_entities": 466,
-      "usa_pct": 25.3,
+      "usa_pct": 25.5,
       "dominant_provider": "Provider Italiano"
     },
     {
@@ -184,7 +184,7 @@
     }
   ],
   "confidence": {
-    "mean": 0.8087,
+    "mean": 0.8089,
     "high_pct": 88.1
   }
 }

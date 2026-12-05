@@ -1,5 +1,5 @@
 {
-  "total": 22939,
+  "total": 22941,
   "average_score": 80.6,
   "high_confidence_pct": 73.8,
   "quality_passed": false,
@@ -8077,12 +8077,13 @@
     "IT-C14-cpclsi": {
       "name": "Consiglio Provinciale Consulenti del Lavoro di Siena",
       "provider": "aruba",
-      "domain": "consulentidellavoro.si.it",
-      "confidence": 88,
+      "domain": "consulentidellavorosiena.it",
+      "confidence": 83,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-C14-cpclt": {
@@ -20705,15 +20706,12 @@
     },
     "IT-C14-opdmc_rg": {
       "name": "Ordine dei Medici Chirurghi e degli Odontoiatri della Provincia di Ragusa",
-      "provider": "unknown",
-      "domain": "ordinemediciragusa.it",
-      "confidence": 83,
+      "provider": "register-it",
+      "domain": "omceo.rg.it",
+      "confidence": 68,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "mx_spf_match",
-        "provider_unknown",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "IT-C14-opdmc_ud": {
@@ -23515,11 +23513,10 @@
     "IT-C3-aeci": {
       "name": "Aero Club d'Italia",
       "provider": "register-it",
-      "domain": "pec.aeci.it",
-      "confidence": 88,
+      "domain": "aeci.it",
+      "confidence": 68,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -60375,13 +60372,12 @@
     },
     "IT-COM-022247": {
       "name": "Comune di Tre Ville",
-      "provider": "unknown",
+      "provider": "aruba",
       "domain": "comune.treville.tn.it",
-      "confidence": 15,
+      "confidence": 50,
       "flags": [
-        "no_mx",
         "no_spf",
-        "provider_unknown"
+        "provider_classified"
       ]
     },
     "IT-COM-022248": {
@@ -110708,13 +110704,14 @@
     },
     "IT-COM-099029": {
       "name": "Comune di Montescudo - Monte Colombo",
-      "provider": "unknown",
-      "domain": "comune-montescudo-montecolombo.rn.it",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "comune.montescudo-montecolombo.rn.it",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-099030": {
@@ -112899,7 +112896,8 @@
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "IT-COM-108025": {
@@ -125983,7 +125981,8 @@
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "IT-L12-cmdf": {
@@ -138630,13 +138629,13 @@
     },
     "IT-L33-QWMXCYCJ": {
       "name": "Circolo Didattico Cesenatico",
-      "provider": "pa-contractor-private",
+      "provider": "google",
       "domain": "circolodidatticocesenatico.edu.it",
-      "confidence": 85,
+      "confidence": 88,
       "flags": [
+        "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "IT-L33-QXMQZPQ0": {
@@ -175934,14 +175933,14 @@
     },
     "IT-L33-istsc_fiic86400q": {
       "name": "Istituto Comprensivo St Margherita Hack",
-      "provider": "istruzione-miur-tenant",
-      "domain": "iccampicentronord.gov.it",
-      "confidence": 80,
+      "provider": "microsoft",
+      "domain": "margheritahackcampibisenzio.edu.it",
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_fiic86500g": {
@@ -197078,7 +197077,7 @@
     "IT-L33-istsc_pcps02000t": {
       "name": "LICEO SCIENTIFICO - LS LORENZO RESPIGHI",
       "provider": "google",
-      "domain": "liceorespighi.edu.it",
+      "domain": "liceorespighi.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -212025,7 +212024,7 @@
     "IT-L33-istsc_saic88200x": {
       "name": "Istituto Comprensivo",
       "provider": "google",
-      "domain": "icfalcoscafati.it",
+      "domain": "icsamuelefalco.edu.it",
       "confidence": 70,
       "flags": [
         "multiple_mx",
@@ -215085,15 +215084,15 @@
     },
     "IT-L33-istsc_svis00100p": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - IST.TEC. 'GIOVANNI FALCONE' - LOANO",
-      "provider": "pa-contractor-private",
-      "domain": "isfalcone.it",
-      "confidence": 95,
+      "provider": "google",
+      "domain": "isfalcone.edu.it",
+      "confidence": 83,
       "flags": [
         "multiple_mx",
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "multi_provider_spf:google+microsoft",
+        "provider_classified"
       ]
     },
     "IT-L33-istsc_svis00200e": {
@@ -233242,13 +233241,14 @@
     },
     "IT-L34-oprdm": {
       "name": "Opere Pie Riunite Devoto Marini Sivori",
-      "provider": "unknown",
-      "domain": "operepielavagna.it",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "operepielavagna.org",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-L34-oprs_028": {
@@ -238009,6 +238009,18 @@
         "independent_mx_with_cloud_spf",
         "provider_classified",
         "autodiscover_confirms"
+      ]
+    },
+    "IT-L37-7XUIOJ71": {
+      "name": "Sanitaservice ASL BR Srl",
+      "provider": "independent",
+      "domain": "sanita.puglia.it",
+      "confidence": 95,
+      "flags": [
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-L37-80QBFIG2": {
@@ -259932,7 +259944,8 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "IT-SA-0D7QKFH5": {
@@ -264167,6 +264180,17 @@
         "independent_mx_with_cloud_spf",
         "provider_classified",
         "autodiscover_confirms"
+      ]
+    },
+    "IT-SA-U0X634AZ": {
+      "name": "MOLFETTA MULTISERVIZI S.R.L.",
+      "provider": "local-isp",
+      "domain": "molfettamultiservizi.it",
+      "confidence": 90,
+      "flags": [
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-SA-U3IKIE6C": {
