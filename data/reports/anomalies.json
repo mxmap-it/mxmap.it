@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-05 13:45 UTC",
+ "generated_at": "2026-12-06 13:43 UTC",
  "country": "IT",
  "total_entities": 22941,
- "anomalies_total": 1458,
+ "anomalies_total": 1459,
  "anomalies_pct": 6.36,
  "by_type": {
   "no_mx": 621,
   "gateway_no_primary": 685,
-  "low_confidence": 115,
+  "low_confidence": 116,
   "geo_unknown": 79
  },
  "by_type_label": {
@@ -18,14 +18,14 @@
  },
  "by_provider": {
   "unknown": 1306,
-  "independent": 91,
+  "independent": 92,
   "aruba": 23,
   "pa-contractor-private": 20,
   "microsoft": 15,
   "google": 2,
   "ovh": 1
  },
- "classified_but_anomalous": 152,
+ "classified_but_anomalous": 153,
  "entries": [
   {
    "name": "ISTITUTO COMPRENSIVO  SANTE GIUFFRIDA - DON LA MELA",
@@ -8056,7 +8056,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "search engine returned 6 candidates; none yielded MX"
   },
   {
    "name": "Comune di Zone",
@@ -8375,7 +8375,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 6 candidates; none yielded MX"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Saliceto",
@@ -8397,7 +8397,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 6 candidates; none yielded MX"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di San Sebastiano al Vesuvio",
@@ -11609,7 +11609,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "AZIENDA OSPEDALIERA SANTA CROCE E CARLE",
@@ -15443,6 +15443,17 @@
    ],
    "mx": "mail.gecomail.net",
    "reason": "MX is gecomail vendor relay; mail managed by the PA vendor (no primary cloud signal)"
+  },
+  {
+   "name": "ISTITUTO COMPRENSIVO - MARTIRI DELLA LIBERTA' - ZOCCA",
+   "domain": "iczocca.edu.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.iczocca.edu.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
    "name": "Istituto Istruzione Superiore \"Einaudi-Alvaro\"",

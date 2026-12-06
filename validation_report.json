@@ -39362,10 +39362,11 @@
     "IT-COM-008046": {
       "name": "Comune di Pornassio",
       "provider": "aruba",
-      "domain": "pec.pornassio.org",
-      "confidence": 68,
+      "domain": "comune.pornassio.im.it",
+      "confidence": 78,
       "flags": [
         "spf_softfail",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -112896,8 +112897,7 @@
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-COM-108025": {
@@ -125981,8 +125981,7 @@
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-L12-cmdf": {
@@ -189065,14 +189064,12 @@
     },
     "IT-L33-istsc_moic81300p": {
       "name": "ISTITUTO COMPRENSIVO - MARTIRI DELLA LIBERTA' - ZOCCA",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "iczocca.edu.it",
-      "confidence": 53,
+      "confidence": 50,
       "flags": [
-        "spf_softfail",
-        "mx_spf_mismatch",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-L33-istsc_moic81400e": {
@@ -197077,7 +197074,7 @@
     "IT-L33-istsc_pcps02000t": {
       "name": "LICEO SCIENTIFICO - LS LORENZO RESPIGHI",
       "provider": "google",
-      "domain": "liceorespighi.it",
+      "domain": "liceorespighi.edu.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -259944,8 +259941,7 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-SA-0D7QKFH5": {
