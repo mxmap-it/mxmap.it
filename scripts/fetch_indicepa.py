@@ -137,6 +137,55 @@ def _normalize_for_match(s: str) -> str:
     return re.sub(r"[^a-z0-9 \-]", " ", n).strip()
 
 
+# Comuni istituiti dopo l'elenco ISTAT caricato (fusioni): codice comune ISTAT
+# dichiarato in IndicePA -> denominazione. Ogni riga con la sua fonte; si
+# toglie quando ISTAT pubblica il codice.
+IT_COMUNI_NON_ANCORA_IN_ISTAT: dict[str, str] = {
+    # Castegnero Nanto (VI), fusione di Castegnero (024027) e Nanto (024071)
+    # dal 21/02/2026: comunicato Regione Veneto
+    # https://www.regione.veneto.it/article-detail?articleId=14321929
+    # e https://www.tuttitalia.it/variazioni-amministrative/nuovo-comune-di-castegnero-nanto/
+    "024129": "Castegnero Nanto",
+}
+
+# Province sarde pre-riforma (prefissi ISTAT 112-119) che IndicePA usa ancora.
+# Stessa tabella di mail_sovereignty.geo.SARDEGNA_LEGACY_PROV: qui basta sapere
+# che il prefisso è sardo (codice regione 20).
+_SARDEGNA_LEGACY_PREFIXES = frozenset({"112", "113", "114", "115", "116", "117", "118", "119"})
+
+
+def _match_comune_by_name(name_stripped: str, codice_comune_istat: str) -> bool:
+    """T4 di is_real_comune: `name_stripped` (nome normalizzato senza
+    "Comune di") è la denominazione esatta di un comune ISTAT coerente con il
+    codice dichiarato, oppure del comune nuovo in IT_COMUNI_NON_ANCORA_IN_ISTAT."""
+    istat = (codice_comune_istat or "").strip()
+    if not name_stripped or len(istat) != 6 or not istat.isdigit():
+        return False
+    nuovo = IT_COMUNI_NON_ANCORA_IN_ISTAT.get(istat)
+    if nuovo is not None:
+        return name_stripped == _normalize_for_match(nuovo)
+    prefix = istat[:3]
+    idx, _ = _load_istat_index()
+    seen: set[str] = set()
+    for entry in idx.values():
+        cur = entry.get("codice_istat") or ""
+        if cur in seen:
+            continue
+        seen.add(cur)
+        names = {
+            _normalize_for_match(entry.get("denominazione_it") or ""),
+            _normalize_for_match(entry.get("denominazione_full") or ""),
+        }
+        if name_stripped not in names:
+            continue
+        if prefix in _SARDEGNA_LEGACY_PREFIXES:
+            if entry.get("codice_regione") == "20":
+                return True
+        elif entry.get("codice_provincia") == prefix:
+            return True
+    return False
+
+
 def is_real_comune(name: str, codice_ipa: str, codice_comune_istat: str) -> bool:
     """Decide autoritativamente se una riga IndicePA L6 è un vero comune,
     USANDO ISTAT come fonte ufficiale (non il nome IndicePA che è instabile).
@@ -195,19 +244,27 @@ def is_real_comune(name: str, codice_ipa: str, codice_comune_istat: str) -> bool
     # nome ↔ ISTAT denominazione.
     idx, _ = _load_istat_index()
     istat_entry = idx.get(istat)
-    if not istat_entry:
-        return False  # codice ISTAT non in ISTAT → reject conservativo
-
-    den_it = (istat_entry.get("denominazione_it") or "").strip()
-    den_full = (istat_entry.get("denominazione_full") or "").strip() or den_it
-    if not den_it:
-        return False
 
     # Rimuovi prefisso "Comune di/del/della/..." dal nome
     name_stripped = re.sub(
         r"^\s*comune\s+(di|del|della|degli|delle|dei|dell['’])?\s*",
         "", name_norm
     ).strip()
+
+    if not istat_entry:
+        # T4: codice ISTAT che l'elenco corrente non conosce (codici legacy
+        # sardi 112-119, fusioni recenti). Si accetta solo se il nome
+        # dell'ente è "Comune di <X>" e <X> è ESATTAMENTE la denominazione
+        # ISTAT di un comune della stessa provincia (o regione, per i codici
+        # sardi pre-riforma). Recupera Milis, Thiesi, Zerfaliu, Buddusò,
+        # Ussassai (transparency-monitor#4).
+        has_comune_prefix = bool(re.match(r"^\s*comune\b", name_norm))
+        return has_comune_prefix and _match_comune_by_name(name_stripped, istat)
+
+    den_it = (istat_entry.get("denominazione_it") or "").strip()
+    den_full = (istat_entry.get("denominazione_full") or "").strip() or den_it
+    if not den_it:
+        return False
 
     den_norm = _normalize_for_match(den_it)
     den_full_norm = _normalize_for_match(den_full)
@@ -501,12 +558,30 @@ def load_manual_llm_enrichment() -> dict[str, str]:
     for k, entry in d.items():
         if not isinstance(entry, dict):
             continue
+        if entry.get("status") == "rejected":
+            continue
         host = (entry.get("domain") or "").strip().lower()
         if host.startswith("www."):
             host = host[4:]
         if host and HOSTNAME_RE.match(host):
+            if _reject_third_party(k, host, IT_MANUAL_LLM_ENRICHMENT_PATH.name):
+                continue
             out[k.strip().lower()] = host
     return out
+
+
+def _reject_third_party(codice_ipa: str, host: str, origin: str) -> bool:
+    """True (e log) se `host` è il dominio di un terzo (archive.org,
+    treccani.it, aggregatori camerali, regione.<x>.it per un ente non
+    regionale…). Vedi mail_sovereignty.enrichment_guard e
+    mxmap-it/transparency-monitor#4."""
+    from mail_sovereignty.enrichment_guard import is_regional_entity, third_party_reason
+
+    reason = third_party_reason(host, regional_entity=is_regional_entity(codice_ipa))
+    if reason:
+        print(f"  REJECT {origin} {codice_ipa} -> {host}: {reason}")
+        return True
+    return False
 
 
 def load_pec_enrichment() -> dict[str, str]:
@@ -527,10 +602,16 @@ def load_pec_enrichment() -> dict[str, str]:
     for k, entry in d.items():
         if not isinstance(entry, dict):
             continue
+        if entry.get("status") == "rejected":
+            continue  # voce verificata a mano e rifiutata (resta come memoria)
         if not entry.get("verified_mx"):
             continue  # skip enrichments that didn't have MX records
         host = (entry.get("domain") or "").strip().lower()
+        if host.startswith("www."):
+            host = host[4:]
         if host and HOSTNAME_RE.match(host):
+            if _reject_third_party(k, host, IT_PEC_ENRICHMENT_PATH.name):
+                continue
             out[k.strip().lower()] = host
     return out
 

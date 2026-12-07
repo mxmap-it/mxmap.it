@@ -2,169 +2,254 @@
   "00L7M4KW": {
     "codice_ipa": "00L7M4KW",
     "name": "Progetto Tiburtina S.r.l.",
-    "domain": "ufficiocamerale.it",
+    "domain": null,
     "source": "duckduckgo",
-    "verified_mx": true
+    "verified_mx": false,
+    "previous_domain": "ufficiocamerale.it",
+    "status": "rejected",
+    "rejected_reason": "ufficiocamerale.it è un aggregatore di dati camerali; nessun sito dell'ente trovato (ricerca web 7/12/2026)",
+    "verified_on": "2026-12-07"
   },
   "00YW4X9B": {
     "codice_ipa": "00YW4X9B",
     "name": "MONTALTO MULTISERVIZI SRL",
-    "domain": "montaltomultiservizi.tuttogare.it",
+    "domain": null,
     "source": "duckduckgo",
-    "verified_mx": false
+    "verified_mx": false,
+    "previous_domain": "montaltomultiservizi.tuttogare.it",
+    "status": "rejected",
+    "rejected_reason": "montaltomultiservizi.tuttogare.it è la piattaforma di e-procurement, non il dominio di posta; nessun sito dell'ente trovato",
+    "verified_on": "2026-12-07"
   },
   "020CP5T6": {
     "codice_ipa": "020CP5T6",
     "name": "CONFSERVIZI LAZIO",
     "domain": "confservizilazio.it",
     "source": "duckduckgo",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "PEC IndicePA posta@pec.confservizilazio.it (sottodominio); sito con conflazio@confservizilazio.it",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "0B6DZIMN": {
     "codice_ipa": "0B6DZIMN",
     "name": "FONDAZIONE ISTITUTO NAZIONALE DI GENETICA MOLECOLARE - INGM",
     "domain": "ingm.org",
     "source": "duckduckgo",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "CF 04175700964 pubblicato sul sito ingm.org",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "0FMNMF8Z": {
     "codice_ipa": "0FMNMF8Z",
     "name": "Consorzio per l'Integrazione e l'Inclusione Sociale",
     "domain": "consorziociis.it",
     "source": "duckduckgo",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "PEC IndicePA protocollo@pec.consorziociis.it (sottodominio); sito con ufficiodipiano@consorziociis.it",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "1ZLO0OIB": {
     "codice_ipa": "1ZLO0OIB",
     "name": "PROVINCIA DELL'OGLIASTRA",
-    "domain": "demo.istat.it",
-    "source": "wikipedia",
-    "verified_mx": false
+    "domain": null,
+    "verified_mx": false,
+    "previous_domain": "demo.istat.it",
+    "verified_on": "2026-12-07",
+    "status": "rejected",
+    "rejected_reason": "ente non solo-PEC: IndicePA dichiara già Sito_istituzionale provincia.ogliastra.it (CF 91017850917 sul sito), l'arricchimento non serve; demo.istat.it era sbagliato"
   },
   "7T26QEDU": {
     "codice_ipa": "7T26QEDU",
     "name": "Diocesi di Saluzzo",
     "domain": "diocesisaluzzo.it",
     "source": "wikipedia",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "CF 94007910048 pubblicato sul sito diocesisaluzzo.it",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "BLABMA2Y": {
     "codice_ipa": "BLABMA2Y",
     "name": "ARCIDIOCESI DI CATANIA",
-    "domain": "archive.org",
-    "source": "wikipedia",
-    "verified_mx": true
+    "domain": "diocesi.catania.it",
+    "source": "verifica_manuale",
+    "verified_mx": true,
+    "previous_domain": "archive.org",
+    "evidence": "PEC IndicePA @pec.diocesi.catania.it (sottodominio); sito con cancelleria@diocesi.catania.it",
+    "verified_on": "2026-12-07",
+    "status": "corrected"
   },
   "c_b784": {
     "codice_ipa": "c_b784",
     "name": "Comune di Carlantino",
     "domain": "comune.carlantino.fg.it",
     "source": "wikidata",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "Sito_istituzionale IndicePA; PEC IndicePA @pec.comune.carlantino.fg.it",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "c_m1409": {
     "codice_ipa": "c_m1409",
     "name": "Comune di Magisano",
     "domain": "comune.magisano.cz.it",
     "source": "wikidata",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "Sito_istituzionale IndicePA; CF 00279600795 sul sito",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "c_m420": {
     "codice_ipa": "c_m420",
     "name": "Comune di Lu e Cuccaro Monferrato",
     "domain": "comune.luecuccaromonferrato.al.it",
     "source": "wikidata",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "CF 02596250064 pubblicato sul sito",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "c_m425": {
     "codice_ipa": "c_m425",
     "name": "Comune di Cadrezzate Con Osmate",
     "domain": "comune.cadrezzateconosmate.va.it",
     "source": "wikidata",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "CF 03700710126 pubblicato sul sito",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "c_nhvz": {
     "codice_ipa": "c_nhvz",
     "name": "Comune di Fossato Serralta",
     "domain": "comune.fossatoserralta.cz.it",
     "source": "wikidata",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "CF 00296630791 pubblicato sul sito",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "cmack": {
     "codice_ipa": "cmack",
     "name": "Comunita' Montana Alto Crotone",
-    "domain": "regione.calabria.it",
+    "domain": null,
     "source": "wikipedia",
-    "verified_mx": true
+    "verified_mx": false,
+    "previous_domain": "regione.calabria.it",
+    "status": "rejected",
+    "rejected_reason": "regione.calabria.it è il dominio della Regione, non della comunità montana; nessun dominio proprio trovato",
+    "verified_on": "2026-12-07"
   },
   "cmmvc": {
     "codice_ipa": "cmmvc",
     "name": "Comunita' Montana Media Valle Crati - Serre Cosentine",
-    "domain": "regione.calabria.it",
+    "domain": null,
     "source": "wikipedia",
-    "verified_mx": true
+    "verified_mx": false,
+    "previous_domain": "regione.calabria.it",
+    "status": "rejected",
+    "rejected_reason": "regione.calabria.it è il dominio della Regione, non della comunità montana; nessun dominio proprio trovato",
+    "verified_on": "2026-12-07"
   },
   "cosif": {
     "codice_ipa": "cosif",
     "name": "Cosif",
-    "domain": "librettidopera.it",
+    "domain": null,
     "source": "wikipedia",
-    "verified_mx": true
+    "verified_mx": false,
+    "previous_domain": "librettidopera.it",
+    "status": "rejected",
+    "rejected_reason": "librettidopera.it è un sito tematico citato da Wikipedia; cosif.it è di un privato; nessun sito del Consorzio trovato",
+    "verified_on": "2026-12-07"
   },
   "enam": {
     "codice_ipa": "enam",
     "name": "Enam Spa",
-    "domain": "treccani.it",
-    "source": "wikipedia",
-    "verified_mx": true
+    "domain": "enamspa.it",
+    "source": "verifica_manuale",
+    "verified_mx": true,
+    "previous_domain": "treccani.it",
+    "evidence": "P.IVA 04633491214 su enamspa.it (sito enamspa.com/index.php/contatti), socio Comune di Pomigliano d'Arco",
+    "verified_on": "2026-12-07",
+    "status": "corrected"
   },
   "HZ3QDTYU": {
     "codice_ipa": "HZ3QDTYU",
     "name": "ARCIDIOCESI DI AGRIGENTO",
-    "domain": "archive.org",
-    "source": "wikipedia",
-    "verified_mx": true
+    "domain": "diocesiag.it",
+    "source": "verifica_manuale",
+    "verified_mx": true,
+    "previous_domain": "archive.org",
+    "evidence": "CF 93006280841 su diocesiag.it/trasparenza/; curia@diocesiag.it",
+    "verified_on": "2026-12-07",
+    "status": "corrected"
   },
   "IFG1TCTJ": {
     "codice_ipa": "IFG1TCTJ",
     "name": "Diocesi di Castellaneta",
     "domain": "diocesicastellaneta.net",
     "source": "wikipedia",
-    "verified_mx": true
+    "verified_mx": true,
+    "evidence": "sito ufficiale (pagina cancelleria-vescovile: curia@diocesicastellaneta.net)",
+    "verified_on": "2026-12-07",
+    "status": "verified"
   },
   "IXI4R952": {
     "codice_ipa": "IXI4R952",
     "name": "ARCIDIOCESI REGGIO CALABRIA - BOVA",
-    "domain": "archive.org",
-    "source": "wikipedia",
-    "verified_mx": true
+    "domain": "reggiobova.it",
+    "source": "verifica_manuale",
+    "verified_mx": true,
+    "previous_domain": "archive.org",
+    "evidence": "sito ufficiale dell'Arcidiocesi di Reggio Calabria-Bova (titolo e pagina contatti); NB la pagina contatti indica anche reggiobova@gmail.com",
+    "verified_on": "2026-12-07",
+    "status": "corrected"
   },
   "RAMX7EYS": {
     "codice_ipa": "RAMX7EYS",
     "name": "Diocesi di Carpi",
-    "domain": "books.google.it",
-    "source": "wikipedia",
-    "verified_mx": false
+    "domain": "diocesicarpi.it",
+    "source": "verifica_manuale",
+    "verified_mx": true,
+    "previous_domain": "books.google.it",
+    "evidence": "CF 90003960367 pubblicato sul sito diocesicarpi.it",
+    "verified_on": "2026-12-07",
+    "status": "corrected"
   },
   "udcvf": {
     "codice_ipa": "udcvf",
     "name": "Unione Dei Comuni della Vallata del Foro",
-    "domain": "demo.istat.it",
+    "domain": null,
     "source": "wikipedia",
-    "verified_mx": false
+    "verified_mx": false,
+    "previous_domain": "demo.istat.it",
+    "status": "rejected",
+    "rejected_reason": "demo.istat.it è ISTAT; nessun sito dell'Unione trovato",
+    "verified_on": "2026-12-07"
   },
   "W9ETK2T3": {
     "codice_ipa": "W9ETK2T3",
     "name": "BIO CAMPUS",
-    "domain": "iea.org",
+    "domain": null,
     "source": "wikipedia",
-    "verified_mx": true
+    "verified_mx": false,
+    "previous_domain": "iea.org",
+    "status": "rejected",
+    "rejected_reason": "iea.org è un'organizzazione internazionale; il candidato fondazionebiocampus.it ha MX ma il sito non risponde e non è stato possibile verificarlo (CF 91112840599)",
+    "verified_on": "2026-12-07"
   },
   "XDY27F5A": {
     "codice_ipa": "XDY27F5A",
     "name": "SILVE S.R.L.",
-    "domain": "favolefantasia.com",
-    "source": "wikipedia",
-    "verified_mx": false
+    "domain": "silvespa.it",
+    "source": "verifica_manuale",
+    "verified_mx": true,
+    "previous_domain": "favolefantasia.com",
+    "evidence": "CF 03067200356 pubblicato sul sito silvespa.it",
+    "verified_on": "2026-12-07",
+    "status": "corrected"
   }
 }
