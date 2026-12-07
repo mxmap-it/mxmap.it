@@ -9,11 +9,10 @@ domain that actually worked, and full mxmap classify() runs against it —
 so the typo / migration / wrong-domain fix flows through the standard MX
 pipeline rather than a hardcoded override.
 
-  S1. ASMEL → ASMENET (override su conoscenza nota). I comuni ASMEL con sola PEC
-      su asmepec.it usano la piattaforma ASMENET (asmenet.it → MX mail.asmenet.it,
-      ICT consortile pubblico = regional-public): override esplicito, risolto via
-      asmenet.it. RUPAR Piemonte (cert.ruparpiemonte.it) NON gode di questa
-      certezza → senza MX ordinario resta `unknown` + anomalia `no_mx`. mxmap.it#18.
+  S1. (rimossa il 7/12/2026, mxmap.it#20) Nessuna inferenza dalla PEC: un ente
+      con sola PEC su asmepec.it / cert.ruparpiemonte.it prosegue con S2-S4 e, se
+      nessuna trova un dominio ordinario, resta `unknown` + anomalia `no_mx` con
+      motivo "solo PEC su …" (vedi pec_only_reason).
 
   S2. Wikidata P856 correction:
       Query Wikidata for the comune's official website by ISTAT 6-digit
@@ -134,14 +133,23 @@ SEARCH_RESULT_HOST_BLOCKLIST = frozenset(
     }
 )
 
-# Italian regional/consortium PEC domains owned by comuni or sovereign
-# regional ICT — when an entry has only PEC mail and one of these is the
-# host, we classify the entry as `regional-public` with reason crediting
-# the consortium. ANY pure-PEC entry on these domains qualifies.
+# PEC su infrastruttura pubblica. Usate SOLO per spiegare l'anomalia (motivo
+# "solo PEC su …"), MAI per classificare: la PEC non è posta ordinaria
+# (mxmap.it#20).
 PUBLIC_PEC_DOMAINS = {
     "cert.ruparpiemonte.it": "RUPAR Piemonte / CSI Piemonte (publicly-owned regional ICT)",
     "asmepec.it": "ASMEPEC (ASMEL — consortium owned by Italian comuni)",
 }
+
+
+def pec_only_reason(pec_domain: str) -> str:
+    """Motivo dell'anomalia per un ente che ha solo PEC su `pec_domain`.
+    La PEC non è posta ordinaria: niente provider, niente sovranità
+    (mxmap.it#20)."""
+    return (
+        f"solo PEC su {pec_domain}: la PEC non è posta ordinaria, "
+        "dominio di posta ordinaria da individuare (mxmap.it#20)"
+    )
 
 
 def fetch_ipa_record(codice_ipa: str) -> dict | None:
@@ -506,29 +514,14 @@ async def finalize_one(
                 mutation.update(result)
                 return key, mutation, "aoo_uo_tier6"
 
-    # S1 — ASMEL → ASMENET (override su conoscenza nota). I comuni ASMEL con SOLA
-    # PEC su asmepec.it usano la piattaforma ASMENET per la posta ordinaria
-    # (asmenet.it → MX mail.asmenet.it, ICT consortile pubblico = regional-public):
-    # non è "nessun dato", sappiamo dov'è la posta → risolviamo via asmenet.it.
-    # NB: RUPAR Piemonte (cert.ruparpiemonte.it) NON gode di questa certezza →
-    # senza MX ordinario resta unknown + anomalia no_mx. mxmap.it#18.
-    if raw:
-        matched, _ = detect_public_pec(raw)
-        if matched == "asmepec.it":
-            result = await try_domain_for_classify("asmenet.it", dns_sem)
-            if result:
-                mutation = {
-                    "domain_used": "asmenet.it",
-                    "public_pec_match": matched,
-                    "mx_discovery_method": "asmel_asmenet_override",
-                    "mx_discovery_evidence": "asmenet.it",
-                }
-                mutation.update(result)
-                mutation["reason"] = (
-                    "ASMEL member (solo-PEC asmepec.it) → posta su ASMENET "
-                    "(mail.asmenet.it)"
-                )
-                return key, mutation, "asmel_asmenet"
+    # S1 — RIMOSSO (mxmap.it#20, transparency-monitor#4). Una PEC su
+    # infrastruttura pubblica (asmepec.it = ASMEL, cert.ruparpiemonte.it =
+    # RUPAR Piemonte) NON dice dove sta la posta ordinaria: la regola è "mai
+    # PEC". Fino al 7/12/2026 gli ASMEL solo-PEC venivano risolti d'ufficio su
+    # asmenet.it (15 enti regional-public senza un MX proprio). Ora proseguono
+    # con S2-S4 (che cercano un dominio ordinario vero) e, se nulla risponde,
+    # restano unknown -> anomalia no_mx con la PEC indicata nel motivo.
+    pec_only, _ = detect_public_pec(raw) if raw else (None, None)
 
     # S2 — Wikidata P856 correction
     wd_host = wd_corrections.get(istat)
@@ -595,17 +588,25 @@ async def finalize_one(
         return (
             key,
             {
-                "reason": f"search engine returned {len(candidates)} candidates; none yielded MX",
+                "reason": pec_only_reason(pec_only)
+                if pec_only
+                else f"search engine returned {len(candidates)} candidates; none yielded MX",
                 "search_engine_candidates": candidates,
             },
             "search_no_mx",
         )
 
     # All strategies failed
+    if pec_only:
+        return (
+            key,
+            {"reason": pec_only_reason(pec_only)},
+            "pec_only_anomaly",
+        )
     return (
         key,
         {
-            "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+            "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S2 Wikidata, S3 scrape primary, S4 search engine)"
         },
         "all_failed",
     )

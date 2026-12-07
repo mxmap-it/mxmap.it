@@ -62,10 +62,11 @@ METHODS: dict[str, tuple[str, str]] = {
         "*.gov.it → comune.*.it.",
     ),
     "public_pec_inference": (
-        "Inferenza da PEC pubblica (RUPAR/ASMEPEC)",
-        "Ente con solo PEC su infrastruttura pubblica (cert.ruparpiemonte.it = "
-        "CSI Piemonte, asmepec.it = consorzio comuni ASMEL). Classificato come "
-        "regional-public senza necessità di MX proprio.",
+        "Inferenza da PEC pubblica (dismessa)",
+        "Metodo DISMESSO il 7/12/2026 (mxmap.it#20): la PEC non è posta "
+        "ordinaria. Un ente con solo PEC (asmepec.it, cert.ruparpiemonte.it, …) "
+        "resta non classificato e compare fra le anomalie finché non si trova "
+        "il suo dominio di posta ordinaria. Tag mantenuto solo come ancora stabile.",
     ),
     "homepage_scrape": (
         "Scraping sito istituzionale",
@@ -123,7 +124,8 @@ def infer_method_from_entry(entry: dict) -> tuple[str, str | None]:
     if src == "search_engine":
         return "search_engine_scrape", entry.get("domain_used")
     if entry.get("public_pec_match"):
-        return "public_pec_inference", entry.get("public_pec_match")
+        # Dismesso (mxmap.it#20): vedi demote_pec_inference().
+        return "unknown", None
     if entry.get("scraped_email"):
         return "homepage_scrape", entry.get("scraped_email")
     if entry.get("recovery_legit_reason"):
@@ -153,3 +155,45 @@ SEED_SOURCE_TO_METHOD = {
     "aoo_uo_email_fallback": "aoo_uo_tier6",
     "name_guess": "domain_guess",
 }
+
+
+# Domini PEC su infrastruttura pubblica: se il "dominio di posta" di un ente
+# viene da qui, la classificazione è un'inferenza da PEC (vietata, #20).
+PEC_INFERENCE_METHODS = frozenset({"public_pec_inference", "asmel_asmenet_override"})
+
+
+def demote_pec_inference(entry: dict) -> bool:
+    """Guardia "mai PEC" (mxmap.it#20): se `entry` è stata classificata per
+    inferenza da una PEC pubblica (campo `public_pec_match`, oppure metodo
+    `public_pec_inference` / `asmel_asmenet_override`), la riporta a
+    `unknown` senza MX, così diventa anomalia `no_mx` e nessun bucket di
+    sovranità la conta. Ritorna True se ha modificato l'entry.
+    """
+    pec = entry.get("public_pec_match")
+    method = entry.get("mx_discovery_method")
+    if not pec and method not in PEC_INFERENCE_METHODS:
+        return False
+    pec = pec or entry.get("mx_discovery_evidence") or "PEC"
+    for k in (
+        "domain_used",
+        "public_pec_match",
+        "mx_discovery_evidence",
+        "mx_cnames",
+        "spf_resolved",
+        "autodiscover",
+        "dkim",
+        "txt_verifications",
+        "tenant",
+    ):
+        entry.pop(k, None)
+    entry["mx"] = []
+    entry["spf"] = ""
+    entry["mx_asns"] = []
+    entry["mx_countries"] = []
+    entry["provider"] = "unknown"
+    entry["reason"] = (
+        f"solo PEC su {pec}: la PEC non è posta ordinaria, "
+        "dominio di posta ordinaria da individuare (mxmap.it#20)"
+    )
+    entry["mx_discovery_method"] = "unknown"
+    return True
