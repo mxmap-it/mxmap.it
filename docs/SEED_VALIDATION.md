@@ -180,6 +180,19 @@ Storia:
 3. **T3**: codice IPA legacy strano (`c_0319`, `c_067039`) — accetta
    se il nome dopo strip del prefisso inizia con la denominazione
    ISTAT.
+4. **T4** (7/12/2026, transparency-monitor#4): il codice comune ISTAT
+   dichiarato non è nell'elenco ISTAT corrente (codici sardi pre-riforma
+   112-119, fusioni recenti). Accetta solo se il nome è «Comune di <X>» e
+   <X> è **esattamente** la denominazione ISTAT di un comune della stessa
+   provincia (per i codici sardi legacy: della Sardegna), oppure il comune
+   nuovo elencato in `IT_COMUNI_NON_ANCORA_IN_ISTAT` (con fonte; oggi
+   Castegnero Nanto 024129, fusione del 21/02/2026). Ha recuperato 6
+   comuni veri prima scartati: Milis (`c_f208A`), Thiesi (`c_l158a`),
+   Ussassai (`cl514`), Zerfaliu (`c_m168s`), Buddusò (`cdb_ot`),
+   Castegnero Nanto (`17UW94ZL`). Ora sono `IT-COM-*`; le esclusioni L6
+   scendono da 154 a 148 (152 con le righe nuove di IndicePA del 7/12).
+   NB: la categoria IndicePA L6 è «Comuni e loro Consorzi e
+   Associazioni», quindi le altre esclusioni non sono errori di IndicePA.
 
 **Cosa scarta correttamente**:
 - UNCEM Lazio (BRM2B3KM, sede Roma): T1/T2/T3 falliscono

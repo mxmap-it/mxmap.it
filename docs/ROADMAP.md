@@ -42,6 +42,11 @@ Le issue vivono nel repo MxMap: <https://github.com/mxmap-it/mxmap.it/issues>.
 - **[#2] Software per un IndicePA ben manutenuto e bonificato** — misura autonoma della qualità del
   dato + cicli di segnalazione (PEC a enti e AgID). Riduce le anomalie (Fase 1) e sblocca dati
   comune/dominio puliti (Fase 2). **È la dipendenza più profonda.**
+- ✅ **Correzioni alla fonte dall'assessment IndicePA arricchito** (7/12/2026,
+  transparency-monitor#4): 44 voci degli arricchimenti non riproducibili riverificate con fonte
+  (6 corrette, 8 rifiutate) + filtro `enrichment_guard` sui domini di terzi; mai PEC (**[#20]**,
+  15 inferenze ASMEL → anomalia); `is_real_comune` T4 recupera 6 comuni veri (Sardegna legacy,
+  Castegnero Nanto).
 
 ## Fase 4 — Irrobustire l'attendibilità
 - **[#5] Metodo basato su Email Bounce** — il *bounce-verifier* (già **progettato**,

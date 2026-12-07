@@ -93,7 +93,7 @@ cicli di segnalazione, anche via PEC, verso enti e AgID).
   <li><strong>Preprocess</strong> (<code>preprocess.py</code>): risoluzione DNS (MX/SPF/DKIM/CNAME/ASN/tenant) sul dominio risultante.</li>
   <li><strong>Recover</strong> (<code>recover_it_unknowns.py</code>): per ogni ente ancora <code>unknown</code> con <code>domain_fallbacks</code> (mail non-PEC del record IndicePA), si tentano i fallback uno a uno, gated da <code>is_legit_email_domain</code>.</li>
   <li><strong>Postprocess</strong> (<code>postprocess.py</code>): banner SMTP + scraping del sito (gated).</li>
-  <li><strong>Finalize</strong> (<code>finalize_it_unknowns.py</code>): cinque strategie sugli ultimi unknowns — Tier-6 AOO/UO, PEC pubblica, Wikidata P856, scraping homepage, ricerca DuckDuckGo + scraping (tutte gated).</li>
+  <li><strong>Finalize</strong> (<code>finalize_it_unknowns.py</code>): quattro strategie sugli ultimi unknowns — Tier-6 AOO/UO, Wikidata P856, scraping homepage, ricerca DuckDuckGo + scraping (tutte gated).</li>
 </ol>
 <p>Ogni stage scrive il campo <code>mx_discovery_method</code> con la tag canonica del metodo applicato. Il tag viene mostrato nel popup dell'ente con tooltip esplicativo e link a questa pagina.</p>
 </div>
@@ -140,7 +140,7 @@ cicli di segnalazione, anche via PEC, verso enti e AgID).
 <div class="method-card" id="method-manual_llm_enrichment">
 <h3>4. <span class="tag">manual_llm_enrichment</span> — Curatela LLM (revisione umana)</h3>
 <p>Per gli enti che IndicePA segnala con sola PEC e dove né Wikidata né Wikipedia hanno informazioni, generiamo un prompt strutturato (lista di codici IPA + nomi ufficiali) e lo sottomettiamo a una sessione LLM. Le risposte vengono validate a mano e committate in <code>data/manual_llm_enrichment.json</code>.</p>
-<div class="gate"><strong>Regola:</strong> presenza in <code>data/manual_llm_enrichment.json</code> + verifica sintattica del hostname + MX risolvibile a runtime.</div>
+<div class="gate"><strong>Regola:</strong> presenza in <code>data/manual_llm_enrichment.json</code> + verifica sintattica del hostname + MX risolvibile a runtime. Dal 7/12/2026 ogni voce riporta la fonte che lega il dominio all'ente (<code>evidence</code>: codice fiscale pubblicato sul sito, sottodominio della PEC IndicePA, Sito_istituzionale) e la data di verifica; i domini di terzi sono rifiutati dal filtro <code>enrichment_guard</code> (vedi sotto).</div>
 <p style="font-size:13px;color:#666">Generazione non riproducibile (LLM-mediata), consumo deterministico. Vedi <code>scripts/generate_llm_enrichment_prompt.py</code>.</p>
 </div>
 
@@ -148,6 +148,7 @@ cicli di segnalazione, anche via PEC, verso enti e AgID).
 <h3>5. <span class="tag">pec_only_enrichment</span> — Enrichment PEC-only (Wikidata + Wikipedia)</h3>
 <p>Quando l'ente IndicePA espone solo indirizzi PEC, lo script <code>enrich_pec_only.py</code> tenta automaticamente di recuperare il dominio istituzionale tramite proprietà P856 di Wikidata indicizzata sul codice ISTAT o sul nome, con fallback al titolo Wikipedia. La verifica MX è obbligatoria prima di accettare il dominio.</p>
 <div class="gate"><strong>Regola:</strong> Wikidata P856 valido → hostname normalizzato → MX risolvibile. In assenza di MX la voce è scartata, non promossa a fallback.</div>
+<div class="fail"><strong>Errore corretto il 7/12/2026</strong> (<a href="https://github.com/mxmap-it/transparency-monitor/issues/4">transparency-monitor#4</a>): Wikipedia e i motori di ricerca restituivano a volte il dominio di un terzo citato nella voce (archive.org per tre arcidiocesi, iea.org, treccani.it, librettidopera.it, ufficiocamerale.it, regione.calabria.it per due comunità montane). Tutte le voci di <code>enrichment_pec_only.json</code> e <code>manual_llm_enrichment.json</code> sono state riverificate una per una: 6 corrette, 8 rifiutate, le altre 30 confermate con fonte (restano nel file con <code>status: rejected</code> e il motivo, così l'arricchimento automatico non le ripropone). Il filtro <code>mail_sovereignty.enrichment_guard</code> rifiuta archivi, enciclopedie, aggregatori camerali e di dati d'impresa, piattaforme condivise e domini regione.&lt;x&gt;.it per enti non regionali, sia quando l'arricchimento viene prodotto sia quando viene caricato.</div>
 </div>
 
 <div class="method-card" id="method-aoo_uo_tier6">
@@ -185,9 +186,9 @@ cicli di segnalazione, anche via PEC, verso enti e AgID).
 </div>
 
 <div class="method-card" id="method-public_pec_inference">
-<h3>10. <span class="tag">public_pec_inference</span> — Inferenza da PEC pubblica</h3>
-<p>Alcuni enti utilizzano come PEC ufficiale infrastrutture pubblicamente operate (non provider commerciali): <code>cert.ruparpiemonte.it</code> (CSI Piemonte, ICT regionale sovrano), <code>asmepec.it</code> (consorzio comuni ASMEL). Quando il record IndicePA mostra solo PEC di questo tipo, classifichiamo l'ente come <code>regional-public</code> — anche senza un MX proprio risolto.</p>
-<div class="gate"><strong>Regola:</strong> presenza di Mail* su uno dei provider PEC pubblici whitelistati, e <em>assenza</em> di MX validi sul dominio primario.</div>
+<h3>10. <span class="tag">public_pec_inference</span> — Inferenza da PEC pubblica (dismessa)</h3>
+<p><strong>Metodo dismesso il 7/12/2026</strong> (<a href="https://github.com/mxmap-it/mxmap.it/issues/20">#20</a>). Fino ad allora un ente con sola PEC su infrastruttura pubblica (<code>asmepec.it</code> del consorzio ASMEL, <code>cert.ruparpiemonte.it</code>) veniva classificato <code>regional-public</code>: per 15 enti ASMEL la posta veniva attribuita d'ufficio ad <code>asmenet.it</code>, senza un MX proprio dell'ente. La PEC però non è posta ordinaria e non dice dove sta la casella di lavoro dell'ente.</p>
+<div class="gate"><strong>Regola attuale:</strong> mai PEC. Un ente con sola PEC prosegue con Wikidata, scraping e ricerca; se nessuna trova un dominio di posta ordinaria resta <em>non classificato</em> e compare fra le <a href="anomalie.html">anomalie</a> (<code>no_mx</code>) con motivo «solo PEC su …». Una guardia nel passo di backfill (<code>demote_pec_inference</code>) riporta a non classificato qualunque inferenza da PEC rimasta. Il tag resta solo come ancora stabile.</div>
 </div>
 
 <div class="method-card" id="method-homepage_scrape">
