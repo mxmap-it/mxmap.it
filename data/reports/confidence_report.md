@@ -8,22 +8,22 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 
 | fascia | enti | % |
 |---|---:|---:|
-| 0.90-1.00 (molto alta) | 12124 | 52.8% |
+| 0.90-1.00 (molto alta) | 12123 | 52.8% |
 | 0.80-0.89 (alta) | 8091 | 35.3% |
 | 0.60-0.79 (media) | 1304 | 5.7% |
 | 0.01-0.59 (bassa) | 116 | 0.5% |
-| 0.00 (nulla / unknown) | 1306 | 5.7% |
+| 0.00 (nulla / unknown) | 1307 | 5.7% |
 
 ## 2. Confidenza media per provider
 
 | provider | enti | confidenza media | min | max |
 |---|---:|---:|---:|---:|
 | google | 6206 | 0.871 | 0.44 | 0.94 |
-| aruba | 5107 | 0.884 | 0.40 | 0.90 |
+| aruba | 5106 | 0.884 | 0.40 | 0.90 |
 | microsoft | 2946 | 0.923 | 0.44 | 0.98 |
 | pa-contractor-private | 2401 | 0.744 | 0.40 | 0.80 |
 | local-isp | 1542 | 0.801 | 0.80 | 0.90 |
-| unknown | 1306 | 0.000 | 0.00 | 0.00 |
+| unknown | 1307 | 0.000 | 0.00 | 0.00 |
 | regional-public | 902 | 0.866 | 0.80 | 0.90 |
 | independent | 845 | 0.716 | 0.50 | 0.80 |
 | istruzione-miur-tenant | 816 | 0.980 | 0.98 | 0.98 |
@@ -41,12 +41,12 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 
 | regola | enti | % |
 |---|---:|---:|
-| `mx_spf` | 12124 | 52.8% |
+| `mx_spf` | 12123 | 52.8% |
 | `mx_only` | 5936 | 25.9% |
 | `dom_mx_spf` | 2155 | 9.4% |
 | `frgn_mx_spf` | 783 | 3.4% |
 | `gateway_no_primary` | 682 | 3.0% |
-| `no_mx` | 624 | 2.7% |
+| `no_mx` | 625 | 2.7% |
 | `spf_gw` | 290 | 1.3% |
 | `dom_mx_only` | 224 | 1.0% |
 | `frgn_mx_only` | 69 | 0.3% |
@@ -59,10 +59,10 @@ Dove risiede fisicamente il server di posta in entrata (Team Cymru ASN country):
 
 | giurisdizione | enti | % |
 |---|---:|---:|
-| 🇮🇹 Domestica (IT) | 10416 | 45.4% |
+| 🇮🇹 Domestica (IT) | 10415 | 45.4% |
 | Mista (IT + estero) | 243 | 1.1% |
 | 🌍 Estera | 11582 | 50.5% |
-| Sconosciuta | 700 | 3.1% |
+| Sconosciuta | 701 | 3.1% |
 
 **Domestic MX override** applicato a **204** enti: classificati cloud (Microsoft/Google) per segnale tenant/DKIM, ma con MX in entrata self-hosted domestico → riclassificati `independent` (il tenant cloud riflette Teams/SharePoint, non la posta).
 

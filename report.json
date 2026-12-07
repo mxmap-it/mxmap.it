@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:43:28Z",
+  "generated_at": "2026-12-07T15:31:42Z",
   "run_id": "2026-05-05",
   "edition": "dicembre 2026",
   "title": "Stato della sovranità digitale della posta elettronica della PA italiana",
@@ -32,7 +32,7 @@
         },
         {
           "label": "Copertura del dato",
-          "value": "94.31%"
+          "value": "94.3%"
         }
       ],
       "recommendations": [
@@ -62,7 +62,7 @@
           "key": "it",
           "label": "Italiano",
           "pct": 50.3,
-          "count": 11536
+          "count": 11535
         },
         {
           "key": "eu_non_it",
@@ -80,13 +80,13 @@
           "key": "unknown",
           "label": "Sconosciuto",
           "pct": 5.7,
-          "count": 1306
+          "count": 1307
         }
       ],
       "top_providers": [
         {
           "name": "Provider Italiano",
-          "count": 9789,
+          "count": 9788,
           "pct": 42.7,
           "sovereignty": "it"
         },
@@ -104,7 +104,7 @@
         },
         {
           "name": "Sconosciuto",
-          "count": 1306,
+          "count": 1307,
           "pct": 5.7,
           "sovereignty": "unknown"
         },
@@ -142,7 +142,7 @@
       "jurisdiction": [
         {
           "key": "domestic",
-          "count": 10416,
+          "count": 10415,
           "pct": 45.4
         },
         {
@@ -157,13 +157,13 @@
         },
         {
           "key": "unknown",
-          "count": 700,
-          "pct": 3.05
+          "count": 701,
+          "pct": 3.06
         }
       ],
       "market": {
-        "top3_pct": 65.92,
-        "hhi": 1796.7
+        "top3_pct": 65.91,
+        "hhi": 1796.2
       }
     },
     {
@@ -398,8 +398,8 @@
         {
           "regione": "Trentino-Alto Adige",
           "n": 894,
-          "isd": 40.24,
-          "usa_pct": 56.29
+          "isd": 40.17,
+          "usa_pct": 56.35
         },
         {
           "regione": "Friuli-Venezia Giulia",
@@ -431,7 +431,7 @@
           "macroarea": "Nord",
           "n": 10854,
           "isd": 49.64,
-          "usa_pct": 49.76
+          "usa_pct": 49.77
         }
       ],
       "most_sovereign": {
@@ -463,8 +463,8 @@
       "id": "metodologia",
       "title": "Metodologia, limiti e dati aperti",
       "kind": "methodology",
-      "coverage_pct": 94.31,
-      "mean_confidence": 0.8089,
+      "coverage_pct": 94.3,
+      "mean_confidence": 0.8088,
       "limits": "IndicePA non è una base dati pulita da cui inferire in modo immediato e senza rielaborazioni i domini email (non-PEC) degli enti: la bonifica continua è una dipendenza funzionale core, tracciata in mxmap.it#2.",
       "license": "CC BY-SA 4.0"
     }

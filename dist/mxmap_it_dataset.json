@@ -1,7 +1,7 @@
 {
   "_meta": {
     "name": "mxmap.it — Italian PA Email Sovereignty Dataset",
-    "generated": "2026-12-06T13:43:20Z",
+    "generated": "2026-12-07T15:31:31Z",
     "source": "https://github.com/mxmap-it/mxmap.it",
     "license": "ODbL-1.0 + CC-BY-4.0 (data); MIT (code)",
     "rows": 22941,
@@ -224025,7 +224025,7 @@
       "regione": "Emilia-Romagna",
       "provincia": "PC",
       "sito_istituzionale": "liceorespighi.edu.it",
-      "domain_used": "liceorespighi.edu.it",
+      "domain_used": "liceorespighi.it",
       "domain_source": "sito_istituzionale",
       "has_mx": "true",
       "provider_raw": "google",
@@ -234827,7 +234827,7 @@
       "mx_jurisdiction": "foreign",
       "jurisdiction_label": "🌍 Estera",
       "mx_records": "mxa-0033ee01.gslb.pphosted.com;mxb-0033ee01.gslb.pphosted.com",
-      "mx_countries": "GB;US",
+      "mx_countries": "US",
       "gateway": "",
       "gateway_category": "",
       "gateway_keyword": "",
@@ -396813,24 +396813,24 @@
       "regione": "Calabria",
       "provincia": "CZ",
       "sito_istituzionale": "calabriaverde.regione.calabria.it",
-      "domain_used": "calabriaverde.regione.calabria.it",
+      "domain_used": "pec.calabriaverde.eu",
       "domain_source": "sito_istituzionale",
       "has_mx": "true",
       "provider_raw": "aruba",
       "provider_display": "Provider Italiano",
       "sovereignty_bucket": "Italia — Provider commerciali",
-      "classification_confidence": 0.9,
-      "confidence_band": "molto alta",
+      "classification_confidence": 0.8,
+      "confidence_band": "alta",
       "mx_jurisdiction": "domestic",
       "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mx.calabriaverde.eu",
+      "mx_records": "mx.pec.aruba.it",
       "mx_countries": "IT",
       "gateway": "",
       "gateway_category": "",
       "gateway_keyword": "",
       "dkim_tenant": "",
-      "spf_includes": "_spf.aruba.it",
-      "classification_reason": "MX (mx.calabriaverde.eu) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)",
+      "spf_includes": "",
+      "classification_reason": "MX record (mx.pec.aruba.it) matches Aruba",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/azcv"
     },
     {
@@ -522246,7 +522246,7 @@
       "regione": "Liguria",
       "provincia": "IM",
       "sito_istituzionale": "comune.pornassio.im.it",
-      "domain_used": "comune.pornassio.im.it",
+      "domain_used": "pec.pornassio.org",
       "domain_source": "sito_istituzionale",
       "has_mx": "true",
       "provider_raw": "aruba",
@@ -522256,14 +522256,14 @@
       "confidence_band": "molto alta",
       "mx_jurisdiction": "domestic",
       "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mx.pornassio.org",
+      "mx_records": "mx.pec.aruba.it",
       "mx_countries": "IT",
       "gateway": "",
       "gateway_category": "",
       "gateway_keyword": "",
       "dkim_tenant": "",
-      "spf_includes": "_spf.aruba.it",
-      "classification_reason": "MX (mx.pornassio.org) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)",
+      "spf_includes": "pec.it",
+      "classification_reason": "MX record (mx.pec.aruba.it) matches Aruba",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_g890"
     },
     {
@@ -559159,39 +559159,6 @@
       "spf_includes": "",
       "classification_reason": "MX is naquadria vendor relay; mail managed by the PA vendor (no primary cloud signal)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_l348"
-    },
-    {
-      "codice_ipa": "c_m361",
-      "uid": "IT-COM-022247",
-      "codice_categoria": "L6",
-      "categoria_label": "Comune",
-      "cluster_key": "territoriale",
-      "cluster_label": "Enti territoriali",
-      "denominazione": "Comune di Tre Ville",
-      "codice_istat": "30452246",
-      "codice_comune_istat": "022247",
-      "regione": "Trentino-Alto Adige",
-      "provincia": "TN",
-      "sito_istituzionale": "comune.treville.tn.it",
-      "domain_used": "comune.treville.tn.it",
-      "domain_source": "sito_istituzionale",
-      "has_mx": "true",
-      "provider_raw": "aruba",
-      "provider_display": "Provider Italiano",
-      "sovereignty_bucket": "Italia — Provider commerciali",
-      "classification_confidence": 0.8,
-      "confidence_band": "alta",
-      "mx_jurisdiction": "domestic",
-      "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mail.comune.treville.al.it",
-      "mx_countries": "IT",
-      "gateway": "",
-      "gateway_category": "",
-      "gateway_keyword": "",
-      "dkim_tenant": "",
-      "spf_includes": "",
-      "classification_reason": "MX (mail.comune.treville.al.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)",
-      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m361"
     },
     {
       "codice_ipa": "c_l349",
@@ -598146,7 +598113,7 @@
       "regione": "Campania",
       "provincia": "NA",
       "sito_istituzionale": "flegrealavoro.portaletrasparenza.net",
-      "domain_used": "flegrealavoro.portaletrasparenza.net",
+      "domain_used": "flegrealavoro.com",
       "domain_source": "sito_istituzionale",
       "has_mx": "true",
       "provider_raw": "local-isp",
@@ -698928,7 +698895,7 @@
       "regione": "Sicilia",
       "provincia": "ME",
       "sito_istituzionale": "unilavspa.portaletrasparenza.net",
-      "domain_used": "unilavspa.portaletrasparenza.net",
+      "domain_used": "unilavspa.it",
       "domain_source": "sito_istituzionale",
       "has_mx": "true",
       "provider_raw": "aruba",
@@ -710627,7 +710594,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 3 candidates; none yielded MX",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/asde"
     },
     {
@@ -711914,7 +711881,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/amp_021"
     },
     {
@@ -713102,7 +713069,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 6 candidates; none yielded MX",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/bimcc"
     },
     {
@@ -714752,7 +714719,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/cidada"
     },
     {
@@ -717161,7 +717128,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_a667"
     },
     {
@@ -718283,7 +718250,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/cb369"
     },
     {
@@ -718415,7 +718382,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_b513"
     },
     {
@@ -718448,7 +718415,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_b526"
     },
     {
@@ -718679,7 +718646,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_b629"
     },
     {
@@ -719537,7 +719504,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_c148"
     },
     {
@@ -719801,7 +719768,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_c279"
     },
     {
@@ -721616,7 +721583,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d216"
     },
     {
@@ -722012,7 +721979,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d395"
     },
     {
@@ -723035,7 +723002,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d796"
     },
     {
@@ -723233,7 +723200,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d944"
     },
     {
@@ -724190,7 +724157,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_e632"
     },
     {
@@ -725048,7 +725015,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_e988"
     },
     {
@@ -725246,7 +725213,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 6 candidates; none yielded MX",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_f104"
     },
     {
@@ -727655,7 +727622,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 6 candidates; none yielded MX",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_g610"
     },
     {
@@ -727853,7 +727820,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_g724"
     },
     {
@@ -728249,7 +728216,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 6 candidates; none yielded MX",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m358"
     },
     {
@@ -728975,7 +728942,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_h118"
     },
     {
@@ -729866,7 +729833,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 6 candidates; none yielded MX",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_h532"
     },
     {
@@ -731384,7 +731351,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_i316"
     },
     {
@@ -731780,7 +731747,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_i539"
     },
     {
@@ -732902,7 +732869,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m282"
     },
     {
@@ -733566,6 +733533,39 @@
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_l347"
     },
     {
+      "codice_ipa": "c_m361",
+      "uid": "IT-COM-022247",
+      "codice_categoria": "L6",
+      "categoria_label": "Comune",
+      "cluster_key": "territoriale",
+      "cluster_label": "Enti territoriali",
+      "denominazione": "Comune di Tre Ville",
+      "codice_istat": "30452246",
+      "codice_comune_istat": "022247",
+      "regione": "Trentino-Alto Adige",
+      "provincia": "TN",
+      "sito_istituzionale": "comune.treville.tn.it",
+      "domain_used": "comune.treville.tn.it",
+      "domain_source": "sito_istituzionale",
+      "has_mx": "false",
+      "provider_raw": "unknown",
+      "provider_display": "Sconosciuto",
+      "sovereignty_bucket": "Sconosciuto",
+      "classification_confidence": 0.0,
+      "confidence_band": "nulla",
+      "mx_jurisdiction": "unknown",
+      "jurisdiction_label": "Sconosciuta",
+      "mx_records": "",
+      "mx_countries": "",
+      "gateway": "",
+      "gateway_category": "",
+      "gateway_keyword": "",
+      "dkim_tenant": "",
+      "spf_includes": "",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m361"
+    },
+    {
       "codice_ipa": "c_l382",
       "uid": "IT-COM-030126",
       "codice_categoria": "L6",
@@ -734057,7 +734057,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_l629"
     },
     {
@@ -734783,7 +734783,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 6 candidates; none yielded MX",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m108"
     },
     {
@@ -736664,7 +736664,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/caidp"
     },
     {
@@ -741911,7 +741911,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/K5WYC3QT"
     },
     {
@@ -743858,7 +743858,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/opbar"
     },
     {
@@ -745310,7 +745310,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/oddc_095"
     },
     {

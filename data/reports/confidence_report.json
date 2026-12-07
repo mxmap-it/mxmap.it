@@ -5,18 +5,18 @@
   "median": 0.9,
   "mean_nonzero": 0.858,
   "buckets": {
-    "0.90-1.00 (molto alta)": 12124,
+    "0.90-1.00 (molto alta)": 12123,
     "0.80-0.89 (alta)": 8091,
     "0.60-0.79 (media)": 1304,
-    "0.00 (nulla / unknown)": 1306,
+    "0.00 (nulla / unknown)": 1307,
     "0.01-0.59 (bassa)": 116
   },
   "rules": {
-    "mx_spf": 12124,
+    "mx_spf": 12123,
     "dom_mx_spf": 2155,
     "spf_gw": 290,
     "mx_only": 5936,
-    "no_mx": 624,
+    "no_mx": 625,
     "dkim_gw": 7,
     "gateway_no_primary": 682,
     "fallback": 47,
@@ -26,9 +26,9 @@
   },
   "jurisdiction": {
     "foreign": 11582,
-    "domestic": 10416,
+    "domestic": 10415,
     "mixed": 243,
-    "unknown": 700
+    "unknown": 701
   },
   "domestic_mx_override": 204,
   "bounce_candidates": 116,
