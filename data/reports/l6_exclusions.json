@@ -1,16 +1,11 @@
 {
   "_meta": {
-    "generated": "2026-05-29T19:55:08Z",
-    "n_excluded": 154,
+    "generated": "2026-12-07T07:16:22Z",
+    "n_excluded": 152,
     "explanation": "Enti IndicePA categorizzati L6 (Comune) ma rifiutati come veri comuni da is_real_comune(). Cross-validation ISTAT: codice_comune_ISTAT è presente in ISTAT ma il nome IndicePA non corrisponde alla denominazione ufficiale. Sono enti con SEDE in quel comune (UNCEM, ANCI, ATS, Patrimonio Mobilita, consorzi, ecc.) mal-categorizzati upstream da IndicePA. Riassegnati a IT-CONS-{codice_ipa} per non collidere con i veri comuni nella vista comuni della mappa.",
     "for_manual_review": "Se trovi qui un VERO comune erroneamente escluso, è un bug di is_real_comune() o un caso ISTAT mancante. Procedure: docs/SEED_VALIDATION.md §6.2 / §6.3"
   },
   "items": [
-    {
-      "codice_ipa": "17UW94ZL",
-      "codice_comune_istat": "024129",
-      "name": "Comune di Castegnero Nanto"
-    },
     {
       "codice_ipa": "7ZHXNWHL",
       "codice_comune_istat": "053001",
@@ -50,6 +45,11 @@
       "codice_ipa": "aivdl",
       "codice_comune_istat": "060008",
       "name": "Associazione Intercomunale Valle del Liri"
+    },
+    {
+      "codice_ipa": "AK04YRA1",
+      "codice_comune_istat": "061046",
+      "name": "Welfare C07 - Azienda Territoriale per i servizi  alla persona"
     },
     {
       "codice_ipa": "alicom",
@@ -142,11 +142,6 @@
       "name": "Consorzio Due Giare"
     },
     {
-      "codice_ipa": "c_f208A",
-      "codice_comune_istat": "115032",
-      "name": "Comune di Milis"
-    },
-    {
       "codice_ipa": "c_F8494",
       "codice_comune_istat": "021056",
       "name": "Consorzio-azienda Naturno-senales-plaus"
@@ -160,16 +155,6 @@
       "codice_ipa": "c_i64",
       "codice_comune_istat": "042046",
       "name": "Consorzio per La Gestione di Servizi Comunali Co.Ge.S.Co."
-    },
-    {
-      "codice_ipa": "c_l158a",
-      "codice_comune_istat": "112058",
-      "name": "Comune di Thiesi"
-    },
-    {
-      "codice_ipa": "c_m168s",
-      "codice_comune_istat": "115087",
-      "name": "Comune di Zerfaliu"
     },
     {
       "codice_ipa": "C526ABVO",
@@ -267,11 +252,6 @@
       "name": "Consorzio Casa Protetta Alta Val Nure"
     },
     {
-      "codice_ipa": "cdb_ot",
-      "codice_comune_istat": "113008",
-      "name": "Comune di Budduso'"
-    },
-    {
       "codice_ipa": "cdcmuaf",
       "codice_comune_istat": "057070",
       "name": "Consorzio Dei Comuni per Il Museo Territoriale dell'Agro Foronovano"
@@ -352,11 +332,6 @@
       "name": "Consorzio Intercomunale Milanese per L'Edilizia Popolare"
     },
     {
-      "codice_ipa": "cipls",
-      "codice_comune_istat": "013042",
-      "name": "Consorzio Intercomunale di Polizia Locale Segrino in Liquidazione"
-    },
-    {
       "codice_ipa": "ciptp",
       "codice_comune_istat": "065147",
       "name": "Consorzio Insediamenti Produttivi Torchiara-Prignano Cilento"
@@ -400,11 +375,6 @@
       "codice_ipa": "civdc",
       "codice_comune_istat": "025022",
       "name": "Consorzio per La Industrializzazione della Vallata del Cismon"
-    },
-    {
-      "codice_ipa": "cl514",
-      "codice_comune_istat": "116021",
-      "name": "Comune di Ussassai"
     },
     {
       "codice_ipa": "clasa",
@@ -562,6 +532,11 @@
       "name": "COESO Societa' della Salute delle Zone Amiata Grossetana, Colline Metallifere e Area Grossetana"
     },
     {
+      "codice_ipa": "cssirete",
+      "codice_comune_istat": "001125",
+      "name": "Consorzio Servizi Sociali In.Re.Te"
+    },
+    {
       "codice_ipa": "csso",
       "codice_comune_istat": "052022",
       "name": "Consorzio Strada Vicinale di Sornano"
@@ -592,11 +567,6 @@
       "name": "Consorzio Strada Vicinale Gavignano Cedda"
     },
     {
-      "codice_ipa": "ctclg",
-      "codice_comune_istat": "101010",
-      "name": "Consorzio Tra Comuni per La Gestione del Servizio Idrico Integrato nel Crotonese"
-    },
-    {
       "codice_ipa": "ctpr",
       "codice_comune_istat": "073011",
       "name": "Consorzio Tutela e Prevenzione Randagismo San Francesco"
@@ -625,6 +595,11 @@
       "codice_ipa": "cvval",
       "codice_comune_istat": "002057",
       "name": "Consorzio Valmastallone Valsesia"
+    },
+    {
+      "codice_ipa": "DQGFBQ6D",
+      "codice_comune_istat": "023083",
+      "name": "ASPECO OVEST V.SE - AZIENDA SPECIALE CONSORTILE PER I SERVIZI ALLA PERSONA"
     },
     {
       "codice_ipa": "dsc",
@@ -747,6 +722,16 @@
       "name": "Azienda Speciale Consortile Comunità Sensibile"
     },
     {
+      "codice_ipa": "sss",
+      "codice_comune_istat": "052032",
+      "name": "Societa' della Salute Senese"
+    },
+    {
+      "codice_ipa": "SWDCN5UW",
+      "codice_comune_istat": "065037",
+      "name": "Azienda Speciale Consortile Cava-Costa Amalfi"
+    },
+    {
       "codice_ipa": "uapss",
       "codice_comune_istat": "082053",
       "name": "Unione degli Assessorati alle Politiche Socio Sanitare dell'Istruzione e del Lavoro"
@@ -760,6 +745,11 @@
       "codice_ipa": "udcmvm",
       "codice_comune_istat": "094030",
       "name": "Unione Dei Comuni Montani Volturno Matesina"
+    },
+    {
+      "codice_ipa": "VCUU6KO5",
+      "codice_comune_istat": "024105",
+      "name": "ATS VEN 04 ALTO VICENTINO SOCIALE - SERVIZI ALLA PERSONA"
     },
     {
       "codice_ipa": "VUB7PSTJ",
