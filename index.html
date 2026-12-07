@@ -1155,7 +1155,7 @@ const MX_DISCOVERY = {
   domain_fallback:       { label: 'Mail IndicePA non-PEC',      tip: "Dominio derivato dai campi Mail1..5 del record IndicePA dell'ente (esclusa la PEC), validato da is_legit_email_domain." },
   istruzione_miur_tenant:{ label: 'Tenant centrale MIM',        tip: "Scuola statale (categoria L33): posta dei dirigenti sul tenant centrale del Ministero (miuristruzione.onmicrosoft.com), verificato via DKIM." },
   wikidata_p856:         { label: 'Wikidata P856',              tip: "Dominio corretto recuperato dalla proprietà P856 (sito ufficiale) di Wikidata, indicizzato per codice ISTAT." },
-  public_pec_inference:  { label: 'PEC pubblica (inferenza)',   tip: "Ente con sola PEC su infrastruttura pubblica (RUPAR Piemonte, ASMEPEC). Classificato come regional-public." },
+  public_pec_inference:  { label: 'PEC pubblica (dismessa)',   tip: "Metodo dismesso (#20): la PEC non è posta ordinaria. Gli enti con sola PEC restano non classificati e compaiono fra le anomalie." },
   homepage_scrape:       { label: 'Scraping sito istituzionale', tip: "Email estratte dall'homepage / pagine contatti dell'ente, validate da is_legit_email_domain." },
   search_engine_scrape:  { label: 'Ricerca + scraping',         tip: "Ricerca DuckDuckGo per il nome dell'ente, scraping dei candidati, validazione is_legit." },
   smtp_banner:           { label: 'Banner SMTP',                tip: "Identificazione provider dal banner SMTP del primo MX." },

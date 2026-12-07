@@ -507,6 +507,43 @@ def test_is_real_comune_uuid_neo_fusi():
     assert _fi.is_real_comune("COMUNE DI SOVIZZO", "40B59AWR", "024128")
 
 
+@pytest.mark.parametrize(
+    "name,ipa,istat",
+    [
+        # transparency-monitor#4: 6 comuni veri scartati fino al 7/12/2026
+        # Codici ISTAT sardi pre-riforma (112-119) + codici IPA non standard
+        ("Comune di Milis", "c_f208A", "115032"),
+        ("Comune di Thiesi", "c_l158a", "112058"),
+        ("Comune di Zerfaliu", "c_m168s", "115087"),
+        ("Comune di Budduso'", "cdb_ot", "113008"),
+        ("Comune di Ussassai", "cl514", "116021"),
+        # fusione 21/02/2026, codice non ancora nell'elenco ISTAT
+        ("Comune di Castegnero Nanto", "17UW94ZL", "024129"),
+    ],
+)
+def test_is_real_comune_recovered_t4(name, ipa, istat):
+    assert _fi.is_real_comune(name, ipa, istat)
+
+
+@pytest.mark.parametrize(
+    "name,ipa,istat",
+    [
+        # nome esatto di un comune ma codice di un'altra provincia
+        ("Comune di Milis", "c_f208A", "058999"),
+        # codice sardo legacy ma nome di un comune non sardo
+        ("Comune di Nanto", "xx12", "115999"),
+        # codice sconosciuto e nome che non è un comune
+        ("Consorzio di Bonifica di Milis", "cbm", "115032"),
+        # manca il prefisso "Comune": non basta il nome di un comune
+        ("Milis", "zz99", "115032"),
+        # comune nuovo in allowlist ma nome diverso
+        ("Comune di Castegnero", "17UW94ZL", "024129"),
+    ],
+)
+def test_is_real_comune_t4_negative(name, ipa, istat):
+    assert not _fi.is_real_comune(name, ipa, istat)
+
+
 def test_is_territorial_l4_l5_l45():
     """Le altre categorie territoriali (L4/L5/L45) usano ancora il positive
     name pattern di LEVEL_NAME_RE (solo L6 è passato a is_real_comune)."""

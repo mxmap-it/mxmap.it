@@ -71,7 +71,8 @@ def test_set_discovery_rejects_unknown_tag():
             {"domain_correction_source": "search_engine", "domain_used": "x.it"},
             "search_engine_scrape",
         ),
-        ({"public_pec_match": "cert.ruparpiemonte.it"}, "public_pec_inference"),
+        # inferenza da PEC dismessa (mxmap.it#20)
+        ({"public_pec_match": "cert.ruparpiemonte.it"}, "unknown"),
         ({"scraped_email": "info@x.it"}, "homepage_scrape"),
         (
             {"recovery_legit_reason": "fuzzy_match:a~b", "domain_used": "x.it"},
@@ -86,3 +87,62 @@ def test_set_discovery_rejects_unknown_tag():
 def test_infer_method_from_entry(entry, expected_method):
     method, _evidence = infer_method_from_entry(entry)
     assert method == expected_method
+
+
+def test_demote_pec_inference_asmel():
+    """mxmap.it#20: un ASMEL solo-PEC risolto su asmenet.it torna unknown
+    senza MX (anomalia no_mx), senza bucket di sovranità."""
+    from mail_sovereignty.mx_discovery import demote_pec_inference
+
+    entry = {
+        "domain": "roccamonfina.asmenet.it",
+        "mx": ["mail.asmenet.it"],
+        "spf": "v=spf1 a mx ~all",
+        "provider": "regional-public",
+        "reason": "ASMEL member (solo-PEC asmepec.it) -> posta su ASMENET",
+        "mx_discovery_method": "public_pec_inference",
+        "domain_used": "asmenet.it",
+        "public_pec_match": "asmepec.it",
+        "mx_discovery_evidence": "asmepec.it",
+        "mx_asns": [396982],
+        "mx_countries": ["US"],
+        "tenant": "Managed",
+        "txt_verifications": {"google": "x"},
+    }
+    assert demote_pec_inference(entry) is True
+    assert entry["provider"] == "unknown"
+    assert entry["mx"] == []
+    assert entry["mx_asns"] == [] and entry["mx_countries"] == []
+    assert "domain_used" not in entry and "tenant" not in entry
+    assert "public_pec_match" not in entry
+    assert entry["reason"].startswith("solo PEC su asmepec.it")
+    assert entry["mx_discovery_method"] == "unknown"
+    assert infer_method_from_entry(entry)[0] == "unknown"
+    # idempotente
+    assert demote_pec_inference(entry) is False
+
+
+def test_demote_pec_inference_by_method_only():
+    from mail_sovereignty.mx_discovery import demote_pec_inference
+
+    entry = {
+        "mx": ["mail.asmenet.it"],
+        "provider": "regional-public",
+        "mx_discovery_method": "asmel_asmenet_override",
+        "mx_discovery_evidence": "asmenet.it",
+    }
+    assert demote_pec_inference(entry) is True
+    assert entry["provider"] == "unknown" and entry["mx"] == []
+
+
+def test_demote_pec_inference_leaves_ordinary_mail_alone():
+    from mail_sovereignty.mx_discovery import demote_pec_inference
+
+    entry = {
+        "mx": ["mx.comune.x.it"],
+        "provider": "independent",
+        "mx_discovery_method": "seed_primary_mx",
+    }
+    before = dict(entry)
+    assert demote_pec_inference(entry) is False
+    assert entry == before

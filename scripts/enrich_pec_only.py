@@ -307,6 +307,19 @@ def enrich_one(row: dict[str, Any]) -> dict[str, Any] | None:
     if not host:
         return None
 
+    # Domini di terzi (archive.org, treccani.it, aggregatori camerali,
+    # regione.<x>.it per enti non regionali…): Wikipedia cita spesso la
+    # fonte, non il sito dell'ente. transparency-monitor#4.
+    from mail_sovereignty.enrichment_guard import is_regional_entity, third_party_reason
+
+    reason = third_party_reason(
+        host,
+        regional_entity=is_regional_entity(codice_ipa, row.get("Codice_Categoria")),
+    )
+    if reason:
+        print(f"  {codice_ipa}: scarto {host} ({reason})")
+        return None
+
     return {
         "codice_ipa": codice_ipa,
         "name": name,

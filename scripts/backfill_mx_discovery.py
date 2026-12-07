@@ -15,7 +15,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str((ROOT / "src").as_posix()))
-from mail_sovereignty.mx_discovery import infer_method_from_entry, set_discovery
+from mail_sovereignty.mx_discovery import (
+    demote_pec_inference,
+    infer_method_from_entry,
+    set_discovery,
+)
 
 DATAJSON = ROOT / "data.json"
 
@@ -27,6 +31,10 @@ def main() -> int:
     for k, m in muns.items():
         if (m.get("country") or "").upper() != "IT":
             continue
+        # Guardia "mai PEC" (mxmap.it#20): un'inferenza da PEC pubblica
+        # torna unknown -> anomalia no_mx, prima di ricavare il metodo.
+        if demote_pec_inference(m):
+            stats["pec_inference_demoted"] += 1
         method, evidence = infer_method_from_entry(m)
         set_discovery(m, method, evidence)
         stats[method] += 1

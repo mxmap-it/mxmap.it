@@ -39,6 +39,8 @@ Ultimo aggiornamento: 2026-05-08
                 │  Tier 3   data/enrichment_pec_only.json               │
                 │           auto-generato da scripts/enrich_pec_only.py │
                 │           (Wikidata P856 + Italian Wikipedia)         │
+                │  Tier 2+3: filtro domini di terzi enrichment_guard    │
+                │           + voci verificate (evidence/status)         │
                 │                                                       │
                 │  Tier 4   Sito_istituzionale  (IndicePA originale)    │
                 │                                                       │
@@ -83,9 +85,9 @@ Ultimo aggiornamento: 2026-05-08
        │                               │
        │ R3. finalize_it_unknowns.py   │
        │     4 sub-strategies:         │
-       │       S1. cert.ruparpiemonte. │
-       │           it / asmepec.it →   │
-       │           regional-public     │
+       │       S1. RIMOSSA (#20): mai  │
+       │           PEC. Solo-PEC →     │
+       │           unknown + no_mx     │
        │       S2. Wikidata P856       │
        │           lookup by ISTAT     │
        │           comune              │
@@ -218,3 +220,40 @@ Tutto sopravvive a un clean redeploy: re-run da fresh clone genera
 gli stessi artifacts modulo freshness DNS.
 
 Vedi `scripts/run_it_pipeline.sh` per la sequenza completa runnable.
+
+
+## Verifica degli arricchimenti non riproducibili (7/12/2026)
+
+Assessment mxmap-it/transparency-monitor#4: 9 domini pubblicati erano di
+terzi (archive.org ×3, iea.org, treccani.it, librettidopera.it,
+ufficiocamerale.it, regione.calabria.it ×2). Tutte le 44 voci di
+`data/enrichment_pec_only.json` (24) e `data/manual_llm_enrichment.json` (20)
+sono state riverificate a mano con una fonte che lega il dominio all'ente
+(codice fiscale pubblicato sul sito, sottodominio della PEC IndicePA,
+Sito_istituzionale IndicePA, pagina contatti). Ogni voce ha ora:
+
+- `status`: `verified` | `corrected` | `rejected`;
+- `evidence` (fonte) oppure `rejected_reason`, `verified_on`, e
+  `previous_domain` per le voci cambiate.
+
+Esito: 30 confermate, 6 corrette (3 arcidiocesi, Diocesi di Carpi, Enam,
+Silve), 8 rifiutate (Progetto Tiburtina, Montalto Multiservizi, Cosif,
+2 comunità montane calabresi, Unione Vallata del Foro, BIO CAMPUS, Provincia
+dell'Ogliastra che ha già il sito in IndicePA). Le voci rifiutate restano nel
+file: `enrich_pec_only.py` salta le chiavi esistenti, quindi non le ripropone.
+
+Il filtro `mail_sovereignty.enrichment_guard.third_party_reason()` (test in
+`tests/test_enrichment_guard.py`, che controlla anche i due file committati)
+rifiuta archivi, enciclopedie, aggregatori camerali e di dati d'impresa,
+piattaforme condivise (tuttogare, chiesacattolica.it) e domini
+`regione.<x>.it` per enti non regionali. Lo usano sia `enrich_pec_only.py`
+(produzione) sia `fetch_indicepa.py` (caricamento: `REJECT …` nel log).
+
+## Mai PEC (mxmap.it#20, 7/12/2026)
+
+La strategia S1 di `finalize_it_unknowns.py` (ASMEL solo-PEC → asmenet.it,
+15 enti `regional-public` senza MX proprio) è stata rimossa. Gli enti con
+sola PEC proseguono con S2-S4 e, se nulla trova un dominio ordinario,
+restano `unknown` con motivo «solo PEC su …» → anomalia `no_mx`.
+`backfill_mx_discovery.py` applica la guardia `demote_pec_inference()`
+(`mx_discovery.py`) a ogni entry IT prima di ricavare il metodo.
