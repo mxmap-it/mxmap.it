@@ -113,18 +113,27 @@
    "ciberseguretat.ad"
   ],
   "primary_domain": "ciberseguretat.ad",
-  "provider": "unknown",
-  "reason": "No MX records found",
-  "mx": [],
-  "mx_countries": [],
+  "provider": "local-isp",
+  "reason": "MX (mail.ciberseguretat.ad) hosted on Local ISP (Andorra Telecom (AD))",
+  "mx": [
+   "mail.ciberseguretat.ad"
+  ],
+  "mx_countries": [
+   "AD"
+  ],
   "gateway": null,
   "scans": [
    {
     "domain": "ciberseguretat.ad",
-    "mx": [],
-    "spf": "",
-    "provider": "unknown",
-    "reason": "No MX records found"
+    "mx": [
+     "mail.ciberseguretat.ad"
+    ],
+    "spf": "v=spf1 ip4:194.158.88.169 mx -all",
+    "provider": "local-isp",
+    "reason": "MX (mail.ciberseguretat.ad) hosted on Local ISP (Andorra Telecom (AD))",
+    "mx_countries": [
+     "AD"
+    ]
    }
   ],
   "domain_evidence": {
@@ -2367,33 +2376,29 @@
   ],
   "primary_domain": "egov.government.bg",
   "provider": "microsoft",
-  "reason": "MX record (egov-government-bg.mail.protection.outlook.com, mg1.egov.bg) matches Microsoft",
+  "reason": "MX (mg1.egov.bg, mg2.egov.bg) is local gateway; DKIM reveals microsoft backend",
   "mx": [
-   "egov-government-bg.mail.protection.outlook.com",
    "mg1.egov.bg",
    "mg2.egov.bg",
    "mg3.egov.bg"
   ],
   "mx_countries": [
-   "BG",
-   "US"
+   "BG"
   ],
   "gateway": null,
   "scans": [
    {
     "domain": "egov.government.bg",
     "mx": [
-     "egov-government-bg.mail.protection.outlook.com",
      "mg1.egov.bg",
      "mg2.egov.bg",
      "mg3.egov.bg"
     ],
-    "spf": "v=spf1 mx a:mg1.egov.bg a:mg2.egov.bg a:mg3.egov.bg a:mail.egov.government.bg include:spf.protection.outlook.com -all",
+    "spf": "v=spf1 mx a:mg1.egov.bg a:mg2.egov.bg a:mg3.egov.bg ip4:217.145.162.113 ip4:217.145.162.114 include:_spf.fireeyecloud.com exists:%{i}.spf.hc2569-70.eu.iphmx.com include:spf.protection.outlook.com -all",
     "provider": "microsoft",
-    "reason": "MX record (egov-government-bg.mail.protection.outlook.com, mg1.egov.bg) matches Microsoft",
+    "reason": "MX (mg1.egov.bg, mg2.egov.bg) is local gateway; DKIM reveals microsoft backend",
     "mx_countries": [
-     "BG",
-     "US"
+     "BG"
     ],
     "dkim": {
      "selector1": "selector1-egov-government-bg._domainkey.megbg.q-v1.dkim.mail.microsoft",
@@ -2405,15 +2410,16 @@
     "mx": [
      "ironport01.e-gov.bg",
      "ironport02.e-gov.bg",
-     "mx1.hc2569-70.eu.iphmx.com.e-gov.bg",
-     "mx2.hc2569-70.eu.iphmx.com.e-gov.bg"
+     "mx1.hc2569-70.eu.iphmx.com",
+     "mx2.hc2569-70.eu.iphmx.com"
     ],
-    "spf": "v=spf1 mx a:mg1.egov.bg a:mg2.egov.bg a:mg3.egov.bg include:_spf.fireeyecloud.com exists:%{i}.spf.hc2569-70.eu.iphmx.com -all",
+    "spf": "v=spf1 mx a:mg1.egov.bg a:mg2.egov.bg a:mg3.egov.bg ip4:217.145.162.113 ip4:217.145.162.114 include:_spf.fireeyecloud.com exists:%{i}.spf.hc2569-70.eu.iphmx.com -all",
     "provider": "unknown",
     "reason": "MX is cisco-ironport gateway; no primary signal identifies the backend (gateway_no_primary)",
     "gateway": "cisco-ironport",
     "mx_countries": [
-     "BG"
+     "BG",
+     "US"
     ]
    }
   ],
@@ -5131,8 +5137,8 @@
      "EE"
     ],
     "dkim": {
-     "selector1": "selector1-ria-ee._domainkey.govria.w-v1.dkim.mail.microsoft",
-     "selector2": "selector2-ria-ee._domainkey.govria.w-v1.dkim.mail.microsoft"
+     "selector1": "selector1-ria-ee._domainkey.eegovg69.w-v1.dkim.mail.microsoft",
+     "selector2": "selector2-ria-ee._domainkey.eegovg69.w-v1.dkim.mail.microsoft"
     }
    },
    {
@@ -5904,7 +5910,6 @@
    "mxb-00338601.gslb.pphosted.com"
   ],
   "mx_countries": [
-   "GB",
    "US"
   ],
   "gateway": "proofpoint",
@@ -5920,7 +5925,6 @@
     "reason": "MX is proofpoint gateway; no primary signal identifies the backend (gateway_no_primary)",
     "gateway": "proofpoint",
     "mx_countries": [
-     "GB",
      "US"
     ]
    }
@@ -8166,8 +8170,8 @@
    "mod.gov.ge"
   ],
   "primary_domain": "mod.gov.ge",
-  "provider": "independent",
-  "reason": "MX (mx2.mod.gov.ge, server.mod.gov.ge) is self-hosted",
+  "provider": "local-isp",
+  "reason": "MX (mx2.mod.gov.ge, server.mod.gov.ge) hosted on Local ISP (Silknet (GE))",
   "mx": [
    "mx2.mod.gov.ge",
    "server.mod.gov.ge"
@@ -8184,8 +8188,8 @@
      "server.mod.gov.ge"
     ],
     "spf": "v=spf1 mx -all",
-    "provider": "independent",
-    "reason": "MX (mx2.mod.gov.ge, server.mod.gov.ge) is self-hosted",
+    "provider": "local-isp",
+    "reason": "MX (mx2.mod.gov.ge, server.mod.gov.ge) hosted on Local ISP (Silknet (GE))",
     "mx_countries": [
      "GE"
     ]
@@ -10062,14 +10066,11 @@
   ],
   "primary_domain": "dmr.is",
   "provider": "microsoft",
-  "reason": "MX record (dmr-is.mail.protection.outlook.com, funi.stjr.is) matches Microsoft",
+  "reason": "MX record (dmr-is.mail.protection.outlook.com) matches Microsoft",
   "mx": [
-   "dmr-is.mail.protection.outlook.com",
-   "funi.stjr.is",
-   "neisti.stjr.is"
+   "dmr-is.mail.protection.outlook.com"
   ],
   "mx_countries": [
-   "IS",
    "US"
   ],
   "gateway": null,
@@ -10077,15 +10078,12 @@
    {
     "domain": "dmr.is",
     "mx": [
-     "dmr-is.mail.protection.outlook.com",
-     "funi.stjr.is",
-     "neisti.stjr.is"
+     "dmr-is.mail.protection.outlook.com"
     ],
     "spf": "v=spf1 mx include:spf.protection.outlook.com -all",
     "provider": "microsoft",
-    "reason": "MX record (dmr-is.mail.protection.outlook.com, funi.stjr.is) matches Microsoft",
+    "reason": "MX record (dmr-is.mail.protection.outlook.com) matches Microsoft",
     "mx_countries": [
-     "IS",
      "US"
     ]
    }
@@ -24786,7 +24784,7 @@
     "mx": [
      "dsa-no.mail.protection.outlook.com"
     ],
-    "spf": "v=spf1 a:msg-out.onevoice.no include:_spf.nhn.no include:spf.protection.outlook.com include:spf.flowmailer.net ip4:185.56.187.28 ip4:148.139.0.8/29 ip4:148.139.1.8/29 ip4:10.249.51.132/32 include:mailgun.org -all",
+    "spf": "v=spf1 a:msg-out.onevoice.no include:_spf.nhn.no include:spf.protection.outlook.com include:spf.flowmailer.net ip4:148.139.0.8/29 ip4:148.139.1.8/29 ip4:10.249.51.132/32 include:mailgun.org -all",
     "provider": "microsoft",
     "reason": "MX record (dsa-no.mail.protection.outlook.com) matches Microsoft",
     "mx_countries": [

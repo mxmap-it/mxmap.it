@@ -2,18 +2,18 @@
  "n_entities": 539,
  "n_countries": 49,
  "overall": {
-  "national": 370,
+  "national": 371,
   "us": 134,
   "eu_other": 3,
   "other_foreign": 0,
-  "unknown": 32
+  "unknown": 31
  },
  "overall_pct": {
-  "national": 68.6,
+  "national": 68.8,
   "us": 24.9,
   "eu_other": 0.6,
   "other_foreign": 0.0,
-  "unknown": 5.9
+  "unknown": 5.8
  },
  "by_type": {
   "armed_forces": {
@@ -31,11 +31,11 @@
    "unknown": 1
   },
   "cybersecurity": {
-   "national": 42,
+   "national": 43,
    "us": 26,
    "eu_other": 0,
    "other_foreign": 0,
-   "unknown": 1
+   "unknown": 0
   },
   "defence_ministry": {
    "national": 36,
@@ -744,14 +744,14 @@
   {
    "country": "AD",
    "n": 5,
-   "classified": 2,
-   "national": 0,
+   "classified": 3,
+   "national": 1,
    "us": 0,
    "eu_other": 2,
    "other_foreign": 0,
-   "unknown": 3,
+   "unknown": 2,
    "us_exposure_pct": 0.0,
-   "national_pct": 0.0,
+   "national_pct": 33.3,
    "ranking_eligible": false,
    "name": "Andorra",
    "group": "microstate"
@@ -818,7 +818,7 @@
   }
  ],
  "min_classified_for_ranking": 5,
- "generated_at": "2026-11-30T17:20:02Z",
+ "generated_at": "2026-12-07T17:27:46Z",
  "by_family": {
   "police": {
    "n_entities": 73,
@@ -4325,26 +4325,26 @@
    "n_entities": 69,
    "n_countries": 46,
    "overall": {
-    "national": 42,
+    "national": 43,
     "us": 26,
     "eu_other": 0,
     "other_foreign": 0,
-    "unknown": 1
+    "unknown": 0
    },
    "overall_pct": {
-    "national": 60.9,
+    "national": 62.3,
     "us": 37.7,
     "eu_other": 0.0,
     "other_foreign": 0.0,
-    "unknown": 1.4
+    "unknown": 0.0
    },
    "by_type": {
     "cybersecurity": {
-     "national": 42,
+     "national": 43,
      "us": 26,
      "eu_other": 0,
      "other_foreign": 0,
-     "unknown": 1
+     "unknown": 0
     }
    },
    "countries": [
@@ -4831,15 +4831,15 @@
     {
      "country": "AD",
      "n": 1,
-     "classified": 0,
-     "national": 0,
+     "classified": 1,
+     "national": 1,
      "us": 0,
      "eu_other": 0,
      "other_foreign": 0,
-     "unknown": 1,
+     "unknown": 0,
      "us_exposure_pct": 0.0,
-     "national_pct": 0.0,
-     "ranking_eligible": false,
+     "national_pct": 100.0,
+     "ranking_eligible": true,
      "name": "Andorra",
      "group": "microstate"
     },
