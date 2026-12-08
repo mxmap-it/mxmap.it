@@ -1,5 +1,5 @@
 {
-  "n_purged": 504,
+  "n_purged": 503,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -537,8 +537,8 @@
       "claimed_domain": "comune.campobasso.it",
       "reject_reason": "unrelated",
       "old_mx": "mail.comune.campobasso.it",
-      "old_provider": "local-isp",
-      "old_reason": "MX (mail.comune.campobasso.it) hosted on Local ISP (Vodafone Italia (IT))"
+      "old_provider": "independent",
+      "old_reason": "MX (mail.comune.campobasso.it) is self-hosted"
     },
     {
       "id": "IT-C14-cpipi_fe",
@@ -968,17 +968,6 @@
       "old_mx": "comune-laquila-it.mail.protection.outlook.com",
       "old_provider": "microsoft",
       "old_reason": "MX record (comune-laquila-it.mail.protection.outlook.com) matches Microsoft"
-    },
-    {
-      "id": "IT-C14-oics",
-      "name": "Ordine Interprovinciale Chimici Sicilia",
-      "codice_ipa": "oics",
-      "seed_domain": "ordinechimicisicilia.it",
-      "claimed_domain": "comune.palermo.it",
-      "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
-      "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
     },
     {
       "id": "IT-C14-omv_ce",

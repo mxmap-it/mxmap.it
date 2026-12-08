@@ -1,13 +1,13 @@
 {
  "n_entities": 22941,
- "n_classified": 21634,
- "coverage_pct": 94.3,
- "mean_confidence": 0.8088,
+ "n_classified": 21635,
+ "coverage_pct": 94.31,
+ "mean_confidence": 0.8089,
  "isd": 53.32,
  "headline": {
   "isd": 53.32,
   "cloud_act_pct": 46.1,
-  "coverage_pct": 94.3,
+  "coverage_pct": 94.31,
   "n_entities": 22941
  },
  "sovereignty": [
@@ -20,13 +20,13 @@
   {
    "bucket": "Italia — Provider commerciali",
    "group": "ITA",
-   "count": 9788,
+   "count": 9787,
    "pct": 45.24
   },
   {
    "bucket": "Italia — Infrastruttura autonoma",
    "group": "ITA",
-   "count": 845,
+   "count": 846,
    "pct": 3.91
   },
   {
@@ -38,25 +38,25 @@
   {
    "bucket": "USA (CLOUD Act)",
    "group": "EST",
-   "count": 9973,
+   "count": 9974,
    "pct": 46.1
   },
   {
    "bucket": "Sconosciuto",
    "group": "ND",
-   "count": 1307,
-   "pct": 5.7
+   "count": 1306,
+   "pct": 5.69
   }
  ],
  "jurisdiction": [
   {
    "key": "domestic",
-   "count": 10415,
-   "pct": 45.4
+   "count": 10413,
+   "pct": 45.39
   },
   {
    "key": "foreign",
-   "count": 11582,
+   "count": 11584,
    "pct": 50.49
   },
   {
@@ -86,7 +86,7 @@
   {
    "provider": "microsoft",
    "display": "Microsoft 365",
-   "count": 2946,
+   "count": 2947,
    "pct": 13.62
   },
   {
@@ -98,14 +98,14 @@
   {
    "provider": "local-isp",
    "display": "Provider Italiano",
-   "count": 1542,
-   "pct": 7.13
+   "count": 1541,
+   "pct": 7.12
   },
   {
    "provider": "unknown",
    "display": "Sconosciuto",
-   "count": 1307,
-   "pct": 5.7
+   "count": 1306,
+   "pct": 5.69
   },
   {
    "provider": "regional-public",
@@ -116,7 +116,7 @@
   {
    "provider": "independent",
    "display": "Infrastruttura autonoma",
-   "count": 845,
+   "count": 846,
    "pct": 3.91
   },
   {
@@ -182,7 +182,7 @@
  ],
  "market": {
   "top3_pct": 65.91,
-  "hhi": 1796.2
+  "hhi": 1796.1
  },
  "confidence_bands": [
   {
@@ -192,21 +192,21 @@
   },
   {
    "band": "media",
-   "count": 1373,
-   "pct": 5.98
+   "count": 1374,
+   "pct": 5.99
   },
   {
    "band": "bassa",
-   "count": 1354,
+   "count": 1353,
    "pct": 5.9
   }
  ],
  "signals": {
   "mx_pct": 97.29,
-  "spf_pct": 87.96,
+  "spf_pct": 87.97,
   "dkim_pct": 16.81,
   "gateway_pct": 15.05
  },
- "generated": "2026-12-07T14:57:38Z",
+ "generated": "2026-12-08T15:26:03Z",
  "country": "IT"
 }

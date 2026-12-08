@@ -8,11 +8,11 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 
 | fascia | enti | % |
 |---|---:|---:|
-| 0.90-1.00 (molto alta) | 12123 | 52.8% |
-| 0.80-0.89 (alta) | 8091 | 35.3% |
-| 0.60-0.79 (media) | 1304 | 5.7% |
+| 0.90-1.00 (molto alta) | 12125 | 52.9% |
+| 0.80-0.89 (alta) | 8089 | 35.3% |
+| 0.60-0.79 (media) | 1305 | 5.7% |
 | 0.01-0.59 (bassa) | 116 | 0.5% |
-| 0.00 (nulla / unknown) | 1307 | 5.7% |
+| 0.00 (nulla / unknown) | 1306 | 5.7% |
 
 ## 2. Confidenza media per provider
 
@@ -20,12 +20,12 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 |---|---:|---:|---:|---:|
 | google | 6206 | 0.871 | 0.44 | 0.94 |
 | aruba | 5106 | 0.884 | 0.40 | 0.90 |
-| microsoft | 2946 | 0.923 | 0.44 | 0.98 |
+| microsoft | 2947 | 0.923 | 0.44 | 0.98 |
 | pa-contractor-private | 2401 | 0.744 | 0.40 | 0.80 |
-| local-isp | 1542 | 0.801 | 0.80 | 0.90 |
-| unknown | 1307 | 0.000 | 0.00 | 0.00 |
+| local-isp | 1541 | 0.801 | 0.80 | 0.90 |
+| unknown | 1306 | 0.000 | 0.00 | 0.00 |
 | regional-public | 902 | 0.866 | 0.80 | 0.90 |
-| independent | 845 | 0.716 | 0.50 | 0.80 |
+| independent | 846 | 0.715 | 0.50 | 0.80 |
 | istruzione-miur-tenant | 816 | 0.980 | 0.98 | 0.98 |
 | register-it | 665 | 0.800 | 0.80 | 0.90 |
 | ovh | 78 | 0.894 | 0.40 | 0.90 |
@@ -41,14 +41,14 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 
 | regola | enti | % |
 |---|---:|---:|
-| `mx_spf` | 12123 | 52.8% |
-| `mx_only` | 5936 | 25.9% |
+| `mx_spf` | 12125 | 52.9% |
+| `mx_only` | 5934 | 25.9% |
 | `dom_mx_spf` | 2155 | 9.4% |
-| `frgn_mx_spf` | 783 | 3.4% |
+| `frgn_mx_spf` | 785 | 3.4% |
 | `gateway_no_primary` | 682 | 3.0% |
-| `no_mx` | 625 | 2.7% |
+| `no_mx` | 624 | 2.7% |
 | `spf_gw` | 290 | 1.3% |
-| `dom_mx_only` | 224 | 1.0% |
+| `dom_mx_only` | 223 | 1.0% |
 | `frgn_mx_only` | 69 | 0.3% |
 | `fallback` | 47 | 0.2% |
 | `dkim_gw` | 7 | 0.0% |
@@ -59,9 +59,9 @@ Dove risiede fisicamente il server di posta in entrata (Team Cymru ASN country):
 
 | giurisdizione | enti | % |
 |---|---:|---:|
-| 🇮🇹 Domestica (IT) | 10415 | 45.4% |
+| 🇮🇹 Domestica (IT) | 10413 | 45.4% |
 | Mista (IT + estero) | 243 | 1.1% |
-| 🌍 Estera | 11582 | 50.5% |
+| 🌍 Estera | 11584 | 50.5% |
 | Sconosciuta | 701 | 3.1% |
 
 **Domestic MX override** applicato a **204** enti: classificati cloud (Microsoft/Google) per segnale tenant/DKIM, ma con MX in entrata self-hosted domestico → riclassificati `independent` (il tenant cloud riflette Teams/SharePoint, non la posta).

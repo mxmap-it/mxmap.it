@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-07T15:31:41Z",
+  "generated_at": "2026-12-08T16:07:34Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
     "n_entities": 22941,
-    "n_with_mx": 22319,
-    "coverage_pct": 94.3
+    "n_with_mx": 22320,
+    "coverage_pct": 94.31
   },
   "indices": {
     "isd": 53.32,
     "cloud_act_pct": 46.1,
-    "n_classified": 21634
+    "n_classified": 21635
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 9975,
+      "count": 9976,
       "pct": 43.5,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -30,7 +30,7 @@
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1307,
+      "count": 1306,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -38,7 +38,7 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9788,
+      "count": 9787,
       "pct": 42.7,
       "sovereignty": "it"
     },
@@ -50,13 +50,13 @@
     },
     {
       "name": "Microsoft 365",
-      "count": 3762,
+      "count": 3763,
       "pct": 16.4,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Sconosciuto",
-      "count": 1307,
+      "count": 1306,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
@@ -68,7 +68,7 @@
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 845,
+      "count": 846,
       "pct": 3.7,
       "sovereignty": "it"
     },
@@ -184,7 +184,7 @@
     }
   ],
   "confidence": {
-    "mean": 0.8088,
+    "mean": 0.8089,
     "high_pct": 88.1
   }
 }

@@ -5,28 +5,28 @@
   "median": 0.9,
   "mean_nonzero": 0.858,
   "buckets": {
-    "0.90-1.00 (molto alta)": 12123,
-    "0.80-0.89 (alta)": 8091,
-    "0.60-0.79 (media)": 1304,
-    "0.00 (nulla / unknown)": 1307,
+    "0.90-1.00 (molto alta)": 12125,
+    "0.80-0.89 (alta)": 8089,
+    "0.60-0.79 (media)": 1305,
+    "0.00 (nulla / unknown)": 1306,
     "0.01-0.59 (bassa)": 116
   },
   "rules": {
-    "mx_spf": 12123,
+    "mx_spf": 12125,
     "dom_mx_spf": 2155,
     "spf_gw": 290,
-    "mx_only": 5936,
-    "no_mx": 625,
+    "mx_only": 5934,
+    "no_mx": 624,
     "dkim_gw": 7,
     "gateway_no_primary": 682,
     "fallback": 47,
-    "frgn_mx_spf": 783,
-    "dom_mx_only": 224,
+    "frgn_mx_spf": 785,
+    "dom_mx_only": 223,
     "frgn_mx_only": 69
   },
   "jurisdiction": {
-    "foreign": 11582,
-    "domestic": 10415,
+    "foreign": 11584,
+    "domestic": 10413,
     "mixed": 243,
     "unknown": 701
   },
@@ -47,7 +47,7 @@
   },
   "provider_confidence": {
     "microsoft": 0.923,
-    "independent": 0.716,
+    "independent": 0.715,
     "local-isp": 0.801,
     "unknown": 0.0,
     "google": 0.871,
