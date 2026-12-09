@@ -1,5 +1,5 @@
 {
-  "n_purged": 503,
+  "n_purged": 504,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -382,9 +382,9 @@
       "seed_domain": "consiglionotarilepalermo.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-C14-cnddrspm",
@@ -537,8 +537,8 @@
       "claimed_domain": "comune.campobasso.it",
       "reject_reason": "unrelated",
       "old_mx": "mail.comune.campobasso.it",
-      "old_provider": "independent",
-      "old_reason": "MX (mail.comune.campobasso.it) is self-hosted"
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.comune.campobasso.it) hosted on Local ISP (Vodafone Italia (IT))"
     },
     {
       "id": "IT-C14-cpipi_fe",
@@ -657,9 +657,9 @@
       "seed_domain": "consulentidellavoro.pa.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-C14-ocpp_pz",
@@ -2087,9 +2087,9 @@
       "seed_domain": "espi-ems.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-L1-ezit_ts",
@@ -2175,9 +2175,9 @@
       "seed_domain": "pti.regione.sicilia.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-L1-sap",
@@ -3286,9 +3286,9 @@
       "seed_domain": "siciliaericerca.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-L24-cdcbiim",
@@ -3929,6 +3929,17 @@
       "old_reason": "MX record (comune-roma-it.mail.protection.outlook.com) matches Microsoft"
     },
     {
+      "id": "IT-L34-ipabcdm",
+      "name": "I.P.A.B. Opera Pia Collegio di Maria",
+      "codice_ipa": "ipabcdm",
+      "seed_domain": "operapiacinisi.it",
+      "claimed_domain": "comune.cinisi.pa.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mail.comune.cinisi.pa.it",
+      "old_provider": "aruba",
+      "old_reason": "MX (mail.comune.cinisi.pa.it) on AS12637 (Aruba.it (IT)) -> aruba (ASN-based override)"
+    },
+    {
       "id": "IT-L34-irsbs",
       "name": "Ipab Residence Salvatore Bellia San Luigi Gonzaga Costanzo Cutore",
       "codice_ipa": "irsbs",
@@ -4144,9 +4155,9 @@
       "seed_domain": "ampcapogallo-isola.org",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-L36-cgga",
@@ -4793,9 +4804,9 @@
       "seed_domain": "palermoambientespa.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-L37-prspa",
@@ -5200,9 +5211,9 @@
       "seed_domain": "pti.regione.sicilia.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-L47-cdocdp",
@@ -5211,9 +5222,9 @@
       "seed_domain": "pti.regione.sicilia.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-L47-cgspied",
@@ -5244,9 +5255,9 @@
       "seed_domain": "pti.regione.sicilia.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-L47-uslrp",
@@ -5387,9 +5398,9 @@
       "seed_domain": "consorzioites.it",
       "claimed_domain": "comune.palermo.it",
       "reject_reason": "unrelated",
-      "old_mx": "alt1.aspmx.l.google.com",
+      "old_mx": "smtp.google.com",
       "old_provider": "google",
-      "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-SA-L5KDPNA8",
