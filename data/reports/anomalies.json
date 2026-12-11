@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-09 19:16 UTC",
+ "generated_at": "2026-12-11 21:15 UTC",
  "country": "IT",
- "total_entities": 22941,
- "anomalies_total": 1469,
- "anomalies_pct": 6.4,
+ "total_entities": 22937,
+ "anomalies_total": 1471,
+ "anomalies_pct": 6.41,
  "by_type": {
-  "no_mx": 625,
+  "no_mx": 621,
   "gateway_no_primary": 689,
-  "low_confidence": 117,
-  "geo_unknown": 80
+  "low_confidence": 120,
+  "geo_unknown": 86
  },
  "by_type_label": {
   "no_mx": "Nessun MX",
@@ -17,15 +17,15 @@
   "low_confidence": "Bassa confidenza (<0,60)"
  },
  "by_provider": {
-  "unknown": 1314,
-  "independent": 94,
+  "unknown": 1310,
+  "independent": 97,
   "aruba": 23,
   "pa-contractor-private": 20,
-  "microsoft": 15,
+  "microsoft": 18,
   "google": 2,
   "ovh": 1
  },
- "classified_but_anomalous": 155,
+ "classified_but_anomalous": 161,
  "entries": [
   {
    "name": "ISTITUTO COMPRENSIVO  SANTE GIUFFRIDA - DON LA MELA",
@@ -190,7 +190,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Agenzia per lo Sviluppo",
@@ -799,17 +799,6 @@
    "reason": "MX is mailspamprotection gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
-   "name": "A.S.P. Patronato pei Figli del Popolo e Fondazione San Paolo e San Geminiano",
-   "domain": "aspminori.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "no_mx"
-   ],
-   "mx": null,
-   "reason": "cleared by is_legit gate: unrelated"
-  },
-  {
    "name": "Azienda Pubblica di Servizi alla Persona Opera Pia di Venere",
    "domain": "aspoperapiadivenere.it",
    "provider": "unknown",
@@ -1247,7 +1236,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Consorzio Dei Comuni del Bacino Imbrifero Montano del Piave dell'Alta Valcellina",
@@ -1635,6 +1624,17 @@
    "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
+   "name": "Comune di Cervignano del Friuli",
+   "domain": "cervignanodelfriuli.net",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "gateway_no_primary"
+   ],
+   "mx": "mx-01-eu-central-1.prod.hydra.sophos.com",
+   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+  },
+  {
    "name": "Consorzio Forestale Pizzo Badile",
    "domain": "cfpizzobadile.it",
    "provider": "unknown",
@@ -1907,7 +1907,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Collegio Provinciale Geometri e Geometri Laureati di Reggio Calabria",
@@ -2358,7 +2358,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Arsoli",
@@ -2966,17 +2966,6 @@
    "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
-   "name": "Comune di Cantiano",
-   "domain": "comune.cantiano.pu.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "no_mx"
-   ],
-   "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
-  },
-  {
    "name": "Comune di Capo di Ponte",
    "domain": "comune.capo-di-ponte.bs.it",
    "provider": "unknown",
@@ -3074,17 +3063,6 @@
    ],
    "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
    "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
-  },
-  {
-   "name": "Comune di Carpegna",
-   "domain": "comune.carpegna.pu.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "no_mx"
-   ],
-   "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Carre'",
@@ -3744,7 +3722,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Colloredo di Monte Albano",
@@ -3898,7 +3876,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Crevalcore",
@@ -4360,7 +4338,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Gaiole in Chianti",
@@ -5031,7 +5009,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Meolo",
@@ -5131,17 +5109,6 @@
    ],
    "mx": "comune-moncalieri.esvacloud.com",
    "reason": "MX is libraesva gateway; no primary signal identifies the backend (gateway_no_primary)"
-  },
-  {
-   "name": "Comune di Mondavio",
-   "domain": "comune.mondavio.pu.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "no_mx"
-   ],
-   "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Monno",
@@ -6329,7 +6296,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Ravenna",
@@ -6626,7 +6593,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Rosa'",
@@ -7506,7 +7473,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Teglio Veneto",
@@ -8430,7 +8397,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Ripa Teatina",
@@ -9830,17 +9797,6 @@
    "reason": "cleared by is_legit gate: unrelated"
   },
   {
-   "name": "Comune di Grumello Cremonese ed Uniti",
-   "domain": "grumellocremonese.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "gateway_no_primary"
-   ],
-   "mx": "route1.mx.cloudflare.net",
-   "reason": "MX is cloudflare-email gateway; no primary signal identifies the backend (gateway_no_primary)"
-  },
-  {
    "name": "Azienda Multiutility Acqua Gas SPA",
    "domain": "gruppoamag.it",
    "provider": "unknown",
@@ -9926,7 +9882,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Istituto Comprensivo Bolzano 4 - Oltrisarco",
@@ -12797,7 +12753,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Agenzia Regionale per la Protezione dell'Ambiente della Sardegna",
@@ -12808,7 +12764,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Agenzia Forestale Regionale per Lo Sviluppo del Territorio e dell'Ambiente della Sardegna",
@@ -13270,7 +13226,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Schulsprengel Tschoegglberg",
@@ -15095,6 +15051,18 @@
    "reason": "MX (as1.consorzioterrecablate.it, as2.consorzioterrecablate.it) is self-hosted"
   },
   {
+   "name": "Comune di Cividale del Friuli",
+   "domain": "comune.cividale-del-friuli.ud.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "geo_unknown",
+    "low_confidence"
+   ],
+   "mx": "mail03.regione.fvg.it",
+   "reason": "MX (mail03.regione.fvg.it, mail04.regione.fvg.it) is self-hosted"
+  },
+  {
    "name": "Comune di Corno di Rosazzo",
    "domain": "comune.corno-di-rosazzo.ud.it",
    "provider": "independent",
@@ -15297,6 +15265,18 @@
    "reason": "MX (relay-rupar-pri.regione.fvg.it, relay-rupar-sec.regione.fvg.it) is self-hosted"
   },
   {
+   "name": "Comune di San Vito Al Tagliamento",
+   "domain": "comune.san-vito-al-tagliamento.pn.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "geo_unknown",
+    "low_confidence"
+   ],
+   "mx": "mail21.regione.fvg.it",
+   "reason": "MX (mail21.regione.fvg.it, mail22.regione.fvg.it) is self-hosted"
+  },
+  {
    "name": "Comune di San Bernardino Verbano",
    "domain": "comune.sanbernardinoverbano.vb.it",
    "provider": "independent",
@@ -15330,6 +15310,18 @@
    ],
    "mx": "mail.comune.scopello.vc.it",
    "reason": "MX (mail.comune.scopello.vc.it) is self-hosted"
+  },
+  {
+   "name": "Comune di Sgonico",
+   "domain": "comune.sgonico.ts.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "geo_unknown",
+    "low_confidence"
+   ],
+   "mx": "mail21.regione.fvg.it",
+   "reason": "MX (mail21.regione.fvg.it, mail22.regione.fvg.it) is self-hosted"
   },
   {
    "name": "Comune di Siris",
@@ -16020,7 +16012,7 @@
    "reason": "MX (mail.iopestalozzi.edu.it) is self-hosted"
   },
   {
-   "name": "Istituto Comprensivo Statale G. Falcone - P. Borsellino",
+   "name": "ISTITUTO COMPRENSIVO \"FALCONE BORSELLINO\" CAULONIA - ROCCELLA",
    "domain": "istitutocomprensivocaulonia.edu.it",
    "provider": "independent",
    "confidence": 0.6,
@@ -16152,6 +16144,28 @@
    "reason": "MX record (ms77336148.msv1.invalid.outlook.com) matches Microsoft"
   },
   {
+   "name": "LICEO SCIENTIFICO - LS L. DA VINCI",
+   "domain": "liceodavinci.edu.it",
+   "provider": "microsoft",
+   "confidence": 0.9,
+   "anomaly": [
+    "geo_unknown"
+   ],
+   "mx": "liceodavinci-edu-it.mail.protection.outlook.com",
+   "reason": "MX record (liceodavinci-edu-it.mail.protection.outlook.com) matches Microsoft"
+  },
+  {
+   "name": "DIREZIONE DIDATTICA - DIREZIONE DIDATTICA 'A. FRANK'",
+   "domain": "afrankleini.edu.it",
+   "provider": "microsoft",
+   "confidence": 0.92,
+   "anomaly": [
+    "geo_unknown"
+   ],
+   "mx": "afrankleini-edu-it.mail.protection.outlook.com",
+   "reason": "MX record (afrankleini-edu-it.mail.protection.outlook.com) matches Microsoft"
+  },
+  {
    "name": "ISTITUTO COMPRENSIVO STATALE ANTONIO ROSMINI-DANTE ALIGHIERI",
    "domain": "icrosminialighieri.edu.it",
    "provider": "google",
@@ -16172,6 +16186,17 @@
    ],
    "mx": "iispiria.onmicrosoft.com.mail.protection.outlook.com",
    "reason": "MX record (iispiria.onmicrosoft.com.mail.protection.outlook.com, istitutopiriarosarno.edu.it.mail.protection.outlook.com) matches Microsoft"
+  },
+  {
+   "name": "DIREZIONE DIDATTICA - DIREZIONE DID.2 C. SAN FELICE",
+   "domain": "secondocircolonicosia.edu.it",
+   "provider": "microsoft",
+   "confidence": 0.92,
+   "anomaly": [
+    "geo_unknown"
+   ],
+   "mx": "secondocircolonicosia-edu-it.mail.protection.outlook.com",
+   "reason": "MX record (secondocircolonicosia-edu-it.mail.protection.outlook.com) matches Microsoft"
   },
   {
    "name": "Comitato Organizzatore dei Campionati Internazionali di Canottaggio Varese",

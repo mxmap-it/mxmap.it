@@ -1,7 +1,7 @@
 {
-  "total": 22941,
+  "total": 22937,
   "average_score": 80.6,
-  "high_confidence_pct": 73.8,
+  "high_confidence_pct": 73.9,
   "quality_passed": false,
   "entries": {
     "IT-C1-KH5RHFCV": {
@@ -30922,12 +30922,11 @@
       "name": "Comune di Dormelletto",
       "provider": "microsoft",
       "domain": "comune.dormelletto.no.it",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "IT-COM-003065": {
@@ -35784,7 +35783,7 @@
     "IT-COM-006002": {
       "name": "Comune di Albera Ligure",
       "provider": "independent",
-      "domain": "comune.alberaligure.al.it",
+      "domain": "cert.ruparpiemonte.it",
       "confidence": 80,
       "flags": [
         "spf_strict",
@@ -37438,7 +37437,7 @@
     },
     "IT-COM-006152": {
       "name": "Comune di San Cristoforo",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "comune.sancristoforo.al.it",
       "confidence": 88,
       "flags": [
@@ -39051,9 +39050,9 @@
       "name": "Comune di Cervo",
       "provider": "google",
       "domain": "comune.cervo.im.it",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -42893,12 +42892,14 @@
     },
     "IT-COM-012120": {
       "name": "Comune di Sesto Calende",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "comune.sesto-calende.va.it",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
+        "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-012121": {
@@ -55615,15 +55616,14 @@
     },
     "IT-COM-019051": {
       "name": "Comune di Grumello Cremonese ed Uniti",
-      "provider": "unknown",
-      "domain": "grumellocremonese.it",
+      "provider": "aruba",
+      "domain": "comune.grumellocremoneseeduniti.cr.it",
       "confidence": 83,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "mx_spf_match",
-        "provider_unknown",
-        "provider_via_gateway_spf"
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-019052": {
@@ -56066,15 +56066,14 @@
     },
     "IT-COM-019090": {
       "name": "Comune di San Giovanni In Croce",
-      "provider": "pa-contractor-private",
+      "provider": "microsoft",
       "domain": "comune.sangiovanniincroce.cr.it",
       "confidence": 93,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf"
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-019091": {
@@ -62618,11 +62617,11 @@
       "name": "Comune di San Vito di Leguzzano",
       "provider": "pa-contractor-private",
       "domain": "comune.sanvitodileguzzano.vi.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -67340,13 +67339,14 @@
     },
     "IT-COM-030023": {
       "name": "Comune di Cervignano del Friuli",
-      "provider": "local-isp",
+      "provider": "unknown",
       "domain": "cervignanodelfriuli.net",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_unknown"
       ]
     },
     "IT-COM-030024": {
@@ -72776,24 +72776,24 @@
     },
     "IT-COM-041008": {
       "name": "Comune di Cantiano",
-      "provider": "unknown",
+      "provider": "regional-public",
       "domain": "comune.cantiano.pu.it",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-COM-041009": {
       "name": "Comune di Carpegna",
-      "provider": "unknown",
+      "provider": "regional-public",
       "domain": "comune.carpegna.pu.it",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-COM-041010": {
@@ -72965,13 +72965,13 @@
     },
     "IT-COM-041028": {
       "name": "Comune di Mondavio",
-      "provider": "unknown",
+      "provider": "regional-public",
       "domain": "comune.mondavio.pu.it",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-COM-041029": {
@@ -77204,7 +77204,7 @@
     "IT-COM-052009": {
       "name": "Comune di Chianciano Terme",
       "provider": "microsoft",
-      "domain": "comune.chianciano-terme.siena.it",
+      "domain": "comune.chianciano-terme.si.it",
       "confidence": 95,
       "flags": [
         "spf_strict",
@@ -81764,14 +81764,12 @@
     },
     "IT-COM-058122": {
       "name": "Comune di Fonte Nuova",
-      "provider": "microsoft",
-      "domain": "comune.fontenuova.rm.it",
-      "confidence": 95,
+      "provider": "independent",
+      "domain": "cert.fonte-nuova.it",
+      "confidence": 50,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-COM-059001": {
@@ -82815,7 +82813,7 @@
     },
     "IT-COM-060061": {
       "name": "Comune di San Biagio Saracinisco",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "comune.sanbiagiosaracinisco.fr.it",
       "confidence": 88,
       "flags": [
@@ -92674,10 +92672,10 @@
       "name": "Comune di San Salvo",
       "provider": "aruba",
       "domain": "comune.sansalvo.ch.it",
-      "confidence": 93,
+      "confidence": 83,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -109091,14 +109089,15 @@
     },
     "IT-COM-097032": {
       "name": "Comune di Dorio",
-      "provider": "microsoft",
+      "provider": "pa-contractor-private",
       "domain": "comune.dorio.lc.it",
       "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified",
-        "autodiscover_confirms"
+        "provider_via_gateway_spf"
       ]
     },
     "IT-COM-097033": {
@@ -124656,10 +124655,10 @@
       "name": "Autorita' di Sistema Portuale del Mar Tirreno Settentrionale",
       "provider": "pa-contractor-private",
       "domain": "portialtotirreno.it",
-      "confidence": 93,
+      "confidence": 95,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified",
         "provider_via_gateway_spf"
@@ -136669,7 +136668,7 @@
     "IT-L33-CP3CKUD0": {
       "name": "I.S. \"SANSOVINO-OBICI\"",
       "provider": "google",
-      "domain": "sansovino.edu.it",
+      "domain": "sansovino-obici.edu.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -137263,14 +137262,13 @@
     },
     "IT-L33-HJ5M9AHL": {
       "name": "I.C. 3 CATULLO",
-      "provider": "independent",
+      "provider": "google",
       "domain": "ic3catullo.edu.it",
-      "confidence": 78,
+      "confidence": 48,
       "flags": [
         "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_suggests:aruba"
+        "mx_spf_mismatch",
+        "provider_classified"
       ]
     },
     "IT-L33-HO3UNG48": {
@@ -142695,7 +142693,7 @@
       ]
     },
     "IT-L33-icbc_0": {
-      "name": "Istituto Comprensivo di Bagnolo Cremasco",
+      "name": "Istituto Comprensivo \"Rita Levi-Montalcini\" di Bagnolo Cremasco",
       "provider": "local-isp",
       "domain": "icbagnolocr.edu.it",
       "confidence": 88,
@@ -144308,6 +144306,18 @@
         "provider_classified"
       ]
     },
+    "IT-L33-icgcaq": {
+      "name": "Istituto Comprensivo Giosue' Carducci",
+      "provider": "google",
+      "domain": "istitutocomprensivocarducci.edu.it",
+      "confidence": 93,
+      "flags": [
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
+      ]
+    },
     "IT-L33-icgcaru": {
       "name": "Istituto Comprensivo Giuseppe Caruano",
       "provider": "google",
@@ -144724,13 +144734,12 @@
     },
     "IT-L33-icic_096": {
       "name": "Istituto Comprensivo Ic Cossato",
-      "provider": "istruzione-miur-tenant",
-      "domain": "iccossatoedu.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "iccossato.edu.it",
+      "confidence": 55,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -145906,10 +145915,9 @@
     "IT-L33-icni_07": {
       "name": "ISTITUTO COMPRENSIVO NUNZIO INCANNAMORTE",
       "provider": "google",
-      "domain": "ingannamorte.edu.it",
-      "confidence": 53,
+      "domain": "incannamorte.edu.it",
+      "confidence": 48,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_mismatch",
         "provider_classified"
@@ -146226,13 +146234,14 @@
     },
     "IT-L33-icp_083": {
       "name": "Istituto Comprensivo Paradiso di Messina",
-      "provider": "google",
-      "domain": "icparadisomessina.it",
-      "confidence": 55,
+      "provider": "aruba",
+      "domain": "icparadisomessina.edu.it",
+      "confidence": 83,
       "flags": [
-        "multiple_mx",
-        "no_spf",
-        "provider_classified"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-icp_1": {
@@ -147213,13 +147222,14 @@
     },
     "IT-L33-icsdc": {
       "name": "ISTITUTO COMPRENSIVO DI CODOGNO",
-      "provider": "google",
-      "domain": "ic-codogno.it",
-      "confidence": 55,
+      "provider": "aruba",
+      "domain": "iccodogno.edu.it",
+      "confidence": 83,
       "flags": [
-        "multiple_mx",
-        "no_spf",
-        "provider_classified"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-icsdma": {
@@ -147427,12 +147437,10 @@
     },
     "IT-L33-icsi_028": {
       "name": "Istituto Comprensivo Statale II",
-      "provider": "google",
-      "domain": "ics2davila.edu.it",
-      "confidence": 93,
+      "provider": "local-isp",
+      "domain": "ics2davila.it",
+      "confidence": 85,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -151738,11 +151746,12 @@
     "IT-L33-isac_005": {
       "name": "Istituto Superiore A. Castigliano",
       "provider": "google",
-      "domain": "ipsiacastigliano.it",
-      "confidence": 55,
+      "domain": "iiscastigliano.edu.it",
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -152332,14 +152341,13 @@
     },
     "IT-L33-isfdg": {
       "name": "Istituto Statale Istruzione Superiore (ISIS) F. De Gennaro",
-      "provider": "aruba",
-      "domain": "itimedi.edu.it",
-      "confidence": 83,
+      "provider": "google",
+      "domain": "ipssardegennaro.edu.it",
+      "confidence": 55,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_confirms"
+        "multiple_mx",
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-L33-isfm_063": {
@@ -155421,10 +155429,12 @@
     },
     "IT-L33-istsc_agic826004": {
       "name": "ISTITUTO COMPRENSIVO - IC A.G.RONCALLI",
-      "provider": "local-isp",
-      "domain": "icroncalliburgio.it",
-      "confidence": 85,
+      "provider": "google",
+      "domain": "icroncalliburgio.edu.it",
+      "confidence": 93,
       "flags": [
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -158078,7 +158088,7 @@
     "IT-L33-istsc_aric825009": {
       "name": "ISTITUTO COMPRENSIVO - IC BUCINE",
       "provider": "pa-contractor-private",
-      "domain": "icbucine.edu.it",
+      "domain": "icbucine.it",
       "confidence": 85,
       "flags": [
         "mx_spf_match",
@@ -158892,11 +158902,13 @@
     },
     "IT-L33-istsc_avic863009": {
       "name": "Istituto Comprensivo Giulio Lusi Ariano Irpino (AV)",
-      "provider": "local-isp",
-      "domain": "trasparenza-pa.net",
-      "confidence": 50,
+      "provider": "google",
+      "domain": "icgiuliolusi.edu.it",
+      "confidence": 53,
       "flags": [
-        "no_spf",
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -166261,7 +166273,7 @@
     "IT-L33-istsc_caic808007": {
       "name": "ISTITUTO COMPRENSIVO - GONNOSFANADIGA",
       "provider": "google",
-      "domain": "icgonnosfanadigaarbuspabillonis.edu.it",
+      "domain": "icgap.edu.it",
       "confidence": 88,
       "flags": [
         "spf_softfail",
@@ -168846,10 +168858,12 @@
     },
     "IT-L33-istsc_clic81000v": {
       "name": "ISTITUTO COMPRENSIVO - 'S. QUASIMODO' - GELA -",
-      "provider": "local-isp",
-      "domain": "quasimodogela.edu.it",
-      "confidence": 85,
+      "provider": "google",
+      "domain": "quasimodogela.it",
+      "confidence": 93,
       "flags": [
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -173774,13 +173788,12 @@
     },
     "IT-L33-istsc_czic84600b": {
       "name": "ISTITUTO COMPRENSIVO - IC MONTEPAONE LIDO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icmontepaone.gov.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "icmontepaone.edu.it",
+      "confidence": 55,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -176077,7 +176090,7 @@
     "IT-L33-istsc_fiis00700q": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO TECNICO AGRARIO STATALE",
       "provider": "google",
-      "domain": "agrariofirenze.eu",
+      "domain": "agrariofirenze.edu.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -182737,7 +182750,7 @@
       ]
     },
     "IT-L33-istsc_luic843006": {
-      "name": "ISTITUTO COMPRENSIVO -  LUCCA QUINTO",
+      "name": "ISTITUTO COMPRENSIVO LUCCA QUINTO - PESCAGLIA",
       "provider": "google",
       "domain": "lucca5.edu.it",
       "confidence": 93,
@@ -183075,7 +183088,7 @@
       ]
     },
     "IT-L33-istsc_mcic82200q": {
-      "name": "ISTITUTO COMPRENSIVO - VIA PIAVE MORROVALLE",
+      "name": "Istituto Comprensivo Marco Polo",
       "provider": "google",
       "domain": "scuolamorrovalle.edu.it",
       "confidence": 55,
@@ -190601,13 +190614,11 @@
     },
     "IT-L33-istsc_naee191007": {
       "name": "DIREZIONE DIDATTICA - TORRE ANNUNZ. 4 - C.N. CESARO -",
-      "provider": "istruzione-miur-tenant",
-      "domain": "cncesaro.gov.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "grazianicesarovesevus.edu.it",
+      "confidence": 50,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -194261,12 +194272,13 @@
     },
     "IT-L33-istsc_nois00200q": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - 'PASCAL'",
-      "provider": "google",
-      "domain": "iisbiagiopascal.it",
-      "confidence": 55,
+      "provider": "istruzione-miur-tenant",
+      "domain": "iisbiagiopascal.edu.it",
+      "confidence": 80,
       "flags": [
-        "multiple_mx",
-        "no_spf",
+        "spf_strict",
+        "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -203791,7 +203803,7 @@
       ]
     },
     "IT-L33-istsc_rcic826001": {
-      "name": "Istituto Comprensivo Statale G. Falcone - P. Borsellino",
+      "name": "ISTITUTO COMPRENSIVO \"FALCONE BORSELLINO\" CAULONIA - ROCCELLA",
       "provider": "independent",
       "domain": "istitutocomprensivocaulonia.edu.it",
       "confidence": 80,
@@ -204058,13 +204070,13 @@
     },
     "IT-L33-istsc_rcic867007": {
       "name": "ISTITUTO COMPRENSIVO - CARDUCCI - V. DA FELTRE",
-      "provider": "istruzione-miur-tenant",
-      "domain": "iccarduccidafeltre.gov.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "iccarduccidafeltre.edu.it",
+      "confidence": 53,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -204191,14 +204203,12 @@
     },
     "IT-L33-istsc_rcis013003": {
       "name": "I.I.S. F. Severi",
-      "provider": "google",
-      "domain": "iisseveri.eu",
-      "confidence": 83,
+      "provider": "aruba",
+      "domain": "iisseveri.edu.it",
+      "confidence": 90,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
-        "multi_provider_spf:google+microsoft",
         "provider_classified"
       ]
     },
@@ -208225,12 +208235,12 @@
     },
     "IT-L33-istsc_rmic8e4008": {
       "name": "ISTITUTO COMPRENSIVO \"NICOLA CALIPARI\"",
-      "provider": "google",
-      "domain": "icviamarelli.edu.it",
-      "confidence": 73,
+      "provider": "local-isp",
+      "domain": "icnicolacalipari.edu.it",
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -208554,14 +208564,14 @@
     },
     "IT-L33-istsc_rmic8f000g": {
       "name": "ISTITUTO COMPRENSIVO - I.C. VIA CRIVELLI",
-      "provider": "google",
-      "domain": "icviacrivelli.edu.it",
-      "confidence": 53,
+      "provider": "aruba",
+      "domain": "icviacrivelliroma.edu.it",
+      "confidence": 83,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_rmic8f100b": {
@@ -210119,13 +210129,13 @@
     },
     "IT-L33-istsc_rmpc420003": {
       "name": "LICEO CLASSICO - LUCREZIO CARO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "liceolucreziocaro.eu",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "liceotitolucreziocaro.edu.it",
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -214396,7 +214406,7 @@
       ]
     },
     "IT-L33-istsc_ssic82900l": {
-      "name": "ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO OLBIA",
+      "name": "ISTITUTO COMPRENSIVO \"MARIA LAI\" DI OLBIA",
       "provider": "google",
       "domain": "icolbia.edu.it",
       "confidence": 93,
@@ -217038,14 +217048,14 @@
     },
     "IT-L33-istsc_toic87600l": {
       "name": "ISTITUTO COMPRENSIVO GINO STRADA - TORINO -",
-      "provider": "google",
-      "domain": "icviaricasoli.it",
-      "confidence": 53,
+      "provider": "aruba",
+      "domain": "icginostrada.edu.it",
+      "confidence": 83,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_toic87700c": {
@@ -219010,7 +219020,7 @@
     "IT-L33-istsc_tris00100e": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - NARNI I.I.S. SC. MAG. GEOM. GANDHI",
       "provider": "google",
-      "domain": "gandhinarni.edu.it",
+      "domain": "gandhinarni.it",
       "confidence": 73,
       "flags": [
         "multiple_mx",
@@ -219183,18 +219193,6 @@
       "name": "ISTITUTO COMPRENSIVO - IST.COMPR. 'DANTE ALIGHIERI'",
       "provider": "istruzione-miur-tenant",
       "domain": "icdantetrieste.edu.it",
-      "confidence": 80,
-      "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
-        "provider_classified"
-      ]
-    },
-    "IT-L33-istsc_tsic80900c": {
-      "name": "ISTITUTO COMPRENSIVO - IST. COMPR. 'ANTONIO BERGAMAS'",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icbergamas.edu.it",
       "confidence": 80,
       "flags": [
         "spf_strict",
@@ -220634,7 +220632,7 @@
     "IT-L33-istsc_udic827004": {
       "name": "ISTITUTO COMPRENSIVO - FAEDIS",
       "provider": "istruzione-miur-tenant",
-      "domain": "icfaedis.gov.it",
+      "domain": "icfaedis.edu.it",
       "confidence": 80,
       "flags": [
         "spf_strict",
@@ -222567,17 +222565,6 @@
       "name": "ISTITUTO COMPRENSIVO ASIGLIANO-TRINO",
       "provider": "google",
       "domain": "ictrino.edu.it",
-      "confidence": 55,
-      "flags": [
-        "multiple_mx",
-        "no_spf",
-        "provider_classified"
-      ]
-    },
-    "IT-L33-istsc_vcic802006": {
-      "name": "ISTITUTO COMPRENSIVO - ARBORIO",
-      "provider": "google",
-      "domain": "icarborio.edu.it",
       "confidence": 55,
       "flags": [
         "multiple_mx",
@@ -230313,17 +230300,6 @@
         "autodiscover_confirms"
       ]
     },
-    "IT-L34-asppp_mo": {
-      "name": "A.S.P. Patronato pei Figli del Popolo e Fondazione San Paolo e San Geminiano",
-      "provider": "unknown",
-      "domain": "aspminori.it",
-      "confidence": 15,
-      "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
-      ]
-    },
     "IT-L34-asppr": {
       "name": "Asp Paolo Ricci",
       "provider": "microsoft",
@@ -230655,17 +230631,6 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
-      ]
-    },
-    "IT-L34-casad_0": {
-      "name": "Charitas Asp - Servizi Assistenziali per Disabili",
-      "provider": "google",
-      "domain": "charitasasp.it",
-      "confidence": 55,
-      "flags": [
-        "multiple_mx",
-        "no_spf",
         "provider_classified"
       ]
     },
@@ -239249,7 +239214,7 @@
     "IT-L37-F21ME6OU": {
       "name": "FLEGREA LAVORO SPA",
       "provider": "local-isp",
-      "domain": "flegrealavoro.com",
+      "domain": "flegrealavoro.portaletrasparenza.net",
       "confidence": 88,
       "flags": [
         "spf_softfail",
@@ -242690,7 +242655,7 @@
     "IT-L37-ZV7OSJOH": {
       "name": "UNILAV SCPA",
       "provider": "aruba",
-      "domain": "unilavspa.it",
+      "domain": "unilavspa.portaletrasparenza.net",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -245593,18 +245558,6 @@
         "no_mx",
         "no_spf",
         "provider_unknown"
-      ]
-    },
-    "IT-L37-clsda": {
-      "name": "Consorzio per Lo Sviluppo Delle Aree Geotermiche Soc Consortile a Res Limitata",
-      "provider": "microsoft",
-      "domain": "cosvig.it",
-      "confidence": 95,
-      "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
       ]
     },
     "IT-L37-clsif": {
@@ -252770,7 +252723,7 @@
       ]
     },
     "IT-L44-AGWC3MLG": {
-      "name": "Autorità Rifiuti e Risorse Idriche della Calabria",
+      "name": "Autorità Regionale Reti Integrate della CALabria",
       "provider": "local-isp",
       "domain": "arrical.it",
       "confidence": 88,
@@ -262496,11 +262449,12 @@
     },
     "IT-SA-IU3XNXWK": {
       "name": "AMGAS s.r.l.",
-      "provider": "register-it",
+      "provider": "local-isp",
       "domain": "amgasbarisrl.com",
-      "confidence": 68,
+      "confidence": 88,
       "flags": [
         "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -263735,11 +263689,12 @@
     },
     "IT-SA-QWFGZ5N3": {
       "name": "Ge.A.S.C. Gestione Aziendale Servizi Comunali",
-      "provider": "register-it",
+      "provider": "microsoft",
       "domain": "geasc.it",
-      "confidence": 70,
+      "confidence": 90,
       "flags": [
         "spf_strict",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
