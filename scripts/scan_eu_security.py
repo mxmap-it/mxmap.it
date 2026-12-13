@@ -12,6 +12,7 @@ Output:
 from __future__ import annotations
 
 import asyncio
+from collections import Counter
 import json
 import re
 import sys
@@ -126,6 +127,45 @@ async def scan(entities: list[dict]) -> list[dict]:
     return out
 
 
+def carry_forward_transient(results: list[dict]) -> list[dict]:
+    """#41 — a body classified last week that is now unknown on the same domain keeps
+    last week's result unless its MX is definitively absent (rule: if an external
+    resource cannot be fetched, use what you had before)."""
+    import datetime as dt
+
+    from mail_sovereignty import carry_forward as cf
+    from mail_sovereignty.dns import make_resolvers, mx_status
+
+    path = OUT_DIR / "results.json"
+    if not path.exists():
+        return results
+    try:
+        prev = {r["id"]: r for r in json.loads(path.read_text(encoding="utf-8"))}
+    except (ValueError, KeyError, TypeError):
+        return results
+
+    def as_dom(r):
+        return {**r, "domain": r.get("primary_domain")} if r else None
+
+    cands = [i for i, r in enumerate(results) if cf.is_candidate(as_dom(prev.get(r["id"])), as_dom(r))]
+    if not cands:
+        return results
+    resolvers = make_resolvers()
+
+    async def probe_all():
+        return await asyncio.gather(*(mx_status(results[i]["primary_domain"], resolvers) for i in cands))
+
+    statuses = asyncio.run(probe_all())
+    today = dt.date.today()
+    out = list(results)
+    acts = []
+    for i, st in zip(cands, statuses):
+        out[i], act = cf.decide(prev[results[i]["id"]], results[i], st, today)
+        acts.append(act)
+    print(f"carry_forward: {len(cands)} classified→unknown; actions {Counter(acts)}")
+    return out
+
+
 def main() -> int:
     entities, problems = load_directory()
     print(f"Directory: {len(entities)} entities, {len(problems)} problems")
@@ -135,11 +175,10 @@ def main() -> int:
         json.dumps(entities, ensure_ascii=False, indent=1), encoding="utf-8"
     )
     results = asyncio.run(scan(entities))
+    results = carry_forward_transient(results)
     (OUT_DIR / "results.json").write_text(
         json.dumps(results, ensure_ascii=False, indent=1), encoding="utf-8"
     )
-    from collections import Counter
-
     print(Counter(r["provider"] for r in results).most_common())
     return 0
 

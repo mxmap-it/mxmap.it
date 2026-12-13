@@ -49,7 +49,7 @@ jobs:
             cleanup_invalid_mx_attributions backfill_mx_discovery geocode_istruzione aggregate_istruzione_per_comune
             enrich_geo compute_confidence report_confidence report_anomalies report_it_by_cluster build_frontend
             build_public_dataset build_stats build_kpi build_report build_sitemap build_entity_pages historicize build_dcat
-            scan_eu_security build_eu_security_page apply_evidence build_queue pr_report
+            scan_eu_security build_eu_security_page apply_evidence build_queue pr_report carry_forward_transient
           """.split()
           # Guardia: un import non deve fare I/O. Se un modulo "appende" (es. rete a
           # livello di modulo) lo facciamo fallire in 30s invece di bloccare la CI.

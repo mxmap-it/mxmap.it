@@ -52,12 +52,19 @@ The offline run is reproducible: on unchanged inputs `kpi.json` and
 5. **Resilient.** One odd entity never stops a run (`try/except` per entity, transient vs
    configuration errors distinguished). Non-essential nightly steps are
    `continue-on-error`; the site deploy never depends on a git push.
-6. **Numbers tested.** KPI/statistics stages call an `assert_integrity()` and have
+6. **If an external resource cannot be fetched, use what you had before** (owner's rule,
+   2026-12-13). A failed download never stops the run and never overwrites good data:
+   IndicePA unreachable → the committed seed is kept (#37); anti-shrink guards on
+   geocoding; a DNS lookup that *failed* (timeout/SERVFAIL, as opposed to a definitive
+   NXDOMAIN/NoAnswer) keeps the previous classification, marked `carried_forward`, for
+   at most 7 days (`carry-forward` stage, #41). New stages that read external sources
+   must follow the same rule.
+7. **Numbers tested.** KPI/statistics stages call an `assert_integrity()` and have
    hand-computed unit tests (see `CLAUDE.md` § KPIs).
-7. **Polite, passive network use.** DNS and public web pages only; ≥ 5 s per host; no
+8. **Polite, passive network use.** DNS and public web pages only; ≥ 5 s per host; no
    CAPTCHA, no login, no sending mail.
-8. **No personal data** in any output.
-9. **Document as you go.** Adding or changing a stage: update `stages.json`, this file,
+9. **No personal data** in any output.
+10. **Document as you go.** Adding or changing a stage: update `stages.json`, this file,
    the relevant workflow, the CI `smoke` job and `AGENTS.md` (if agents must work
    differently) in the same pull request.
 

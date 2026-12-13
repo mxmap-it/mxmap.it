@@ -67,6 +67,32 @@ async def resolve_robust(qname: str, rdtype: str) -> dns.resolver.Answer | None:
     return None
 
 
+async def mx_status(
+    domain: str, resolvers: list | None = None, lifetime: float = 10.0
+) -> str:
+    """Re-check of a domain's MX that tells a definitive answer from a failure (#41).
+
+    "ok"        at least one resolver returned MX hosts
+    "none"      a resolver answered definitively: NXDOMAIN, NoAnswer or NULL MX
+    "transient" every resolver failed (timeout, SERVFAIL, network error)
+
+    Used to keep the previous classification when tonight's "no MX" was only a
+    failed lookup ("use what you had before", owner's rule 2026-12-13).
+    """
+    definitive_none = False
+    for r in resolvers if resolvers is not None else make_resolvers():
+        try:
+            ans = await r.resolve(domain, "MX", lifetime=lifetime)
+        except (dns.resolver.NXDOMAIN, dns.resolver.NoAnswer):
+            definitive_none = True
+            continue
+        except Exception:  # noqa: BLE001 — timeout/SERVFAIL/network: try next resolver
+            continue
+        hosts = [h for h in (str(x.exchange).rstrip(".") for x in ans) if h]
+        return "ok" if hosts else "none"
+    return "none" if definitive_none else "transient"
+
+
 async def lookup_mx(domain: str) -> list[str]:
     """Return list of MX exchange hostnames."""
     answers = await resolve_robust(domain, "MX")

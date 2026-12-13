@@ -163,6 +163,13 @@ jobs:
       - name: Finalize IT unknowns (Tier-6 S0 + Wikidata + scrape + DDG)
         continue-on-error: true
         run: uv run python3 scripts/finalize_it_unknowns.py
+      # #41 — "se non riesci a scaricare una risorsa esterna, usa quella che avevi":
+      # chi stanotte è caduto da classificato a unknown sullo stesso dominio senza
+      # un'assenza DEFINITIVA di MX (NXDOMAIN/NoAnswer) tiene la voce della notte
+      # prima (marcata carried_forward, max 7 giorni). Non bloccante.
+      - name: Keep previous classification on transient DNS failures (#41)
+        continue-on-error: true
+        run: uv run python3 scripts/carry_forward_transient.py
       - name: Cleanup invalid MX attributions (cross-tenant)
         run: uv run python3 scripts/cleanup_invalid_mx_attributions.py
       - name: Backfill mx_discovery_method taxonomy
@@ -307,7 +314,8 @@ jobs:
                    data/reports/mx_discovery_stats.json data/reports/confidence_report.json data/reports/confidence_report.md \
                    data/reports/anomalies.json data/reports/anomalies.md \
                    data/reports/it_by_cluster.json data/reports/it_by_cluster.txt data/reports/it_pa_centrale_table.json history og-home.png \
-                   data/contrib_overrides.json contrib/queue/tasks.jsonl contrib/queue/QUEUE.md; do
+                   data/contrib_overrides.json contrib/queue/tasks.jsonl contrib/queue/QUEUE.md \
+                   data/reports/carry_forward.json; do
             [ -e "$p" ] && git add "$p"
           done
           git commit -m "chore: nightly data update" || { echo "niente di staged: esco pulito"; exit 0; }

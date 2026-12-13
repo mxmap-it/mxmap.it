@@ -42,7 +42,10 @@ One-prompt start: [`AGENT-QUICKSTART.md`](AGENT-QUICKSTART.md).
    tests with hand-computed expected values in `tests/` and (b) a runtime
    `assert_integrity()` called by its build script. A wrong public number is worse than a
    missing one.
-5. **The nightly must never break.** Every script a workflow runs must be declared in
+5. **If an external resource cannot be fetched, use what you had before.** A failed
+   download or lookup never stops the run and never replaces good data with worse data
+   (see `pipeline/PIPELINE.md`, stage contract rule 6).
+   **The nightly must never break.** Every script a workflow runs must be declared in
    [`pipeline/stages.json`](pipeline/stages.json) (a test enforces it) and exercised by
    the `smoke` job in `ci.yml`. New stages are resilient: one odd entity never stops the
    run.
