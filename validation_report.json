@@ -1,7 +1,7 @@
 {
   "total": 22937,
   "average_score": 80.6,
-  "high_confidence_pct": 73.9,
+  "high_confidence_pct": 73.8,
   "quality_passed": false,
   "entries": {
     "IT-C1-KH5RHFCV": {
@@ -23146,7 +23146,7 @@
       ]
     },
     "IT-C17-cnpr": {
-      "name": "Associazione Cassa Nazionale di Previdenza ed Assistenza a favore dei Ragionieri e Periti Commerciali",
+      "name": "Cassa Nazionale di Previdenza ed Assistenza a favore dei Ragionieri Commercialisti e degli Esperti Contabili",
       "provider": "microsoft",
       "domain": "cassaragionieri.it",
       "confidence": 95,
@@ -74876,12 +74876,13 @@
     },
     "IT-COM-045008": {
       "name": "Comune di Fosdinovo",
-      "provider": "independent",
+      "provider": "unknown",
       "domain": "comunefosdinovo.it",
-      "confidence": 50,
+      "confidence": 15,
       "flags": [
+        "no_mx",
         "no_spf",
-        "provider_classified"
+        "provider_unknown"
       ]
     },
     "IT-COM-045009": {
@@ -112913,8 +112914,7 @@
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-COM-108025": {
@@ -125998,8 +125998,7 @@
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-L12-cmdf": {
@@ -141941,7 +141940,7 @@
       ]
     },
     "IT-L33-ibm": {
-      "name": "Is Bruno Munari",
+      "name": "Istituto di Istruzione Superiore \"Bruno Munari\"",
       "provider": "aruba",
       "domain": "iismunari.edu.it",
       "confidence": 50,
@@ -156255,13 +156254,12 @@
     },
     "IT-L33-istsc_alis00600n": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - VINCI NERVI FERMI",
-      "provider": "istruzione-miur-tenant",
-      "domain": "vincialessandria.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "iisvincinervifermi.edu.it",
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -156806,13 +156804,11 @@
     },
     "IT-L33-istsc_anic84500p": {
       "name": "Istituto Comprensivo \"Moro - Carloni\"",
-      "provider": "google",
-      "domain": "icaldomorofabriano.edu.it",
-      "confidence": 93,
+      "provider": "local-isp",
+      "domain": "icmorocarloni.edu.it",
+      "confidence": 50,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -162837,18 +162833,6 @@
         "provider_classified"
       ]
     },
-    "IT-L33-istsc_bnic841008": {
-      "name": "ISTITUTO COMPRENSIVO - IC 'S.G. BOSCO' S.SALVATORE T.",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icbosco.edu.it",
-      "confidence": 80,
-      "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
-        "provider_classified"
-      ]
-    },
     "IT-L33-istsc_bnic84300x": {
       "name": "ISTITUTO COMPRENSIVO - I.C. 'G. MOSCATI' BENEVENTO",
       "provider": "aruba",
@@ -164653,6 +164637,18 @@
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
+        "provider_classified"
+      ]
+    },
+    "IT-L33-istsc_brrf010008": {
+      "name": "ISTITUTO PROFESSIONALE PER I SERVIZI SOCIALI - IPSSS - MORVILLO FALCONE - BASSI - BR",
+      "provider": "google",
+      "domain": "morvillofalconebrindisi.edu.it",
+      "confidence": 53,
+      "flags": [
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -169549,13 +169545,12 @@
     },
     "IT-L33-istsc_cnic846008": {
       "name": "ISTITUTO COMPRENSIVO - 'DOGLIANI'",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icdogliani.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "icdogliani.edu.it",
+      "confidence": 55,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -170413,13 +170408,14 @@
     },
     "IT-L33-istsc_coic853004": {
       "name": "ISTITUTO COMPRENSIVO 'IV NOVEMBRE' di Mariano Comense (Co)",
-      "provider": "pa-contractor-private",
-      "domain": "icmarianocomense.it",
-      "confidence": 85,
+      "provider": "google",
+      "domain": "icmarianocomense.edu.it",
+      "confidence": 93,
       "flags": [
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "IT-L33-istsc_coic85400x": {
@@ -174784,18 +174780,6 @@
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
-      ]
-    },
-    "IT-L33-istsc_fgic82400l": {
-      "name": "Istituto Scolastico Comprensivo Monti Dauni",
-      "provider": "istruzione-miur-tenant",
-      "domain": "isc-montidauni.edu.it",
-      "confidence": 80,
-      "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -183557,12 +183541,10 @@
     "IT-L33-istsc_meic820009": {
       "name": "ISTITUTO COMPRENSIVO - I.C. STEFANO D'ARRIGO VENETICO",
       "provider": "google",
-      "domain": "icvenetico.edu.it",
-      "confidence": 93,
+      "domain": "icvenetico.it",
+      "confidence": 70,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -189102,12 +189084,14 @@
     },
     "IT-L33-istsc_moic81300p": {
       "name": "ISTITUTO COMPRENSIVO - MARTIRI DELLA LIBERTA' - ZOCCA",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "iczocca.edu.it",
-      "confidence": 50,
+      "confidence": 53,
       "flags": [
-        "no_spf",
-        "provider_classified"
+        "spf_softfail",
+        "mx_spf_mismatch",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_moic81400e": {
@@ -192775,13 +192759,12 @@
     },
     "IT-L33-istsc_nais06700g": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO ISTRUZIONE SUPERIORE A.TORRENTE",
-      "provider": "istruzione-miur-tenant",
+      "provider": "independent",
       "domain": "istorrente.edu.it",
-      "confidence": 80,
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -196630,11 +196613,10 @@
     },
     "IT-L33-istsc_paps02000l": {
       "name": "LICEO SCIENTIFICO - LICEO SCIENTIFICO STATALE 'S.CANNIZZARO'",
-      "provider": "google",
-      "domain": "liceocannizzaropalermo.edu.it",
-      "confidence": 55,
+      "provider": "local-isp",
+      "domain": "trasparenza-pa.net",
+      "confidence": 50,
       "flags": [
-        "multiple_mx",
         "no_spf",
         "provider_classified"
       ]
@@ -197111,7 +197093,7 @@
     "IT-L33-istsc_pcps02000t": {
       "name": "LICEO SCIENTIFICO - LS LORENZO RESPIGHI",
       "provider": "google",
-      "domain": "liceorespighi.it",
+      "domain": "liceorespighi.edu.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -208528,14 +208510,14 @@
     },
     "IT-L33-istsc_rmic8ex00q": {
       "name": "ISTITUTO COMPRENSIVO - IC OLCESE",
-      "provider": "istruzione-miur-tenant",
-      "domain": "comprensivoviaolcese.it",
-      "confidence": 80,
+      "provider": "aruba",
+      "domain": "comprensivoviaolcese.edu.it",
+      "confidence": 83,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
-        "provider_classified"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_rmic8ey00g": {
@@ -219020,7 +219002,7 @@
     "IT-L33-istsc_tris00100e": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - NARNI I.I.S. SC. MAG. GEOM. GANDHI",
       "provider": "google",
-      "domain": "gandhinarni.it",
+      "domain": "gandhinarni.edu.it",
       "confidence": 73,
       "flags": [
         "multiple_mx",
@@ -238930,6 +238912,17 @@
         "provider_via_gateway_spf"
       ]
     },
+    "IT-L37-DM8Z94QA": {
+      "name": "Acquedotto San Lazzaro S.p.A.",
+      "provider": "local-isp",
+      "domain": "acquedottosanlazzaro.it",
+      "confidence": 88,
+      "flags": [
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
+      ]
+    },
     "IT-L37-DMTCBY60": {
       "name": "AZIENDA TERRITORIALE PER I SERVIZI ALLA PERSONA",
       "provider": "unknown",
@@ -239213,13 +239206,14 @@
     },
     "IT-L37-F21ME6OU": {
       "name": "FLEGREA LAVORO SPA",
-      "provider": "local-isp",
+      "provider": "aruba",
       "domain": "flegrealavoro.portaletrasparenza.net",
-      "confidence": 88,
+      "confidence": 83,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L37-F2SWGCW9": {
@@ -259920,8 +259914,7 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "IT-SA-0D7QKFH5": {

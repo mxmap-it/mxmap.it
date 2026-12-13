@@ -5,9 +5,9 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 
 | Type | What | Open | Claimed | Evidence submitted | Done |
 |---|---|---:|---:|---:|---:|
-| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 625 | 0 | 0 | 0 |
+| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 626 | 0 | 0 | 0 |
 | `IT-BACKEND` | Find public evidence of the mailbox provider behind a security gateway | 685 | 0 | 0 | 0 |
-| `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 120 | 0 | 0 | 0 |
+| `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 118 | 0 | 0 | 0 |
 | `EU-DOMAIN` | Document with an official source the mail domain of an EU security body | 114 | 0 | 0 | 0 |
 
 ## IT-DOMAIN — Find the official mail domain of an Italian PA entity with no MX
@@ -54,7 +54,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-L37-fccsa` | Tribuzio Mobility Srl | IT / Abruzzo | farmacomcsa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-L47-cslssaq` | Commissario Straordinario per La Sicurezza del Sistema Idrico del Gran | IT / Abruzzo | commissario.gransasso.gov.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-cdpid_ax` | Collegio Dei Periti Industriali e Dei Periti Industriali Laureati dell | IT / Basilicata | perindpotenza.it | cleared by is_legit gate: unrelated |
-| … | 585 more in tasks.jsonl | | | |
+| … | 586 more in tasks.jsonl | | | |
 
 ## IT-BACKEND — Find public evidence of the mailbox provider behind a security gateway
 
@@ -118,7 +118,6 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-VERIFY:IT-COM-034045` | Comune di Varano de'  Melegari | IT / Emilia-Romagna | comune.varano.demelegari.pr.it | MX is ilger vendor relay; mail managed by the PA vendor (no primary cloud signal) |
 | `IT-VERIFY:IT-COM-035005` | Comune di Boretto | IT / Emilia-Romagna | comune.boretto.re.it | MX is ilger gateway; autodiscover points to aruba |
 | `IT-VERIFY:IT-L1-asim` | Azienda Speciale I Millefiori | IT / Emilia-Romagna | aziendamillefiori.it | MX is ilger gateway; autodiscover points to aruba |
-| `IT-VERIFY:IT-L33-istsc_moic81300p` | ISTITUTO COMPRENSIVO - MARTIRI DELLA LIBERTA' - ZOCCA | IT / Emilia-Romagna | iczocca.edu.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
 | `IT-VERIFY:IT-L33-istsc_raic811002` | Istituto Comprensivo Darsena | IT / Emilia-Romagna | icdarsena.edu.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
 | `IT-VERIFY:IT-COM-030026` | Comune di Cividale del Friuli | IT / Friuli-Venezia Giulia | comune.cividale-del-friuli.ud.it | MX (mail03.regione.fvg.it, mail04.regione.fvg.it) is self-hosted |
 | `IT-VERIFY:IT-COM-030030` | Comune di Corno di Rosazzo | IT / Friuli-Venezia Giulia | comune.corno-di-rosazzo.ud.it | MX (relay-rupar-pri.regione.fvg.it, relay-rupar-sec.regione.fvg.it) is self-hosted |
@@ -146,7 +145,8 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-VERIFY:IT-L33-istsc_riic806008` | ISTITUTO COMPRENSIVO - LEONESSA | IT / Lazio | istitutocomprensivodileonessa.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
 | `IT-VERIFY:IT-L33-istsc_rmic892003` | ISTITUTO COMPRENSIVO - IC V. PACIFICI | IT / Lazio | tivoli4pacifici.edu.it | MX is gecomail gateway; autodiscover points to aruba |
 | `IT-VERIFY:IT-L33-istsc_rmic8c3007` | Istituto Comprensivo di Frascati | IT / Lazio | icdifrascati.edu.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
-| … | 80 more in tasks.jsonl | | | |
+| `IT-VERIFY:IT-L43-isl_058` | Istituto Superiore per Le Industrie Artistiche di Roma | IT / Lazio | isiaroma.it | MX (_dc-mx.36a27af53e79.isiaroma.it) is local gateway; DKIM reveals google backend |
+| … | 78 more in tasks.jsonl | | | |
 
 ## EU-DOMAIN — Document with an official source the mail domain of an EU security body
 

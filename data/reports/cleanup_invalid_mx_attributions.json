@@ -1,5 +1,5 @@
 {
-  "n_purged": 503,
+  "n_purged": 504,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -1355,6 +1355,17 @@
       "old_reason": "MX record (comune-zocca-mo-it.mail.protection.outlook.com) matches Microsoft"
     },
     {
+      "id": "IT-COM-045008",
+      "name": "Comune di Fosdinovo",
+      "codice_ipa": "c_d735",
+      "seed_domain": "comunefosdinovo.it",
+      "claimed_domain": "comune.fosdinovo.ms.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mx.servizi.tix.it",
+      "old_provider": "regional-public",
+      "old_reason": "MX record (mx.servizi.tix.it) matches Italian regional public ICT"
+    },
+    {
       "id": "IT-COM-054031",
       "name": "Comune di Monteleone di Spoleto",
       "codice_ipa": "c_f540",
@@ -2428,9 +2439,9 @@
       "seed_domain": "montanacigno.com",
       "claimed_domain": "casacalendacomune.it",
       "reject_reason": "unrelated",
-      "old_mx": "alltheemails.com",
-      "old_provider": "independent",
-      "old_reason": "MX (alltheemails.com) is self-hosted"
+      "old_mx": "mail.h-email.net",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.h-email.net) hosted on Local ISP (Hetzner (DE))"
     },
     {
       "id": "IT-L12-CMMC",
@@ -2813,9 +2824,9 @@
       "seed_domain": "unionecastellodigerionecb.it",
       "claimed_domain": "casacalendacomune.it",
       "reject_reason": "unrelated",
-      "old_mx": "alltheemails.com",
-      "old_provider": "independent",
-      "old_reason": "MX (alltheemails.com) is self-hosted"
+      "old_mx": "mail.h-email.net",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.h-email.net) hosted on Local ISP (Hetzner (DE))"
     },
     {
       "id": "IT-L18-uco",

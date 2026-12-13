@@ -162,6 +162,7 @@ IT-COM-069029,Comune di Dogliola,unknown,dogliola.it,15,no_mx; no_spf; provider_
 IT-COM-116005,Comune di Elini,unknown,elini.nu.it,15,no_mx; no_spf; provider_unknown
 IT-COM-060032,Comune di Falvaterra,unknown,falvaterra.workmm.com,15,no_mx; no_spf; provider_unknown
 IT-COM-058037,Comune di Filacciano,unknown,comunefilaccianorm.it,15,no_mx; no_spf; provider_unknown
+IT-COM-045008,Comune di Fosdinovo,unknown,comunefosdinovo.it,15,no_mx; no_spf; provider_unknown
 IT-COM-066044,Comune di Fossa,unknown,comunedifossa.it,15,no_mx; no_spf; provider_unknown
 IT-COM-069036,Comune di Fresagrandinaria,unknown,comunefresagrandinaria.it,15,no_mx; no_spf; provider_unknown
 IT-COM-023035,Comune di Fumane,unknown,comune.fumane.vr.it,15,no_mx; no_spf; provider_unknown
@@ -905,7 +906,6 @@ IT-COM-010024,Comune di Fontanigorda,independent,comune.fontanigorda.ge.it,50,no
 IT-COM-058122,Comune di Fonte Nuova,independent,cert.fonte-nuova.it,50,no_spf; provider_classified
 IT-COM-002059,Comune di Formigliana,local-isp,comune.formigliana.vc.it,50,no_spf; provider_classified
 IT-COM-083024,Comune di Forza D'Agro',aruba,comune.forzadagro.me.it,50,no_spf; provider_classified
-IT-COM-045008,Comune di Fosdinovo,independent,comunefosdinovo.it,50,no_spf; provider_classified
 IT-COM-004090,Comune di Frabosa Soprana,independent,comune.frabosasoprana.cn.it,50,no_spf; provider_classified
 IT-COM-006070,Comune di Francavilla Bisio,pa-contractor-private,comune.francavillabisio.al.it,50,no_spf; provider_classified; provider_via_gateway_spf
 IT-COM-006072,Comune di Frassinello Monferrato,aruba,comune.frassinellomonferrato.al.it,50,no_spf; provider_classified
@@ -1300,7 +1300,6 @@ IT-L33-istsc_pdic85700d,ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO LOZZO A.,goo
 IT-L33-istsc_reic83600r,ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO RUBIERA,google,icrubiera.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_svic80600n,ISTITUTO COMPRENSIVO - ISTITUTO COMPRENSIVO STATALE,aruba,scuolestatalialassio.it,50,no_spf; provider_classified
 IT-L33-istsc_riic806008,ISTITUTO COMPRENSIVO - LEONESSA,independent,istitutocomprensivodileonessa.it,50,no_spf; provider_classified
-IT-L33-istsc_moic81300p,ISTITUTO COMPRENSIVO - MARTIRI DELLA LIBERTA' - ZOCCA,independent,iczocca.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_leic83500d,ISTITUTO COMPRENSIVO - MIGGIANO,google,comprensivomiggiano.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_apic824008,ISTITUTO COMPRENSIVO - MONTEGRANARO ISC,google,icmontegranaro.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_veic817005,ISTITUTO COMPRENSIVO - NOVENTA DI PIAVE,google,icnoventa.edu.it,50,no_spf; provider_classified
@@ -1373,10 +1372,10 @@ IT-L33-istsc_cnis02200x,ISTRUZIONE SECONDARIA SUPERIORE - SAVIGLIANO - 'ARIMONDI
 IT-L37-AM2JZ3U1,ITS ECO STEM GENERATION,google,itsecostemgeneration.it,50,no_spf; provider_classified
 IT-L37-OC1QYJAW,ITS PER LE NUOVE TECNOLOGIE PER IL MADE IN ITALY EMPORIUM DEL GOLFO,independent,itsemporiumdelgolfo.it,50,no_spf; provider_classified; autodiscover_suggests:aruba
 IT-L33-ilp,Iis Luca Pacioli,aruba,pacioli.edu.it,50,no_spf; provider_classified
-IT-L33-ibm,Is Bruno Munari,aruba,iismunari.edu.it,50,no_spf; provider_classified
 IT-L33-itvsl,Istituti Tecnici 'Vito Sante Longo',google,vslongo.edu.it,50,no_spf; provider_classified
 IT-L39-iacpcac,Istituto Autonomo Case Popolare Comprensori di Acireale,aruba,iacp-acireale.it,50,no_spf; provider_classified
 IT-L33-M2EXTCTQ,"Istituto Comprensivo ""F. D. Guerrazzi""",google,guerrazzi.edu.it,50,no_spf; provider_classified
+IT-L33-istsc_anic84500p,"Istituto Comprensivo ""Moro - Carloni""",local-isp,icmorocarloni.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_naic80300c,"Istituto Comprensivo ""Padre Arturo D'Onofrio""",google,icdonofrio.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_ceic870009,Istituto Comprensivo Aldo Moro di San Felice a Cancello,google,comprensivosanfelice.edu.it,50,spf_strict; mx_spf_mismatch; provider_classified
 IT-L33-icaac_06,Istituto Comprensivo Aulo Attilio Caiatino,local-isp,istitutocomprensivocaiazzo.it,50,no_spf; provider_classified
@@ -1413,6 +1412,7 @@ IT-L33-iisvce,Istituto Istruzione Superiore Via Emery 97,local-isp,iisviacemery9
 IT-L33-istsc_veps01000x,Istituto Superiore Benedetti Tommaseo,local-isp,liceobenedettitommaseo.edu.it,50,no_spf; provider_classified
 IT-L43-isl_058,Istituto Superiore per Le Industrie Artistiche di Roma,google,isiaroma.it,50,no_spf; provider_classified
 IT-L33-GOCE3CPR,Istituto comprensivo Assisi 1 e per Ciechi,google,assisiunoeperciechi.edu.it,50,no_spf; provider_classified
+IT-L33-ibm,"Istituto di Istruzione Superiore ""Bruno Munari""",aruba,iismunari.edu.it,50,no_spf; provider_classified
 IT-L33-ZF9YYPPX,"Istituto di Istruzione Superiore ""G. Galilei - A. Di Rocco""",google,iisgalileidirocco.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_sais046001,Istituto di Istruzione Superiore Galilei - Di Palo,aruba,iisgalilei.it,50,no_spf; provider_classified
 IT-L33-istsc_rmis08200l,Istituto di Istruzione Superiore Statale Caravaggio,aruba,istruzionecaravaggio.edu.it,50,no_spf; provider_classified
@@ -1425,6 +1425,7 @@ IT-L33-istsc_bopc02000a,LICEO CLASSICO - LICEO LUIGI GALVANI,aruba,liceogalvani.
 IT-L33-istsc_cnps010003,LICEO SCIENTIFICO - FOSSANO - 'G.ANCINA',register-it,liceoancina.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_naps73000c,LICEO SCIENTIFICO - L.SC -SANT'ANTIMO-,local-isp,liceolaurabassi.it,50,no_spf; provider_classified
 IT-L33-istsc_bops030004,LICEO SCIENTIFICO - LICEO NICCOLO' COPERNICO,regional-public,copernico.bo.it,50,no_spf; provider_classified
+IT-L33-istsc_paps02000l,LICEO SCIENTIFICO - LICEO SCIENTIFICO STATALE 'S.CANNIZZARO',local-isp,trasparenza-pa.net,50,no_spf; provider_classified
 IT-L33-istsc_ceps02000t,LICEO SCIENTIFICO - LS ENRICO FERMI AVERSA,aruba,liceofermiaversa.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_ssps060006,LICEO SCIENTIFICO - LS G. MARCONI,google,liceomarconisassari.edu.it,50,no_spf; provider_classified
 IT-L33-istsc_baps060001,LICEO SCIENTIFICO - SALVEMINI,aruba,liceosalvemini.edu.it,50,no_spf; provider_classified
@@ -1856,6 +1857,7 @@ IT-L33-istsc_rmic83200b,ISTITUTO COMPRENSIVO - MARIA GRAZIA CUTULI,google,istitu
 IT-L33-istsc_naic868007,ISTITUTO COMPRENSIVO - MARIGLIANELLA - I.C. CARDUCCI,google,icscarduccimariglianella.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
 IT-L33-istsc_rmic891007,ISTITUTO COMPRENSIVO - MARINA DI CERVETERI,microsoft,icmarinadicerveteri.edu.it,53,spf_softfail; mx_spf_mismatch; provider_classified; autodiscover_confirms
 IT-L33-istsc_taic81900d,ISTITUTO COMPRENSIVO - MARTELLOTTA,google,martellotta.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
+IT-L33-istsc_moic81300p,ISTITUTO COMPRENSIVO - MARTIRI DELLA LIBERTA' - ZOCCA,microsoft,iczocca.edu.it,53,spf_softfail; mx_spf_mismatch; provider_classified; autodiscover_confirms
 IT-L33-istsc_fiic84900n,ISTITUTO COMPRENSIVO - MASACCIO,google,comprensivomasaccio.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
 IT-L33-istsc_naic871003,ISTITUTO COMPRENSIVO - META - I.C.'BUONOCORE-FIENGA',google,icbuonocorefiengameta.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
 IT-L33-istsc_miic8dd005,ISTITUTO COMPRENSIVO - MI/GIACOSA AGGR. S.M.S.- MILANO,google,iccappelli.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
@@ -1976,6 +1978,7 @@ IT-L33-istsc_rgrh020005,ISTITUTO PROFESSIONALE PER I SERVIZI ALBERGHIERI E RISTO
 IT-L33-istsc_parh01000q,ISTITUTO PROFESSIONALE PER I SERVIZI ALBERGHIERI E RISTORAZIONE - P.BORSELLINO,google,ipssarpaoloborsellino.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
 IT-L33-istsc_varc030007,ISTITUTO PROFESSIONALE PER I SERVIZI COMMERCIALI E TURISTICI - I.P.S.S.C.T. 'P.VERRI' -BUSTO ARSIZIO,google,ipcverri.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
 IT-L33-istsc_carf010003,ISTITUTO PROFESSIONALE PER I SERVIZI SOCIALI - 'PERTINI' (CAGLIARI),google,istitutopertini.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
+IT-L33-istsc_brrf010008,ISTITUTO PROFESSIONALE PER I SERVIZI SOCIALI - IPSSS - MORVILLO FALCONE - BASSI - BR,google,morvillofalconebrindisi.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
 IT-L33-istsc_bamm209001,ISTITUTO SECONDARIO DI I GRADO - SMS 'GEN. E. BALDASSARRE',google,scuolabaldassarre.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
 IT-L33-istsc_rmis08800g,ISTITUTO SUPERIORE -  LARGO BRODOLINI,google,iiscavazza.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
 IT-L33-istsc_fris01800e,ISTITUTO SUPERIORE - 'A. VOLTA',google,voltafr.edu.it,53,multiple_mx; spf_softfail; mx_spf_mismatch; provider_classified
@@ -2551,6 +2554,7 @@ IT-L33-istsc_pgic80600t,ISTITUTO COMPRENSIVO - 'BEATO SIMONE FIDATI' - CASCIA,go
 IT-L33-istsc_noic82300l,ISTITUTO COMPRENSIVO - 'BELLINI',google,istitutocomprensivobellini.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_avic849003,ISTITUTO COMPRENSIVO - 'CALVARIO',google,icdonmilaniariano.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_pgic842001,ISTITUTO COMPRENSIVO - 'DELLA GENGA-ALIGHIERI',google,icspoleto1.edu.it,55,multiple_mx; no_spf; provider_classified
+IT-L33-istsc_cnic846008,ISTITUTO COMPRENSIVO - 'DOGLIANI',google,icdogliani.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_mcic82900e,ISTITUTO COMPRENSIVO - 'ENRICO MEDI' PORTO RECANATI,google,comprensivomedi.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_mcic82800p,ISTITUTO COMPRENSIVO - 'ENRICO MESTICA' MACERATA,google,istitutomesticamacerata.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_pric82400c,ISTITUTO COMPRENSIVO - 'ETTORE GUATELLI' - COLLECCHIO,google,iccollecchio.edu.it,55,multiple_mx; no_spf; provider_classified
@@ -3594,7 +3598,6 @@ IT-L33-istsc_naps36000r,LICEO SCIENTIFICO - L.SCIENT.'CARLO URBANI'SAN GIORGIO A
 IT-L33-istsc_cbps01000b,LICEO SCIENTIFICO - L.SCIENTIFICO 'A.ROMITA',google,romita.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_mcps02000n,LICEO SCIENTIFICO - LICEO SCIENTIFICO 'G.GALILEI' MACERATA,google,scientificomc.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_leps07000a,LICEO SCIENTIFICO - LICEO SCIENTIFICO BANZI BAZOLI GIULIETTA,google,liceobanzi.edu.it,55,multiple_mx; no_spf; provider_classified
-IT-L33-istsc_paps02000l,LICEO SCIENTIFICO - LICEO SCIENTIFICO STATALE 'S.CANNIZZARO',google,liceocannizzaropalermo.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_rips070005,LICEO SCIENTIFICO - LICEO ST. CLASSICO SCIENTIFICO L. ROCCI,google,liceorocci.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_csps03000g,LICEO SCIENTIFICO - LS 'SCORZA' COSENZA,google,liceoscorza.edu.it,55,multiple_mx; no_spf; provider_classified
 IT-L33-istsc_krps010005,LICEO SCIENTIFICO - LS FILOLAO,google,filolao.edu.it,55,multiple_mx; no_spf; provider_classified
@@ -4499,6 +4502,7 @@ IT-L33-istsc_vtic834005,ISTITUTO COMPRENSIVO - I.C. ELLERA,google,icelleravt.edu
 IT-L33-istsc_chic83000g,ISTITUTO COMPRENSIVO - I.C. FARA FILIORUM PETRI,google,icfarafpetri.edu.it,70,multiple_mx; provider_classified
 IT-L33-istsc_boic85700e,ISTITUTO COMPRENSIVO - I.C. N.13 VIA TOSCANA,google,ic13bo.edu.it,70,multiple_mx; provider_classified
 IT-L33-istsc_peic830004,ISTITUTO COMPRENSIVO - I.C. PESCARA 7,google,icpescarasette.edu.it,70,multiple_mx; provider_classified
+IT-L33-istsc_meic820009,ISTITUTO COMPRENSIVO - I.C. STEFANO D'ARRIGO VENETICO,google,icvenetico.it,70,multiple_mx; provider_classified
 IT-L33-istsc_geic81500b,ISTITUTO COMPRENSIVO - I.C. VALTREBBIA,google,icvaltrebbia.edu.it,70,multiple_mx; provider_classified
 IT-L33-istsc_vtic813004,ISTITUTO COMPRENSIVO - IC 'G. FALCONE E P. BORSELLINO',google,icvignanello.edu.it,70,multiple_mx; provider_classified
 IT-L33-istsc_ctic8ab00g,ISTITUTO COMPRENSIVO - IC CESARE BATTISTI CATANIA,seeweb,battistix.it,70,multiple_mx; provider_classified
@@ -4891,7 +4895,7 @@ IT-L33-istsc_vbis00100x,ISTRUZIONE SECONDARIA SUPERIORE - IS 'GOBETTI',google,li
 IT-L33-istsc_pcis001003,ISTRUZIONE SECONDARIA SUPERIORE - IS ALESSANDRO VOLTA,google,polovolta.edu.it,73,multiple_mx; spf_softfail; provider_classified
 IT-L33-istsc_nais013007,ISTRUZIONE SECONDARIA SUPERIORE - IS POLISP. DON L. MILANI -GRAGNANO,google,donmilanigragnano.edu.it,73,multiple_mx; spf_softfail; provider_classified
 IT-L33-istsc_blis00600e,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO ISTRUZIONE SUPERIORE FOLLADOR,google,follador.edu.it,73,multiple_mx; spf_softfail; provider_classified
-IT-L33-istsc_tris00100e,ISTRUZIONE SECONDARIA SUPERIORE - NARNI I.I.S. SC. MAG. GEOM. GANDHI,google,gandhinarni.it,73,multiple_mx; spf_softfail; provider_classified
+IT-L33-istsc_tris00100e,ISTRUZIONE SECONDARIA SUPERIORE - NARNI I.I.S. SC. MAG. GEOM. GANDHI,google,gandhinarni.edu.it,73,multiple_mx; spf_softfail; provider_classified
 IT-L33-istsc_rmis06100g,ISTRUZIONE SECONDARIA SUPERIORE - VIA DOMIZIA LUCILLA,google,domizialucilla.edu.it,73,multiple_mx; spf_softfail; provider_classified
 IT-L33-istsc_rmis00400b,ISTRUZIONE SECONDARIA SUPERIORE - VIA PEDEMONTANA,google,professionalepalestrina.edu.it,73,multiple_mx; spf_softfail; provider_classified
 IT-L33-iesa,Isis Emilio Sereni Afragola Cardito,google,isissereni-afragola-cardito.edu.it,73,multiple_mx; spf_softfail; provider_classified
@@ -5371,7 +5375,7 @@ IT-COM-015106,Comune di Gessate,unknown,comune.gessate.mi.it,78,spf_softfail; mx
 IT-COM-112024,Comune di Giave,aruba,comune.giave.ss.it,78,spf_softfail; independent_mx_with_cloud_spf; provider_classified
 IT-COM-065056,Comune di Giffoni Valle Piana,aruba,comune.giffonivallepiana.sa.it,78,spf_softfail; independent_mx_with_cloud_spf; provider_classified
 IT-COM-055014,Comune di Giove,aruba,comune.giove.tr.it,78,spf_softfail; independent_mx_with_cloud_spf; provider_classified
-IT-COM-108024,Comune di Giussano,independent,comune.giussano.mb.it,78,spf_softfail; independent_mx_with_cloud_spf; provider_classified; smtp_suggests:microsoft
+IT-COM-108024,Comune di Giussano,independent,comune.giussano.mb.it,78,spf_softfail; independent_mx_with_cloud_spf; provider_classified
 IT-COM-118021,Comune di Goni,local-isp,comune.goni.ca.it,78,spf_softfail; independent_mx_with_cloud_spf; provider_classified
 IT-COM-119008,Comune di Gonnesa,aruba,comune.gonnesa.ca.it,78,spf_softfail; independent_mx_with_cloud_spf; provider_classified
 IT-COM-115026,Comune di Gonnosno',aruba,comune.gonnosno.or.it,78,spf_softfail; independent_mx_with_cloud_spf; provider_classified
@@ -6199,7 +6203,7 @@ IT-COM-006179,Comune di Vignale Monferrato,pa-contractor-private,comune.vignalem
 IT-COM-001305,Comune di Villar Focchiardo,aruba,comune.villarfocchiardo.to.it,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 IT-COM-056059,Comune di Viterbo,aruba,comune.viterbo.it,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 IT-COM-006190,Comune di Voltaggio,pa-contractor-private,comune.voltaggio.al.it,80,spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
-IT-L12-cmbl_065,Comunita' Montana Bussento - Lambro e Mingardo,independent,cmbussento.it,80,spf_strict; independent_mx_with_cloud_spf; provider_classified; smtp_suggests:microsoft
+IT-L12-cmbl_065,Comunita' Montana Bussento - Lambro e Mingardo,independent,cmbussento.it,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 IT-C14-cndda,Consiglio Nazionale dei Dottori Agronomi e dei Dottori Forestali,local-isp,conaf.it,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 IT-CONS-cr_valle,Consiglio Regionale della Valle D'Aosta,unknown,consiglio.vda.it,80,multiple_mx; mx_spf_match; provider_unknown; provider_via_gateway_spf
 IT-L44-cbpr,Consiglio di Bacino Priula,microsoft,priula.it,80,spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
@@ -6328,7 +6332,6 @@ IT-L33-istsc_veic85100l,ISTITUTO COMPRENSIVO -  I.C. CHIOGGIA 1,istruzione-miur-
 IT-L33-istsc_peic82600c,ISTITUTO COMPRENSIVO -  ISTITUTO COMPRENSIVO 'T.DELFICO',istruzione-miur-tenant,ictroianodelfico.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_pzic88300g,ISTITUTO COMPRENSIVO - ' A.BUSCIOLANO' POTENZA,istruzione-miur-tenant,icbusciolano.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_pzic87600c,ISTITUTO COMPRENSIVO - 'B. CROCE' LATRONICO,istruzione-miur-tenant,comprensivolatronico.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
-IT-L33-istsc_cnic846008,ISTITUTO COMPRENSIVO - 'DOGLIANI',istruzione-miur-tenant,icdogliani.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_vcic810005,ISTITUTO COMPRENSIVO - 'FERRARIS' VERCELLI,istruzione-miur-tenant,icferraris.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_agic833007,ISTITUTO COMPRENSIVO - 'G. LEOPARDI',istruzione-miur-tenant,istitutocomprensivoleopardi.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_tpic806008,ISTITUTO COMPRENSIVO - 'G.NOSENGO' PETROSINO,microsoft,icnosengo.edu.it,80,multiple_mx; spf_strict; provider_classified; autodiscover_confirms
@@ -6526,7 +6529,6 @@ IT-L33-istsc_bnic83800c,ISTITUTO COMPRENSIVO - IC 'F.DE SANCTIS' MOIANO,istruzio
 IT-L33-istsc_peic80500b,ISTITUTO COMPRENSIVO - IC 'L.CIULLI PARATORE' - PENNE,istruzione-miur-tenant,icparatore.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_avic84400x,ISTITUTO COMPRENSIVO - IC 'N. PECORELLI'-PAGO V.LAURO,istruzione-miur-tenant,icspecorelli.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_poic818002,ISTITUTO COMPRENSIVO - IC 'PIER CIRONI',istruzione-miur-tenant,istitutocironi.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
-IT-L33-istsc_bnic841008,ISTITUTO COMPRENSIVO - IC 'S.G. BOSCO' S.SALVATORE T.,istruzione-miur-tenant,icbosco.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_rmic8ck00b,ISTITUTO COMPRENSIVO - IC 'VIA F. LAPARELLI 60',istruzione-miur-tenant,icvialaparelli.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_vric8ad009,ISTITUTO COMPRENSIVO - IC 02 SAN GIOVANNI LUPATOTO,istruzione-miur-tenant,ic2sangiovannilupatoto.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_mtic814008,ISTITUTO COMPRENSIVO - IC ALBINO PIERRO TURSI,istruzione-miur-tenant,icpierro.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
@@ -6563,7 +6565,6 @@ IT-L33-istsc_saic8au009,ISTITUTO COMPRENSIVO - IC MONTESANO SULLA MARCELLANA,ist
 IT-L33-istsc_boic87200l,ISTITUTO COMPRENSIVO - IC N.15 VIA LOMBARDI,istruzione-miur-tenant,istituto15bologna.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_rmic8d000a,ISTITUTO COMPRENSIVO - IC NETTUNO I,istruzione-miur-tenant,icnettuno1.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_rmic8d2002,ISTITUTO COMPRENSIVO - IC NETTUNO III,istruzione-miur-tenant,icnettunotre.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
-IT-L33-istsc_rmic8ex00q,ISTITUTO COMPRENSIVO - IC OLCESE,istruzione-miur-tenant,comprensivoviaolcese.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_ctic823002,ISTITUTO COMPRENSIVO - IC P. GOBETTI - CALTAGIRONE,istruzione-miur-tenant,icgobetti.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_agic82400c,ISTITUTO COMPRENSIVO - IC QUASIMODO,istruzione-miur-tenant,icquasimodoagrigento.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_mcic813001,ISTITUTO COMPRENSIVO - IC R.SANZIO PORTO POTENZA PICEN,istruzione-miur-tenant,icrsanzio.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
@@ -6870,7 +6871,6 @@ IT-L33-istsc_kris006004,ISTRUZIONE SECONDARIA SUPERIORE - IST.TECN.COMM. POLO,is
 IT-L33-istsc_gris008004,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO ISTR.SUP. - BERNARDINO LOTTI,istruzione-miur-tenant,islotti.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_gris007008,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO ISTR.SUP. - F.ZUCCARELLI,istruzione-miur-tenant,web.spaggiari.eu,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_bais03600p,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO ISTRUZIONE SECONDARIA II GRADO,istruzione-miur-tenant,iisscosmai.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
-IT-L33-istsc_nais06700g,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO ISTRUZIONE SUPERIORE A.TORRENTE,istruzione-miur-tenant,istorrente.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_nais03200l,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO SUPERIORE E MAJORANA,istruzione-miur-tenant,liceoettoremajorana.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_svis00800d,ISTRUZIONE SECONDARIA SUPERIORE - LICEO CHIABRERA- MARTINI,istruzione-miur-tenant,liceochiabreramartini.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_clis00300x,ISTRUZIONE SECONDARIA SUPERIORE - LUIGI STURZO,istruzione-miur-tenant,sturzo-gela.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
@@ -6879,7 +6879,6 @@ IT-L33-istsc_lois00200v,ISTRUZIONE SECONDARIA SUPERIORE - RAIMONDO PANDINI,istru
 IT-L33-istsc_fgis01300a,ISTRUZIONE SECONDARIA SUPERIORE - RODI GARGANICO,istruzione-miur-tenant,iismaurodelgiudice.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_pzis01300d,ISTRUZIONE SECONDARIA SUPERIORE - RUGGERO DI LAURIA,istruzione-miur-tenant,isisruggerolauria.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_rmis01600n,"ISTRUZIONE SECONDARIA SUPERIORE - VIA DELLE SETTE CHIESE, 259",istruzione-miur-tenant,ist7chiese.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
-IT-L33-istsc_alis00600n,ISTRUZIONE SECONDARIA SUPERIORE - VINCI NERVI FERMI,istruzione-miur-tenant,vincialessandria.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_rcis01100b,ISTRUZIONE SECONDARIA SUPERIORE - ZANOTTI BIANCO MARINA DI GIOIOSA,istruzione-miur-tenant,isteczanotti.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-idac,Iis De Amicis Cattaneo,istruzione-miur-tenant,iisdeamicis-cattaneo.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-ippascof,Iis Pascal-comi-forti,istruzione-miur-tenant,iispascalcomiforti.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
@@ -6967,7 +6966,6 @@ IT-L33-istsc_pgis013005,Istituto Omnicomprensivo Rosselli - Rasetti,istruzione-m
 IT-L8-IOR,Istituto Ortopedico Rizzoli,independent,ior.it,80,spf_strict; independent_mx_with_cloud_spf; provider_classified
 IT-L33-istsc_tarc05000g,Istituto Professionale di Stato F.S. Cabrini,istruzione-miur-tenant,cabrinitaranto.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_msrh010005,Istituto Professionale di Stato Servizi per l'Enogastronomia e l'Ospitalita' Alberghiera,istruzione-miur-tenant,alberghieromarinadimassa.gov.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
-IT-L33-istsc_fgic82400l,Istituto Scolastico Comprensivo Monti Dauni,istruzione-miur-tenant,isc-montidauni.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_apic817005,Istituto Scolastico Comprensivo Statale 'Folignano-Maltignano',istruzione-miur-tenant,iscfolignanomaltignano.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_namm488001,Istituto Secondario di I Grado S.G. Bosco Summa Villa,istruzione-miur-tenant,smsangiovannibosco.edu.it,80,spf_strict; mx_spf_match; multi_provider_spf:brevo+microsoft+regional-public; provider_classified
 IT-L33-istsc_bgis004008,Istituto Statale Istruzione Secondaria Superiore Archimede,aruba,isarchimede.edu.it,80,independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
@@ -9021,6 +9019,7 @@ IT-C14-LKJCBMBD,FEDERAZIONE NAZIONALE ORDINI DELLA PROFESSIONE SANITARIA DI FISI
 IT-L37-ASYRO3N9,FIORENZUOLA PATRIMONIO SRL,aruba,fiorenzuolapatrimonio.it,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-L37-PJV43AM8,FISCIANO SVILUPPO S.P.A.,aruba,fiscianosviluppo.com,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-L37-94P7AWW0,FLAVIA SERVIZI SRL,aruba,flaviaservizi.it,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
+IT-L37-F21ME6OU,FLEGREA LAVORO SPA,aruba,flegrealavoro.portaletrasparenza.net,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-SA-Y0175JZX,FONDAZIONE DI PARTECIPAZIONE AGRIGENTO 2025,aruba,agrigento2025.org,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-L37-FOFEPM45,FONDAZIONE ESPERIENZE DI CULTURA METROPOLITANA,google,fondazione-ecm.it,83,multiple_mx; spf_softfail; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf
 IT-L37-O68RHTJ2,FONDAZIONE GERMANA ERBA'S FRIENDS ETS,google,liceogermanaerba.it,83,multiple_mx; spf_softfail; mx_spf_match; multi_provider_spf:aruba+google; provider_classified
@@ -9271,6 +9270,7 @@ IT-L33-istsc_pcic80400a,ISTITUTO COMPRENSIVO - IC LUGAGNANO,aruba,iclugagnanoval
 IT-L33-istsc_vric84200d,ISTITUTO COMPRENSIVO - IC MINERBE 'B. BARBARANI',aruba,icminerbe.edu.it,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-L33-istsc_rmic8d300t,ISTITUTO COMPRENSIVO - IC NETTUNO IV,aruba,quartocomprensivonettuno.edu.it,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-L33-istsc_vric857007,ISTITUTO COMPRENSIVO - IC NOGARA,aruba,icnogara.edu.it,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
+IT-L33-istsc_rmic8ex00q,ISTITUTO COMPRENSIVO - IC OLCESE,aruba,comprensivoviaolcese.edu.it,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-L33-istsc_bsic860001,ISTITUTO COMPRENSIVO - IC OSCAR DI PRATA TRENZANO,aruba,ictrenzano.edu.it,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-L33-istsc_csic871008,ISTITUTO COMPRENSIVO - IC PAOLA 'GENTILI',aruba,icgentilibruno.edu.it,83,spf_softfail; independent_mx_with_cloud_spf; provider_classified; autodiscover_confirms
 IT-L33-istsc_miic8b700b,ISTITUTO COMPRENSIVO - IC PISACANE E POERIO - MILANO,google,icpisacanepoerio.edu.it,83,multiple_mx; spf_softfail; mx_spf_match; multi_provider_spf:aruba+google; provider_classified
@@ -11247,7 +11247,6 @@ IT-L33-E2QX00SL,"ISTITUTO COMPRENSIVO ""BOVIO-COTUGNO""",pa-contractor-private,i
 IT-L33-istsc_PZIC88900E,"ISTITUTO COMPRENSIVO ""CARLO GESUALDO DA VENOSA""",pa-contractor-private,icvenosa.edu.it,85,mx_spf_match; provider_classified; provider_via_gateway_spf
 IT-L33-istsc_PZIC88800P,"ISTITUTO COMPRENSIVO ""DON MILANI - LEOPARDI""",pa-contractor-private,donmilanileopardi.edu.it,85,mx_spf_match; provider_classified; provider_via_gateway_spf
 IT-L33-istsc_ssic80200l,"ISTITUTO COMPRENSIVO ""PINNA PARPAGLIA"" POZZOMAGGIORE - THIESI",pa-contractor-private,icpozzomaggiore.edu.it,85,mx_spf_match; provider_classified; provider_via_gateway_spf
-IT-L33-istsc_coic853004,ISTITUTO COMPRENSIVO 'IV NOVEMBRE' di Mariano Comense (Co),pa-contractor-private,icmarianocomense.it,85,mx_spf_match; provider_classified; provider_via_gateway_spf
 IT-L33-istsc_ptic82800a,ISTITUTO COMPRENSIVO - 'A. FRANK - CARRADORI',pa-contractor-private,icsfrankcarradori.it,85,mx_spf_match; provider_classified; provider_via_gateway_spf
 IT-L33-istsc_caic84200p,ISTITUTO COMPRENSIVO - 'A. GRAMSCI',pa-contractor-private,comprensivodecimoputzu.edu.it,85,mx_spf_match; provider_classified; provider_via_gateway_spf
 IT-L33-istsc_fiic846006,ISTITUTO COMPRENSIVO - 'ANTONINO CAPONNETTO',pa-contractor-private,caponnetto.edu.it,85,mx_spf_match; provider_classified; provider_via_gateway_spf
@@ -12019,6 +12018,7 @@ IT-L43-abap_082,Accademia di Belle Arti di Palermo,local-isp,accademiadipalermo.
 IT-L37-atspa,Acque Toscane S.P.A.,local-isp,acquetoscane.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L37-avscr,Acque Veronesi,microsoft,acqueveronesi.it,88,multiple_mx; spf_softfail; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf; autodiscover_confirms
 IT-SAG-apospa,Acquedotto Poiana Spa,aruba,poiana.it,88,spf_softfail; mx_spf_match; provider_classified
+IT-L37-DM8Z94QA,Acquedotto San Lazzaro S.p.A.,local-isp,acquedottosanlazzaro.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L37-acskv,Acquedotto del Carso Spa - Kraski Vodovod Dd,local-isp,ackv.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L37-aerom,Aequa Roma S.P.A.,microsoft,aequaroma.it,88,multiple_mx; spf_softfail; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf; autodiscover_confirms
 IT-L37-atctor,Afc Torino S.P.A.,regional-public,cimiteritorino.it,88,spf_softfail; mx_spf_match; provider_classified
@@ -12809,7 +12809,6 @@ IT-SAG-ZU15PZ1O,Eraclea Patrimonio e servizi Srl,local-isp,eracleapatrimonio.it,
 IT-SA-7GOVGT25,Euromilano S.p.A.,local-isp,euromilano.net,88,spf_softfail; mx_spf_match; provider_classified
 IT-SA-VB5EPZ3W,FARMACIE COMUNALI PISA SPA,independent,farmaciecomunalipisa.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-SA-OITZJCS7,FEDERAZIONE GINNASTICA D'ITALIA,local-isp,federginnastica.it,88,spf_softfail; mx_spf_match; provider_classified
-IT-L37-F21ME6OU,FLEGREA LAVORO SPA,local-isp,flegrealavoro.portaletrasparenza.net,88,spf_softfail; mx_spf_match; provider_classified
 IT-SA-BCR7AUQ2,FONDAZIONE COLLEGIO UNIVERSITARIO S.CATERINA DA SIENA,google,collegiosantacaterina.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L37-1NXXKA3W,FONDAZIONE ISTITUTO TECNICO SUPERIORE GREEN ENERGY PUGLIA,local-isp,itsgreenenergypuglia.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L37-EVIFVO83,FONDAZIONE ISTITUTO TECNICO SUPERIORE PER LA FILIERA DEI TRASPORTI E DELLA LOGISTICA INTERMODALE,google,mobilitacademy.it,88,spf_softfail; mx_spf_match; provider_classified
@@ -13219,12 +13218,14 @@ IT-L33-istsc_agis00100x,ISTRUZIONE SECONDARIA SUPERIORE - IS UGO FOSCOLO,google,
 IT-L33-istsc_fris001005,ISTRUZIONE SECONDARIA SUPERIORE - IST. ISTR. SUP. 'FILETICO',local-isp,iismartinofiletico.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_miis023008,ISTRUZIONE SECONDARIA SUPERIORE - IST.ISTR.SUP.G.CARDANO,google,iiscardano.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_gris00400r,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO ISTR.SUPERIORE - P.ALDI,google,pololiceale.edu.it,88,spf_softfail; mx_spf_match; provider_classified
+IT-L33-istsc_nais06700g,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO ISTRUZIONE SUPERIORE A.TORRENTE,independent,istorrente.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_nais06800b,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO SUPERIORE 'GENTILESCHI',local-isp,istitutosuperioregentileschi.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_mois00800b,ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO SUPERIORE STATALE'G. GALILEI',independent,galileimirandola.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_nais08300d,ISTRUZIONE SECONDARIA SUPERIORE - L.CL.ORAZIO FLACCO-PORTICI-,local-isp,liceoorazioflacco.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_fgis00800v,ISTRUZIONE SECONDARIA SUPERIORE - L.EINAUDI,google,einaudifoggia.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_ltis00600x,ISTRUZIONE SECONDARIA SUPERIORE - PACIFICI E DE MAGISTRIS,local-isp,istitutosuperioresezze.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_tois044009,ISTRUZIONE SECONDARIA SUPERIORE - PREVER,local-isp,prever.edu.it,88,spf_softfail; mx_spf_match; provider_classified
+IT-L33-istsc_alis00600n,ISTRUZIONE SECONDARIA SUPERIORE - VINCI NERVI FERMI,google,iisvincinervifermi.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_miis06200v,ISTRUZIONE SECONDARIA SUPERIORE ETTORE MAJORANA,google,iismajorana.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_rctf05000d,ITT 'Panella-Vallauri',local-isp,ittpanellavallauri.edu.it,88,spf_softfail; mx_spf_match; provider_classified
 IT-L33-ITTB,ITT M. Buonarroti,google,buonarroti.tn.it,88,spf_softfail; mx_spf_match; provider_classified
@@ -15366,7 +15367,7 @@ IT-L34-iras_058,I.R.ASP - Istituti Riuniti Azienda di Servizi alla Persona,local
 IT-L37-citl,I.T.L. S.p.A.,aruba,itlspa.it,90,spf_strict; mx_spf_match; provider_classified
 IT-L33-58PR4QPT,IC 39 LEOPARDI DORIA MINNITI,local-isp,ic39leopardidoriaminniti.edu.it,90,spf_strict; mx_spf_match; provider_classified
 IT-L33-istsc_rmic89300v,IC TIVOLI II - TIVOLI CENTRO,local-isp,ictivolidue.edu.it,90,spf_strict; mx_spf_match; provider_classified
-IT-SA-0BLX4BBP,INVESTIMENTI SPA,independent,investimentispa.it,90,spf_strict; mx_spf_match; provider_classified; smtp_suggests:microsoft
+IT-SA-0BLX4BBP,INVESTIMENTI SPA,independent,investimentispa.it,90,spf_strict; mx_spf_match; provider_classified
 IT-L34-cavai_vi,IPAB Centro Anziani Villa Aldina,local-isp,csvillaaldina.it,90,spf_strict; mx_spf_match; provider_classified
 IT-L34-ipabc_0,IPAB Villa Fiorita,aruba,ipabvillafiorita.it,90,spf_strict; mx_spf_match; provider_classified
 IT-L8-irccs_ls,IRCCS Lazzaro Spallanzani,microsoft,inmi.it,90,multiple_mx; spf_strict; independent_mx_with_cloud_spf; provider_classified; provider_via_gateway_spf; autodiscover_confirms
@@ -17469,6 +17470,7 @@ IT-L33-DBX773GY,"ISTITUTO COMPRENSIVO ""SAN GIUSEPPE - TANZI""",google,sangiusep
 IT-L33-istsc_riic82000e,"ISTITUTO COMPRENSIVO ""VALLE DEL VELINO""",google,icvalledelvelino.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_sric80500l,"ISTITUTO COMPRENSIVO ""VERGA-MARTOGLIO"" - SIRACUSA",google,icvergamartoglio.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_naic8b300n,ISTITUTO COMPRENSIVO '88 EDUARDO DE FILIPPO',google,ics88eduardodefilippo.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
+IT-L33-istsc_coic853004,ISTITUTO COMPRENSIVO 'IV NOVEMBRE' di Mariano Comense (Co),google,icmarianocomense.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_paic892001,ISTITUTO COMPRENSIVO 'Mattarella - Bonagia',google,icmattarellabonagia.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_ssic839007,ISTITUTO COMPRENSIVO 'SALVATORE FARINA',google,icfarina-sangiuseppe.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_fiic86000c,ISTITUTO COMPRENSIVO -  BEATO  ANGELICO,google,comprensivobeatoangelico.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
@@ -17871,7 +17873,6 @@ IT-L33-istsc_geic837008,ISTITUTO COMPRENSIVO - I.C. SESTRI EST,google,icsestries
 IT-L33-istsc_paic84800v,ISTITUTO COMPRENSIVO - I.C. SFERRACAVALLO-ONORATO,google,icsferracavallo.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_soic82000g,ISTITUTO COMPRENSIVO - I.C. SONDRIO - 'PAESI RETICI',google,icpaesiretici.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_paic8at00x,ISTITUTO COMPRENSIVO - I.C. SPERONE - PERTINI,google,icssperonepertini.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
-IT-L33-istsc_meic820009,ISTITUTO COMPRENSIVO - I.C. STEFANO D'ARRIGO VENETICO,google,icvenetico.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_coic817001,ISTITUTO COMPRENSIVO - I.C. TAVERNERIO,google,ictavernerio.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_tric80400t,ISTITUTO COMPRENSIVO - I.C. TERNI 'G.MARCONI',google,icmarconiterni.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_rmic8dk002,ISTITUTO COMPRENSIVO - I.C. TORRIMPIETRA,google,ictorrimpietra.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
@@ -18772,7 +18773,6 @@ IT-L33-istsc_csic83100t,"Istituto Comprensivo ""Don Bosco - V. Tieri""",google,i
 IT-L33-istsc_czic83000t,"Istituto Comprensivo ""Don G. Maraziti""",google,icmarcellinara.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_chic83400v,"Istituto Comprensivo ""Gabriele Rossetti"" Vasto",google,icrossettivasto.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-icbra,"Istituto Comprensivo ""Ilaria Alpi - Gino Strada""",google,istitutocomprensivobra2.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
-IT-L33-istsc_anic84500p,"Istituto Comprensivo ""Moro - Carloni""",google,icaldomorofabriano.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-EIFBJ21C,"Istituto Comprensivo ""P.N. Vaccina G. Lotti Della Vittoria""",google,scuolavaccina.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-icpp_,Istituto Comprensivo 'Principe di Piemonte',google,icprincipedipiemontemaglie.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istcomto,Istituto Comprensivo - 'Ilaria Alpi',google,icilariaalpitorino.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
@@ -19259,7 +19259,7 @@ IT-L33-istsc_leps03000x,LICEO SCIENTIFICO - LS G.C.VANINI,google,liceovanini.edu
 IT-L33-istsc_ctps040009,LICEO SCIENTIFICO - LS GALILEO GALILEI,google,liceogalileicatania.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_tvps04000q,LICEO SCIENTIFICO - LS GIUSEPPE BERTO,google,liceoberto.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_geps080004,LICEO SCIENTIFICO - LS L. LANFRANCONI,google,lanfranconi.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
-IT-L33-istsc_pcps02000t,LICEO SCIENTIFICO - LS LORENZO RESPIGHI,google,liceorespighi.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
+IT-L33-istsc_pcps02000t,LICEO SCIENTIFICO - LS LORENZO RESPIGHI,google,liceorespighi.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_tops070007,LICEO SCIENTIFICO - M. CURIE,google,curiepinerolo.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_pops02000g,LICEO SCIENTIFICO - N. COPERNICO,google,copernicoprato.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
 IT-L33-istsc_rmps12000g,LICEO SCIENTIFICO - PEANO (ROMA),google,liceopeanoroma.edu.it,93,multiple_mx; spf_softfail; mx_spf_match; provider_classified
@@ -19805,7 +19805,6 @@ IT-L44-LDZ70CSN,Assemblea Territoriale Idrica Trapani,google,ati.trapani.it,95,m
 IT-L44-aato2mca,Assemblea di Ambito territoriale ottimale n. 2 Marche centro - Ancona,microsoft,aato2.marche.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-SA-4UKVAZDH,Associazione Alto Bellunese,microsoft,galaltobellunese.com,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-L1-aasmc,Associazione Arena Sferisterio,microsoft,sferisterio.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
-IT-C17-cnpr,Associazione Cassa Nazionale di Previdenza ed Assistenza a favore dei Ragionieri e Periti Commerciali,microsoft,cassaragionieri.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-L37-acbfv_,Associazione Consorzi di Bonifica del F.V.G.,microsoft,assoconsorzibonificafvg.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-L18-adcct_ch,Associazione Dei Comuni del Comprensorio Trigno Sinello,microsoft,trignosinello.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-L37-KDPADR44,"Associazione Italiana per la Donazione di Organi, Tessuti e Cellule",microsoft,aido.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
@@ -19986,6 +19985,7 @@ IT-L34-crsp,Casa di Riposo Serse Panizzoni,microsoft,sersepanizzoni.it,95,spf_st
 IT-L34-crnp,Casa di Riposo di Noventa Padovana,microsoft,cdrnoventapadovana.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-L34-csasg,Casa di Soggiorno per Anziani San Giuseppe,microsoft,soggiornosangiuseppe.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-L33-clcc_063,Casoria 1 Ludovico da Casoria Centrale,microsoft,primoludovicodacasoria.edu.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
+IT-C17-cnpr,Cassa Nazionale di Previdenza ed Assistenza a favore dei Ragionieri Commercialisti e degli Esperti Contabili,microsoft,cassaragionieri.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-C3-ccse_058,Cassa per i servizi energetici e ambientali CSEA,microsoft,csea.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
 IT-L34-cata,Centro Assistenza Tschoegglberg APSP,regional-public,ahtschoegglberg.it,95,multiple_mx; spf_strict; mx_spf_match; provider_classified
 IT-L34-cdssv,Centro Dei Servizi Sociali Villa Resemini,infomaniak,villaresemini.it,95,spf_strict; mx_spf_match; provider_classified; autodiscover_confirms
