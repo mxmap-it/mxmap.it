@@ -51,8 +51,17 @@ jobs:
       # --- IT seed refresh: rebuild data/municipalities_it.json from IndicePA ---
       # --include-others è obbligatorio per non perdere scuole/ministeri/ordini
       # (senza flag scrive solo comuni/province/regioni).
+      # #37 — IndicePA a volte rifiuta la connessione (10/12 e 12/12/2026: l'intera
+      # nightly saltata). Non bloccante: fetch_indicepa scrive il seed solo dopo
+      # aver scaricato tutto, quindi in caso di errore resta il seed committato
+      # (al massimo di un giorno prima) e il resto della pipeline gira comunque.
       - name: Refresh IT seed from IndicePA
+        id: indicepa
+        continue-on-error: true
         run: uv run python3 scripts/fetch_indicepa.py --include-others
+      - name: Warn if IndicePA was unreachable (seed of the previous run kept)
+        if: steps.indicepa.outcome == 'failure'
+        run: echo "::warning::IndicePA non raggiungibile — uso il seed committato (data/municipalities_it.json)"
       - name: Seed invariants (no IT-COM-XXX collisions, all are Comuni)
         run: uv run pytest tests/test_seed_invariants.py -v
 
