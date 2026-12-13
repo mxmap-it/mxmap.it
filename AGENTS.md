@@ -82,6 +82,7 @@ One-prompt start: [`AGENT-QUICKSTART.md`](AGENT-QUICKSTART.md).
 | `data/eu_security/research*/` | EU Security Map directory: one JSON per country, with per-domain evidence |
 | `data.json`, `kpi.json`, `report.json` | Generated results (nightly) |
 | `docs/` | `STATE.md` (resume from scratch), `ROADMAP.md`, design docs |
+| `SNAPSHOTS.md` | Weekly complete public data snapshot: links + commands to replicate everything elsewhere |
 | `tests/` | pytest suite (`uv run pytest`) |
 
 ## Commands

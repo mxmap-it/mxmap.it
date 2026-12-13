@@ -71,6 +71,24 @@ The offline run is reproducible: on unchanged inputs `kpi.json` and
 | historicize, dcat | gated | activated only at run #1 (#4) |
 | indexnow | owner only | submits the live sitemap; not for contributors |
 
+## Weekly public snapshot (replicate everything elsewhere) — #40
+
+Every Sunday the server publishes a **complete** snapshot of all project data (DNS
+evidence cache, seeds, reports, history, queue, published artifacts) as deterministic
+`tar.zst` packs deduplicated by sha256 across weeks: `scripts/snapshot.py`
+(build / verify / gc / index), config `pipeline/snapshot.json`, wrapper
+`scripts/weekly_snapshot.sh` (25 GB free-space guard, keeps 3 weeks, tests before
+publishing). Links and replication commands: [`SNAPSHOTS.md`](../SNAPSHOTS.md).
+
+```bash
+curl -fsSLO https://visibilita.51-158-36-151.sslip.io/snapshots/mxmap/replica.sh
+bash replica.sh https://visibilita.51-158-36-151.sslip.io/snapshots/mxmap latest ./mxmap
+```
+
+Verified 2026-12-13: replica from the public URL → 1,149 files byte-identical, then
+clone at the snapshot commit + data overlay → 872 tests green, offline pipeline ok,
+`kpi.json` identical to the original.
+
 ## Add your own agent or stage
 
 1. Pick a task in `contrib/queue/QUEUE.md`, or propose a new stage in an issue.

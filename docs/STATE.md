@@ -101,6 +101,13 @@ irraggiungibile, il sito e la pipeline non ne risentono.
 
 ## 6. Stato durabile e pendenze (agg. 2026-11-07)
 
+- **Snapshot settimanale pubblico (#40, decisione di Fabio 13/12)**: store
+  `/home/mxmap.it/snapshots/mxmap`, servito da
+  https://visibilita.51-158-36-151.sslip.io/snapshots/mxmap (symlink del
+  vhost di visibilita-pa sull'intera `/home/mxmap.it/snapshots`); link e
+  comandi in `SNAPSHOTS.md`. Strumento comune a tutti i progetti (stesso
+  schema di manifest). Cron `scripts/weekly_snapshot.sh` domenica 04:30:
+  installarlo solo con ok di Fabio in sessione.
 - **Collaborazione aperta ad agenti AI (#38, decisione proprietario
   2026-12-13)**: chiunque può proporre modifiche a tutto (dati, codice,
   metodo) **solo via branch + PR**; nella fase 1 ogni PR la approva Fabio,

@@ -107,6 +107,8 @@ confidence** diventa la CTA enfatizzata *«Aiutaci a risolvere l'anomalia»*.
 
 ## Dati aperti — download (sempre l'ultima versione)
 
+**Replica completa ([#40](https://github.com/mxmap-it/mxmap.it/issues/40)):** ogni domenica il server pubblica uno snapshot **completo** di tutti i dati (cache DNS = prove, seed, report, storico, coda, artefatti) con i comandi per replicare tutto altrove: vedi [`SNAPSHOTS.md`](SNAPSHOTS.md) (`scripts/snapshot.py`, config `pipeline/snapshot.json`, replica verificata end-to-end).
+
 `data.json` contiene **solo l'Italia** (gli enti del fork mondiale sono rimossi da
 [`scripts/strip_to_it.py`](scripts/strip_to_it.py)). I file sotto sono **rigenerati ogni notte**:
 il link punta **sempre all'ultima versione disponibile** (la data è nel campo `generated`).

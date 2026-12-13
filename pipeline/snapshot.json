@@ -1,0 +1,22 @@
+{
+  "project": "mxmap",
+  "code_repo": "mxmap-it/mxmap.it",
+  "store": "/home/mxmap.it/snapshots/mxmap",
+  "public_url": "https://visibilita.51-158-36-151.sslip.io/snapshots/mxmap",
+  "include": [
+    "data", "history", "contrib", "dist", "eu-security", "topo",
+    "data.json", "kpi.json", "report.json", "data-summary.json", "data-detail.json", "data-regions.json",
+    "validation_report.json", "validation_report.csv"
+  ],
+  "append_only": [],
+  "exclude": ["*.pyc", "*/__pycache__/*", "*.lock", "*.pid", "*.part", "data.json.cleanup_backup"],
+  "external": [],
+  "pipeline_doc": "pipeline/PIPELINE.md",
+  "scrub_note": "Nessun dato personale nei dati (solo record DNS pubblici e domini di enti). Pulizia automatica comunque attiva: IP di uscita della linea di casa e chiavi private.",
+  "replica_steps": [
+    "# dati dello snapshot al loro posto nel clone (sovrascrivono quelli committati)",
+    "(cd ../mxmap && tar --exclude=.packs --exclude='manifest-*.json' -cf - .) | tar -xf -",
+    "uv sync --group dev && uv run pytest -q",
+    "uv run python3 pipeline/run.py   # ricostruisce dai dati tutti gli artefatti derivati (offline)"
+  ]
+}
