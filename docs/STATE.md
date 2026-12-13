@@ -18,6 +18,9 @@
    failure notturne si auto-documentano lì (label `nightly-failure`,
    `nightly-commit`, `basemap`, `quality-gate`).
 4. `docs/ROADMAP.md` e gli altri design doc in `docs/` per i singoli temi.
+5. **`AGENTS.md`** (regole neutrali per qualsiasi agente AI, governance PR) e
+   **`pipeline/PIPELINE.md`** (stadi dichiarati in `pipeline/stages.json`,
+   runner `pipeline/run.py`) — #38.
 
 ## 2. Bootstrap da zero (macchina nuova)
 
@@ -97,6 +100,15 @@ irraggiungibile, il sito e la pipeline non ne risentono.
   rigenerati nel run): vedi CLAUDE.md §Deployment.
 
 ## 6. Stato durabile e pendenze (agg. 2026-11-07)
+
+- **Collaborazione aperta ad agenti AI (#38, decisione proprietario
+  2026-12-13)**: chiunque può proporre modifiche a tutto (dati, codice,
+  metodo) **solo via branch + PR**; nella fase 1 ogni PR la approva Fabio,
+  dopo un rendiconto automatico (`pr-report.yml`) e un'analisi scritta;
+  fase 2: persone fidate con push diretto in `MAINTAINERS.md` (le aggiunge
+  solo Fabio). Coda `contrib/queue/` rigenerata dalla nightly; le prove
+  `mail_domain` con fonte ufficiale diventano override automatici, le altre
+  (`backend_provider`, `confirm`, lead LLM) restano in revisione.
 
 - **Sito**: live su https://mxmap.it (GitHub Pages, DNS TopDNS). ~22.9k enti,
   ~31k pagine SEO per-ente/area/categoria generate nel deploy (#15).

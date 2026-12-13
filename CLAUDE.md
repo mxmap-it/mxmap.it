@@ -13,6 +13,18 @@ durable pending items. Keep STATE.md updated when durable project state
 changes (decisions, pendings, architecture) — the CI `smoke` job is the daily
 proof that a virgin clone builds, tests and runs the pipeline.
 
+## Agents: AGENTS.md is the vendor-neutral entrypoint (#38)
+
+[`AGENTS.md`](AGENTS.md) holds the rules for **any** AI agent (and human) contributing,
+[`pipeline/PIPELINE.md`](pipeline/PIPELINE.md) + `pipeline/stages.json` the declared
+stages, [`contrib/README.md`](contrib/README.md) the work queue and evidence format.
+This file stays the deep project context. **Governance (owner, 2026-12-13):** external
+contributions only via branch + pull request, each approved by the owner after a
+review report (`.github/workflows/pr-report.yml` + `scripts/pr_report.py`) and a written
+analysis (see AGENTS.md § "How the owner reviews"); trusted people with direct push are
+listed in `MAINTAINERS.md`. When you add/rename a workflow step, declare it in
+`pipeline/stages.json` (enforced by `tests/test_pipeline_stages.py`).
+
 ## Working rules (owner's cross-cutting directives, valid without local memory)
 
 - **Bash, never PowerShell**; on Windows always `PYTHONUTF8=1` and

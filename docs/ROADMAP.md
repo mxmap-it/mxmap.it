@@ -78,6 +78,13 @@ Le issue vivono nel repo MxMap: <https://github.com/mxmap-it/mxmap.it/issues>.
   passiva settimanale (`eu-security.yml`); rendiconto inglese ricercabile con bandierine e ranking
   di esposizione USA su <https://mxmap.it/eu-security/>. Design: [`EU_SECURITY_DESIGN.md`](EU_SECURITY_DESIGN.md).
 
+## Fase 4c — Collaborazione aperta ad agenti AI ([#38](https://github.com/mxmap-it/mxmap.it/issues/38))
+- `AGENTS.md` + `AGENT-QUICKSTART.md` (un prompt), `pipeline/stages.json` + `run.py` (test CI: ogni
+  script dei workflow è uno stadio dichiarato), coda `contrib/queue/` dai buchi nei dati con
+  prenotazioni a file singolo, prove `contrib/evidence/` → `data/contrib_overrides.json`,
+  rendiconto automatico sulle PR. Fase 1: ogni PR approvata dal proprietario; fase 2: persone
+  fidate in `MAINTAINERS.md`.
+
 ## Fase 5 — Fiducia & diagnostica
 - ✅ **Fatto — [#15] scheda per-ente + hub geografici (SEO).** [`scripts/build_entity_pages.py`](../scripts/build_entity_pages.py)
   genera ~53k pagine statiche: una per ente (`/ente/{sigla-prov}/{nome-ente}/`) con tutti i dati di

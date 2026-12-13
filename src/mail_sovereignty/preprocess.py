@@ -734,6 +734,16 @@ def load_seed_data() -> dict[str, dict[str, str]]:
             if muni_id in municipalities:
                 municipalities[muni_id].update(override)
 
+    # Contributor evidence (#38): official-source mail domains validated by
+    # scripts/apply_evidence.py. Applied after the curated overrides.
+    contrib_path = DATA_DIR / "contrib_overrides.json"
+    if contrib_path.exists():
+        with open(contrib_path, encoding="utf-8") as f:
+            contrib_overrides = json.load(f)
+        for muni_id, override in contrib_overrides.items():
+            if muni_id in municipalities:
+                municipalities[muni_id].update(override)
+
     print(
         f"  Total: {len(municipalities)} municipalities, "
         f"{sum(1 for m in municipalities.values() if m['website'])} with domains"

@@ -63,6 +63,13 @@ jobs:
         continue-on-error: true
         run: uv run python3 scripts/enrich_from_aoo_uo.py
 
+      # #38 — prove dei contributori (contrib/evidence/*.jsonl) → overrides per
+      # preprocess. Non bloccante: prove invalide le ferma già la CI sulla PR;
+      # se qui fallisse resta il data/contrib_overrides.json committato.
+      - name: Apply contributor evidence (#38)
+        continue-on-error: true
+        run: uv run python3 scripts/apply_evidence.py
+
       # --- SCANSIONI NON-IT DISATTIVATE -------------------------------------
       # Il progetto attivo è l'Osservatorio italiano → data.json è IT-only
       # (vedi "Strip data.json to Italy only" + scripts/strip_to_it.py). Le
@@ -242,6 +249,10 @@ jobs:
         run: |
           sudo apt-get install -y -q fonts-dejavu-core >/dev/null || true
           uv run --with pillow python3 scripts/build_og_home.py
+      # #38 — coda di lavoro per i contributori, rigenerata dai buchi nei dati.
+      - name: Contributor work queue (#38)
+        continue-on-error: true
+        run: uv run python3 scripts/build_queue.py
       # --- Storicizzazione (F1) — DISATTIVATA finché non risolviamo le anomalie.
       # Il run #1 ufficiale dello storico dev'essere il primo scan su dati "da
       # rollout" (anomalie risolte), non un run sporco. Per attivarla: togliere
@@ -286,7 +297,8 @@ jobs:
                    data/reports/cleanup_invalid_mx_attributions.json data/reports/recover_it_unknowns_rejections.json \
                    data/reports/mx_discovery_stats.json data/reports/confidence_report.json data/reports/confidence_report.md \
                    data/reports/anomalies.json data/reports/anomalies.md \
-                   data/reports/it_by_cluster.json data/reports/it_by_cluster.txt data/reports/it_pa_centrale_table.json history og-home.png; do
+                   data/reports/it_by_cluster.json data/reports/it_by_cluster.txt data/reports/it_pa_centrale_table.json history og-home.png \
+                   data/contrib_overrides.json contrib/queue/tasks.jsonl contrib/queue/QUEUE.md; do
             [ -e "$p" ] && git add "$p"
           done
           git commit -m "chore: nightly data update" || { echo "niente di staged: esco pulito"; exit 0; }

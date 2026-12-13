@@ -591,3 +591,26 @@ class TestPreprocessStateFilter:
         assert data["total"] == 1
         assert "DE-09001" in data["municipalities"]
         assert "DE-01001" not in data["municipalities"]
+
+
+def test_load_seed_data_applies_contrib_overrides_after_curated(tmp_path, monkeypatch):
+    """#38: data/contrib_overrides.json is merged after data/overrides.json."""
+    import json as _json
+
+    import mail_sovereignty.preprocess as pp
+
+    seed = [{"id": "IT-X-1", "name": "Ente", "country": "IT", "domain": "old.it"}]
+    (tmp_path / "municipalities_it.json").write_text(_json.dumps(seed))
+    (tmp_path / "overrides.json").write_text(
+        _json.dumps({"IT-X-1": {"website": "curated.it"}})
+    )
+    (tmp_path / "contrib_overrides.json").write_text(
+        _json.dumps(
+            {"IT-X-1": {"website": "evidence.it"}, "IT-NOPE": {"website": "x.it"}}
+        )
+    )
+    monkeypatch.setattr(pp, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(pp, "SEED_FILES", {"IT": "municipalities_it.json"})
+    data = pp.load_seed_data()
+    assert data["IT-X-1"]["website"] == "evidence.it"
+    assert "IT-NOPE" not in data

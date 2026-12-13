@@ -1,0 +1,60 @@
+# #38 — Rendiconto automatico per la revisione delle pull request.
+# Su ogni PR: test, pipeline offline sul codice della PR, report (file per
+# categoria con le modifiche al metodo evidenziate, validazione delle prove,
+# effetto previsto dei nuovi domini con lookup MX, delta dei KPI) pubblicato
+# nel riepilogo del job, come artifact e — se il token lo consente (PR dallo
+# stesso repo) — come commento sulla PR. Non blocca nulla: il verdetto è del
+# proprietario. `pull_request` (non `pull_request_target`): il codice delle PR
+# da fork gira senza segreti e con token in sola lettura.
+name: PR report
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v7
+      - run: uv python install 3.13
+      - run: uv sync --group dev
+
+      - name: Tests
+        id: tests
+        continue-on-error: true
+        run: uv run pytest -q -p no:cacheprovider 2>&1 | tail -5
+
+      - name: Offline pipeline on the PR code
+        id: pipeline
+        continue-on-error: true
+        run: uv run python3 pipeline/run.py
+
+      - name: Build the review report
+        run: |
+          uv run python3 scripts/pr_report.py \
+            --base "origin/${{ github.base_ref }}" --head HEAD --dns \
+            --pytest-status "tests: ${{ steps.tests.outcome }} · offline pipeline: ${{ steps.pipeline.outcome }}" \
+            --out pr_report.md
+          cat pr_report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pr-report
+          path: pr_report.md
+
+      - name: Comment on the PR (same-repo PRs only)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head -c 60000 pr_report.md > body.md
+          gh pr comment "${{ github.event.pull_request.number }}" --body-file body.md --edit-last \
+            || gh pr comment "${{ github.event.pull_request.number }}" --body-file body.md
