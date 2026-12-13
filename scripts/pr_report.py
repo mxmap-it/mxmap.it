@@ -72,7 +72,7 @@ def main() -> int:
     changed = [p for p in git("diff", "--name-only", merge_base, a.head).split() if p]
     stat = git("diff", "--shortstat", merge_base, a.head).strip()
     cats = contrib.categorize_paths(changed)
-    commits = git("log", "--format=- %h %s (%an)", f"{merge_base}..{a.head}").strip()
+    commits = git("log", "--no-merges", "--format=- %h %s (%an)", f"{merge_base}..{a.head}").strip()
 
     L = ["# Contribution review report", ""]
     L += [f"Base `{merge_base[:10]}` → head `{git('rev-parse', '--short', a.head).strip()}` — {stat or 'no changes'}", ""]
