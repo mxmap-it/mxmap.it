@@ -42,6 +42,10 @@ Le issue vivono nel repo MxMap: <https://github.com/mxmap-it/mxmap.it/issues>.
 - **[#2] Software per un IndicePA ben manutenuto e bonificato** — misura autonoma della qualità del
   dato + cicli di segnalazione (PEC a enti e AgID). Riduce le anomalie (Fase 1) e sblocca dati
   comune/dominio puliti (Fase 2). **È la dipendenza più profonda.**
+- **[#42] Perimetro esteso: IndicePA esteso (indicepa-expand)** — misurare tutti i 2.213 soggetti
+  giuridici distinti di indicepa-expand (Transparency Monitor) fuori IndicePA, partecipate comprese,
+  indipendentemente dal criterio di trasparenza; segmento proprio, KPI di testa invariati finché il
+  proprietario non decide (D1–D4 nel ticket).
 
 ## Fase 4 — Irrobustire l'attendibilità
 - **[#5] Metodo basato su Email Bounce** — il *bounce-verifier* (già **progettato**,
