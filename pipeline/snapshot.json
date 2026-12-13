@@ -12,6 +12,7 @@
   "exclude": ["*.pyc", "*/__pycache__/*", "*.lock", "*.pid", "*.part", "data.json.cleanup_backup"],
   "external": [],
   "pipeline_doc": "pipeline/PIPELINE.md",
+  "retention_note": "Si tiene solo l'ultima settimana (decisione di Fabio, 13/12/2026): basta per la redistribuzione, e la storia dei dati è comunque su GitHub, dove la nightly committa i dati a ogni run riuscito (`git log -- data.json`). Per una settimana passata: clone del repo al commit di quella data.",
   "scrub_note": "Nessun dato personale nei dati (solo record DNS pubblici e domini di enti). Pulizia automatica comunque attiva: IP di uscita della linea di casa e chiavi private.",
   "replica_steps": [
     "# dati dello snapshot al loro posto nel clone (sovrascrivono quelli committati)",

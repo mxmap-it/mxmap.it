@@ -21,7 +21,7 @@ fi
 git pull -q --ff-only || echo "$(date -u +%FT%TZ) git pull non riuscito: snapshot del clone così com'è"
 nice -n 15 ionice -c3 uv run python3 scripts/snapshot.py build || exit 1
 nice -n 15 ionice -c3 uv run python3 scripts/snapshot.py verify || exit 1
-uv run python3 scripts/snapshot.py gc --keep "${KEEP_WEEKS:-3}"
+uv run python3 scripts/snapshot.py gc --keep "${KEEP_WEEKS:-1}"
 uv run python3 scripts/snapshot.py index --out SNAPSHOTS.md || exit 1
 if ! git diff --quiet -- SNAPSHOTS.md; then
   if uv run pytest -q -x -p no:cacheprovider > log/snapshot-pytest.log 2>&1; then

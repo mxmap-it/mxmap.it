@@ -21,5 +21,4 @@ interrompere e riprendere. Servono curl, sha256sum, zstd, tar e python3.
 |---|---|---:|---:|---|---|
 | 2026-W50 | 2026-12-13 | 0.05 GB | 28 | `33af04f880` | [manifest](https://visibilita.51-158-36-151.sslip.io/snapshots/mxmap/2026-W50/manifest.json) · [replica](https://visibilita.51-158-36-151.sslip.io/snapshots/mxmap/2026-W50/REPLICA.md) |
 
-Si tengono le ultime settimane; i pacchetti che non cambiano sono condivisi, quindi una settimana nuova occupa solo
-quello che è cambiato.
+Si tiene solo l'ultima settimana (decisione di Fabio, 13/12/2026): basta per la redistribuzione, e la storia dei dati è comunque su GitHub, dove la nightly committa i dati a ogni run riuscito (`git log -- data.json`). Per una settimana passata: clone del repo al commit di quella data.

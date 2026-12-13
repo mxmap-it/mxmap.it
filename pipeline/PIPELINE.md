@@ -77,8 +77,9 @@ Every Sunday the server publishes a **complete** snapshot of all project data (D
 evidence cache, seeds, reports, history, queue, published artifacts) as deterministic
 `tar.zst` packs deduplicated by sha256 across weeks: `scripts/snapshot.py`
 (build / verify / gc / index), config `pipeline/snapshot.json`, wrapper
-`scripts/weekly_snapshot.sh` (25 GB free-space guard, keeps 3 weeks, tests before
-publishing). Links and replication commands: [`SNAPSHOTS.md`](../SNAPSHOTS.md).
+`scripts/weekly_snapshot.sh` (25 GB free-space guard, keeps **only the latest week** —
+owner's decision 2026-12-13: enough for redistribution, data history is in git —
+tests before publishing). Links and replication commands: [`SNAPSHOTS.md`](../SNAPSHOTS.md).
 
 ```bash
 curl -fsSLO https://visibilita.51-158-36-151.sslip.io/snapshots/mxmap/replica.sh

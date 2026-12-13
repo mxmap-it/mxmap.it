@@ -472,6 +472,7 @@ def cmd_index(a, cfg: dict) -> int:
         rows.append(f"| {w} | {m['created'][:10]} | {m['total_bytes'] / 1e9:.2f} GB | {len(m['units'])} | "
                     f"`{m['code_commit'][:10]}` | [manifest]({url}/{w}/manifest.json) · [replica]({url}/{w}/REPLICA.md) |")
     latest = weeks[0] if weeks else "latest"
+    keep_note = cfg.get("retention_note", "Si tengono le ultime settimane; i pacchetti che non cambiano sono condivisi, quindi una settimana nuova occupa solo\nquello che è cambiato.")
     text = f"""# Snapshot settimanali dei dati
 
 Ogni domenica il progetto pubblica uno snapshot **completo** dei suoi dati, prove comprese: chiunque può scaricarlo e
@@ -495,8 +496,7 @@ interrompere e riprendere. Servono curl, sha256sum, zstd, tar e python3.
 |---|---|---:|---:|---|---|
 {chr(10).join(rows) if rows else "| — | | | | | |"}
 
-Si tengono le ultime settimane; i pacchetti che non cambiano sono condivisi, quindi una settimana nuova occupa solo
-quello che è cambiato.
+{keep_note}
 """
     Path(a.out).write_text(text, encoding="utf-8")
     print(f"{a.out}: {len(weeks)} settimane")
@@ -509,7 +509,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out", default=str(ROOT / "SNAPSHOTS.md"))
     ap.add_argument("--config", type=Path, default=ROOT / "pipeline" / "snapshot.json")
     ap.add_argument("--week", default="")
-    ap.add_argument("--keep", type=int, default=3)
+    ap.add_argument("--keep", type=int, default=1)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--no-probe", action="store_true", help="non chiede l'IP attuale al tunnel (test)")
     a = ap.parse_args(argv)

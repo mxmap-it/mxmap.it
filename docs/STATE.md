@@ -106,7 +106,8 @@ irraggiungibile, il sito e la pipeline non ne risentono.
   https://visibilita.51-158-36-151.sslip.io/snapshots/mxmap (symlink del
   vhost di visibilita-pa sull'intera `/home/mxmap.it/snapshots`); link e
   comandi in `SNAPSHOTS.md`. Strumento comune a tutti i progetti (stesso
-  schema di manifest). Cron `scripts/weekly_snapshot.sh` domenica 04:30:
+  schema di manifest). Si tiene solo l'ultima settimana (la storia dei
+  dati è in git). Cron `scripts/weekly_snapshot.sh` domenica 04:30:
   installarlo solo con ok di Fabio in sessione.
 - **Collaborazione aperta ad agenti AI (#38, decisione proprietario
   2026-12-13)**: chiunque può proporre modifiche a tutto (dati, codice,
