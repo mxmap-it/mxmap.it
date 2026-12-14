@@ -1142,7 +1142,7 @@
     "mx": [
      "mail.granpol.gov.ba"
     ],
-    "spf": "v=spf1 mx a:mail.granpol.gov.ba ip4:195.222.55.38 ip4:195.222.55.42 ip4:195.222.55.45 ip4:195.222.55.37 -all",
+    "spf": "v=spf1 mx a:mail.granpol.gov.ba ip4:195.222.55.38 ip4:195.222.55.45 ip4:195.222.55.37 -all",
     "provider": "local-isp",
     "reason": "MX (mail.granpol.gov.ba) hosted on Local ISP (BH Telecom (BA))",
     "mx_countries": [
@@ -1420,7 +1420,7 @@
      "mail1.vladars.net",
      "mail2.vladars.net"
     ],
-    "spf": "v=spf1 a mx mx:mail1.vladars.net mx:mail2.vladars.net ip4:89.111.234.24 ip4:89.111.234.62 -all",
+    "spf": "v=spf1 a mx ip4:89.111.234.24 ip4:89.111.234.62 -all",
     "provider": "independent",
     "reason": "MX (mail1.vladars.net, mail2.vladars.net) is self-hosted",
     "mx_countries": [
@@ -3217,8 +3217,8 @@
    "police.gov.cy"
   ],
   "primary_domain": "police.gov.cy",
-  "provider": "independent",
-  "reason": "MX (mail03.gov.cy) is self-hosted",
+  "provider": "local-isp",
+  "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
   "mx": [
    "mail03.gov.cy"
   ],
@@ -3233,8 +3233,8 @@
      "mail03.gov.cy"
     ],
     "spf": "v=spf1 ip4:212.31.118.0/24 include:spf.protection.outlook.com -all",
-    "provider": "independent",
-    "reason": "MX (mail03.gov.cy) is self-hosted",
+    "provider": "local-isp",
+    "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
     "mx_countries": [
      "CY"
     ]
@@ -3262,8 +3262,8 @@
    "police.gov.cy"
   ],
   "primary_domain": "police.gov.cy",
-  "provider": "independent",
-  "reason": "MX (mail03.gov.cy) is self-hosted",
+  "provider": "local-isp",
+  "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
   "mx": [
    "mail03.gov.cy"
   ],
@@ -3278,8 +3278,8 @@
      "mail03.gov.cy"
     ],
     "spf": "v=spf1 ip4:212.31.118.0/24 include:spf.protection.outlook.com -all",
-    "provider": "independent",
-    "reason": "MX (mail03.gov.cy) is self-hosted",
+    "provider": "local-isp",
+    "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
     "mx_countries": [
      "CY"
     ]
@@ -3328,8 +3328,8 @@
    "moi.gov.cy"
   ],
   "primary_domain": "moi.gov.cy",
-  "provider": "independent",
-  "reason": "MX (mail03.gov.cy) is self-hosted",
+  "provider": "local-isp",
+  "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
   "mx": [
    "mail03.gov.cy"
   ],
@@ -3344,8 +3344,8 @@
      "mail03.gov.cy"
     ],
     "spf": "v=spf1 ip4:212.31.118.0/24 include:spf.protection.outlook.com -all",
-    "provider": "independent",
-    "reason": "MX (mail03.gov.cy) is self-hosted",
+    "provider": "local-isp",
+    "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
     "mx_countries": [
      "CY"
     ]
@@ -3373,8 +3373,8 @@
    "mod.gov.cy"
   ],
   "primary_domain": "mod.gov.cy",
-  "provider": "independent",
-  "reason": "MX (mail03.gov.cy) is self-hosted",
+  "provider": "local-isp",
+  "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
   "mx": [
    "mail03.gov.cy"
   ],
@@ -3389,8 +3389,8 @@
      "mail03.gov.cy"
     ],
     "spf": "v=spf1 ip4:212.31.118.0/24 include:spf.protection.outlook.com -all",
-    "provider": "independent",
-    "reason": "MX (mail03.gov.cy) is self-hosted",
+    "provider": "local-isp",
+    "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
     "mx_countries": [
      "CY"
     ]
@@ -3586,8 +3586,8 @@
    "cd.moi.gov.cy"
   ],
   "primary_domain": "cd.moi.gov.cy",
-  "provider": "independent",
-  "reason": "MX (mail03.gov.cy) is self-hosted",
+  "provider": "local-isp",
+  "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
   "mx": [
    "mail03.gov.cy"
   ],
@@ -3602,8 +3602,8 @@
      "mail03.gov.cy"
     ],
     "spf": "v=spf1 ip4:212.31.118.0/24 include:spf.protection.outlook.com -all",
-    "provider": "independent",
-    "reason": "MX (mail03.gov.cy) is self-hosted",
+    "provider": "local-isp",
+    "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
     "mx_countries": [
      "CY"
     ]
@@ -3839,39 +3839,25 @@
    "mvcr.cz"
   ],
   "primary_domain": "mv.gov.cz",
-  "provider": "independent",
-  "reason": "MX (smtp-mvcr.gov.cz) is self-hosted",
-  "mx": [
-   "smtp-mvcr.gov.cz"
-  ],
-  "mx_countries": [
-   "CZ"
-  ],
+  "provider": "unknown",
+  "reason": "No MX records found",
+  "mx": [],
+  "mx_countries": [],
   "gateway": null,
   "scans": [
    {
     "domain": "mv.gov.cz",
-    "mx": [
-     "smtp-mvcr.gov.cz"
-    ],
-    "spf": "v=spf1 a:relay1-mvcr.gov.cz a:relay2-mvcr.gov.cz ip4:185.17.213.5 ip4:185.17.213.133 -all",
-    "provider": "independent",
-    "reason": "MX (smtp-mvcr.gov.cz) is self-hosted",
-    "mx_countries": [
-     "CZ"
-    ]
+    "mx": [],
+    "spf": "",
+    "provider": "unknown",
+    "reason": "No MX records found"
    },
    {
     "domain": "mvcr.cz",
-    "mx": [
-     "smtp-mvcr.gov.cz"
-    ],
-    "spf": "v=spf1 a:relay1-mvcr.gov.cz a:relay2-mvcr.gov.cz ip4:185.17.213.5 ip4:185.17.213.133 -all",
-    "provider": "independent",
-    "reason": "MX (smtp-mvcr.gov.cz) is self-hosted",
-    "mx_countries": [
-     "CZ"
-    ]
+    "mx": [],
+    "spf": "",
+    "provider": "unknown",
+    "reason": "No MX records found"
    }
   ],
   "domain_evidence": {
@@ -5910,6 +5896,7 @@
    "mxb-00338601.gslb.pphosted.com"
   ],
   "mx_countries": [
+   "GB",
    "US"
   ],
   "gateway": "proofpoint",
@@ -5925,6 +5912,7 @@
     "reason": "MX is proofpoint gateway; no primary signal identifies the backend (gateway_no_primary)",
     "gateway": "proofpoint",
     "mx_countries": [
+     "GB",
      "US"
     ]
    }
@@ -9441,7 +9429,7 @@
      "mailgw3.ei.gov.hu",
      "mailgw4.ei.gov.hu"
     ],
-    "spf": "v=spf1 ip4:84.206.49.11 ip4:84.206.49.22 ip4:84.206.49.23 ip4:84.206.49.24 ip4:171.19.1.136 ip4:195.228.168.219 ip4:84.206.131.148 -all",
+    "spf": "v=spf1 ip4:84.206.49.11 ip4:84.206.49.22 ip4:84.206.49.23 ip4:84.206.49.24 ip4:171.19.1.136 ip4:195.228.168.219 ip4:84.206.131.148 ip4:84.206.107.109 -all",
     "provider": "independent",
     "reason": "MX (mailgw1.ei.gov.hu, mailgw2.ei.gov.hu) is self-hosted",
     "mx_countries": [
@@ -10085,7 +10073,11 @@
     "reason": "MX record (dmr-is.mail.protection.outlook.com) matches Microsoft",
     "mx_countries": [
      "US"
-    ]
+    ],
+    "dkim": {
+     "selector1": "selector1-dmr-is._domainkey.governmentis.r-v1.dkim.mail.microsoft",
+     "selector2": "selector2-dmr-is._domainkey.governmentis.r-v1.dkim.mail.microsoft"
+    }
    }
   ],
   "domain_evidence": {
@@ -12692,15 +12684,13 @@
     "mx": [
      "smtp.google.com"
     ],
-    "spf": "v=spf1 include:spf.protection.outlook.com include:_spf.google.com ~all",
+    "spf": "v=spf1 include:_spf.google.com -all",
     "provider": "google",
     "reason": "MX record (smtp.google.com) matches Google",
     "mx_countries": [
      "US"
     ],
     "dkim": {
-     "selector1": "selector1-asc-gov-md._domainkey.agencycybersecurity.onmicrosoft.com",
-     "selector2": "selector2-asc-gov-md._domainkey.agencycybersecurity.onmicrosoft.com",
      "google": "google-workspace-dkim-txt"
     }
    }
@@ -20753,8 +20743,8 @@
    "dms.gov.cy"
   ],
   "primary_domain": "dms.gov.cy",
-  "provider": "independent",
-  "reason": "MX (mail03.gov.cy) is self-hosted",
+  "provider": "local-isp",
+  "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
   "mx": [
    "mail03.gov.cy"
   ],
@@ -20769,8 +20759,8 @@
      "mail03.gov.cy"
     ],
     "spf": "v=spf1 ip4:212.31.118.0/24 include:spf.protection.outlook.com ip4:65.52.136.102 ip4:65.52.137.91 ip4:65.52.137.92 ip4:65.52.136.29 ip4:54.240.54.152 ip4:93.109.208.71 ip4:213.7.240.56 -all",
-    "provider": "independent",
-    "reason": "MX (mail03.gov.cy) is self-hosted",
+    "provider": "local-isp",
+    "reason": "MX (mail03.gov.cy) hosted on Local ISP (CYTA (CY))",
     "mx_countries": [
      "CY"
     ]
@@ -22779,34 +22769,32 @@
   "provider": "unknown",
   "reason": "MX is mailcontrol gateway; no primary signal identifies the backend (gateway_no_primary)",
   "mx": [
+   "_dc-mx.33434235c5f8.eeae.gr",
+   "_dc-mx.50f31270ee26.eeae.gr",
+   "_dc-mx.6a933b8f7693.eeae.gr",
    "cust61469-1.in.mailcontrol.com",
-   "cust61469-2.in.mailcontrol.com",
-   "edge01.eeae.gr",
-   "email.eeae.gr",
-   "mail.eeae.gr"
+   "cust61469-2.in.mailcontrol.com"
   ],
   "mx_countries": [
-   "GB",
-   "GR"
+   "GB"
   ],
   "gateway": "mailcontrol",
   "scans": [
    {
     "domain": "eeae.gr",
     "mx": [
+     "_dc-mx.33434235c5f8.eeae.gr",
+     "_dc-mx.50f31270ee26.eeae.gr",
+     "_dc-mx.6a933b8f7693.eeae.gr",
      "cust61469-1.in.mailcontrol.com",
-     "cust61469-2.in.mailcontrol.com",
-     "edge01.eeae.gr",
-     "email.eeae.gr",
-     "mail.eeae.gr"
+     "cust61469-2.in.mailcontrol.com"
     ],
     "spf": "v=spf1 a mx include:mailcontrol.com include:servers.mcsv.net include:spfa.mailendo.com -all",
     "provider": "unknown",
     "reason": "MX is mailcontrol gateway; no primary signal identifies the backend (gateway_no_primary)",
     "gateway": "mailcontrol",
     "mx_countries": [
-     "GB",
-     "GR"
+     "GB"
     ]
    }
   ],

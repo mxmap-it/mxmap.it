@@ -2,18 +2,18 @@
  "n_entities": 539,
  "n_countries": 49,
  "overall": {
-  "national": 371,
+  "national": 370,
   "us": 134,
   "eu_other": 3,
   "other_foreign": 0,
-  "unknown": 31
+  "unknown": 32
  },
  "overall_pct": {
-  "national": 68.8,
+  "national": 68.6,
   "us": 24.9,
   "eu_other": 0.6,
   "other_foreign": 0.0,
-  "unknown": 5.8
+  "unknown": 5.9
  },
  "by_type": {
   "armed_forces": {
@@ -59,11 +59,11 @@
    "unknown": 7
   },
   "interior_ministry": {
-   "national": 31,
+   "national": 30,
    "us": 15,
    "eu_other": 1,
    "other_foreign": 0,
-   "unknown": 4
+   "unknown": 5
   },
   "other_natsec": {
    "national": 84,
@@ -294,14 +294,14 @@
   {
    "country": "CZ",
    "n": 11,
-   "classified": 11,
-   "national": 7,
+   "classified": 10,
+   "national": 6,
    "us": 4,
    "eu_other": 0,
    "other_foreign": 0,
-   "unknown": 0,
-   "us_exposure_pct": 36.4,
-   "national_pct": 63.6,
+   "unknown": 1,
+   "us_exposure_pct": 40.0,
+   "national_pct": 60.0,
    "ranking_eligible": true,
    "name": "Czechia",
    "group": "eu27"
@@ -818,7 +818,7 @@
   }
  ],
  "min_classified_for_ranking": 5,
- "generated_at": "2026-12-07T17:27:46Z",
+ "generated_at": "2026-12-14T23:08:38Z",
  "by_family": {
   "police": {
    "n_entities": 73,
@@ -3553,26 +3553,26 @@
    "n_entities": 53,
    "n_countries": 49,
    "overall": {
-    "national": 32,
+    "national": 31,
     "us": 16,
     "eu_other": 1,
     "other_foreign": 0,
-    "unknown": 4
+    "unknown": 5
    },
    "overall_pct": {
-    "national": 60.4,
+    "national": 58.5,
     "us": 30.2,
     "eu_other": 1.9,
     "other_foreign": 0.0,
-    "unknown": 7.5
+    "unknown": 9.4
    },
    "by_type": {
     "interior_ministry": {
-     "national": 31,
+     "national": 30,
      "us": 15,
      "eu_other": 1,
      "other_foreign": 0,
-     "unknown": 4
+     "unknown": 5
     },
     "other_natsec": {
      "national": 1,
@@ -3916,15 +3916,15 @@
     {
      "country": "CZ",
      "n": 1,
-     "classified": 1,
-     "national": 1,
+     "classified": 0,
+     "national": 0,
      "us": 0,
      "eu_other": 0,
      "other_foreign": 0,
-     "unknown": 0,
+     "unknown": 1,
      "us_exposure_pct": 0.0,
-     "national_pct": 100.0,
-     "ranking_eligible": true,
+     "national_pct": 0.0,
+     "ranking_eligible": false,
      "name": "Czechia",
      "group": "eu27"
     },
