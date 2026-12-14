@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-13T19:40:01Z",
+  "generated_at": "2026-12-14T21:25:22Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
     "n_entities": 22937,
-    "n_with_mx": 22315,
-    "coverage_pct": 94.28
+    "n_with_mx": 22316,
+    "coverage_pct": 94.29
   },
   "indices": {
     "isd": 53.25,
-    "cloud_act_pct": 46.16,
-    "n_classified": 21626
+    "cloud_act_pct": 46.17,
+    "n_classified": 21627
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 9985,
+      "count": 9987,
       "pct": 43.5,
       "label": "Extra-UE (CLOUD Act)"
     },
     "eu_non_it": {
-      "count": 125,
+      "count": 124,
       "pct": 0.5,
       "label": "Europeo (non italiano)"
     },
@@ -30,7 +30,7 @@
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1311,
+      "count": 1310,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -38,13 +38,13 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9768,
+      "count": 9769,
       "pct": 42.6,
       "sovereignty": "it"
     },
     {
       "name": "Google Workspace",
-      "count": 6216,
+      "count": 6218,
       "pct": 27.1,
       "sovereignty": "extra_eu"
     },
@@ -56,7 +56,7 @@
     },
     {
       "name": "Sconosciuto",
-      "count": 1311,
+      "count": 1310,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
@@ -68,13 +68,13 @@
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 853,
+      "count": 852,
       "pct": 3.7,
       "sovereignty": "it"
     },
     {
       "name": "Provider europeo",
-      "count": 125,
+      "count": 124,
       "pct": 0.5,
       "sovereignty": "eu_non_it"
     },
@@ -113,7 +113,7 @@
     {
       "cluster": "Consorzi e Unioni di enti locali",
       "n_entities": 1429,
-      "usa_pct": 19.2,
+      "usa_pct": 19.3,
       "dominant_provider": "Provider Italiano"
     },
     {
@@ -184,7 +184,7 @@
     }
   ],
   "confidence": {
-    "mean": 0.8087,
+    "mean": 0.8088,
     "high_pct": 88.1
   }
 }

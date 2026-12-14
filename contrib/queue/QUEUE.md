@@ -1,11 +1,11 @@
 # Work queue
 
-Generated 2026-12-13 by `scripts/build_queue.py` from the current data — do not edit by hand.
+Generated 2026-12-14 by `scripts/build_queue.py` from the current data — do not edit by hand.
 Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/README.md`.
 
 | Type | What | Open | Claimed | Evidence submitted | Done |
 |---|---|---:|---:|---:|---:|
-| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 626 | 0 | 0 | 0 |
+| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 625 | 0 | 0 | 0 |
 | `IT-BACKEND` | Find public evidence of the mailbox provider behind a security gateway | 685 | 0 | 0 | 0 |
 | `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 118 | 0 | 0 | 0 |
 | `EU-DOMAIN` | Document with an official source the mail domain of an EU security body | 114 | 0 | 0 | 0 |
@@ -22,9 +22,9 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-C14-odadfch` | Ordine Dottori Agronomi e Dottori Forestali della Provincia di Chieti | IT / Abruzzo | ordinechieti.conaf.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-odopla` | Ordine Delle Ostetriche della Provincia di L'Aquila | IT / Abruzzo | ordineostetricheaq.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C7-nscm` | Nuova Scuola Comunale di Musica | IT / Abruzzo | scuolamusicamontesilvano.it | cleared by is_legit gate: unrelated |
-| `IT-DOMAIN:IT-COM-066009` | Comune di Barisciano | IT / Abruzzo | comunebarisciano.it | search engine returned 1 candidates; none yielded MX |
-| `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | search engine returned 1 candidates; none yielded MX |
-| `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | search engine returned 1 candidates; none yielded MX |
+| `IT-DOMAIN:IT-COM-066009` | Comune di Barisciano | IT / Abruzzo | comunebarisciano.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
+| `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
+| `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066044` | Comune di Fossa | IT / Abruzzo | comunedifossa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-066093` | Comune di Scanno | IT / Abruzzo | comune.scanno.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066097` | Comune di Secinaro | IT / Abruzzo | secinaro.comnet-ra.it | cleared by is_legit gate: unrelated |
@@ -54,7 +54,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-L37-fccsa` | Tribuzio Mobility Srl | IT / Abruzzo | farmacomcsa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-L47-cslssaq` | Commissario Straordinario per La Sicurezza del Sistema Idrico del Gran | IT / Abruzzo | commissario.gransasso.gov.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-cdpid_ax` | Collegio Dei Periti Industriali e Dei Periti Industriali Laureati dell | IT / Basilicata | perindpotenza.it | cleared by is_legit gate: unrelated |
-| … | 586 more in tasks.jsonl | | | |
+| … | 585 more in tasks.jsonl | | | |
 
 ## IT-BACKEND — Find public evidence of the mailbox provider behind a security gateway
 
