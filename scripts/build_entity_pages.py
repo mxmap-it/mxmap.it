@@ -42,7 +42,8 @@ import build_sitemap  # noqa: E402  (sibling script: reuse core PAGES + _lastmod
 
 ROOT = Path(__file__).resolve().parent.parent
 BASE = "https://mxmap.it"
-OG_IMAGE = f"{BASE}/brand/og-image.png"
+OG_IMAGE = f"{BASE}/og-home.png"  # live data card (#44)
+OG_ALT = "Osservatorio Nazionale Sovranità Digitale: quota della PA italiana su provider email extra-UE e italiani, con i settori più esposti ai provider USA."
 GH_NEW = "https://github.com/mxmap-it/mxmap.it/issues/new"
 TG_GROUP = "https://t.me/+Ot-M_g0dkh1kMGI0"
 SOV4_LABELS = K.SOV4_LABELS
@@ -177,8 +178,14 @@ def shell(
 <meta property="og:title" content="{esc(og_title or title)}">
 <meta property="og:description" content="{esc(description)}">
 <meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="{esc(OG_ALT)}">
 <meta property="og:url" content="{esc(canonical)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{OG_IMAGE}">
+<meta name="twitter:image:alt" content="{esc(OG_ALT)}">
 <link rel="icon" type="image/svg+xml" href="/brand/favicon.svg">
 <link rel="stylesheet" href="/assets/ente.css">
 <script src="/assets/statistiche.js" defer></script>

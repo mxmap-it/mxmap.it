@@ -317,6 +317,7 @@ def page(data: dict) -> str:
 <meta name="description" content="Where Europe's police, intelligence, interior, defence and cybersecurity bodies host their email — and how many depend on US providers subject to the CLOUD Act.">
 <link rel="canonical" href="https://mxmap.it/eu-security/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
 <meta property="og:site_name" content="Osservatorio Nazionale Sovranità Digitale — mxmap.it">
 <meta property="og:url" content="https://mxmap.it/eu-security/">
 <meta property="og:title" content="{og_title}">
@@ -324,6 +325,7 @@ def page(data: dict) -> str:
 <meta property="og:image" content="https://mxmap.it/eu-security/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:alt" content="{og_alt}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{og_title}">

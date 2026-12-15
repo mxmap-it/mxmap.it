@@ -48,6 +48,13 @@ def font(kind: str, size: int) -> ImageFont.FreeTypeFont:
     return ImageFont.load_default(size)
 
 
+def fit(d: ImageDraw.ImageDraw, text: str, kind: str, size: int, max_w: int, min_size: int = 24) -> ImageFont.FreeTypeFont:
+    """Largest font <= size whose rendering of text fits max_w (never below min_size)."""
+    while size > min_size and d.textlength(text, font=font(kind, size)) > max_w:
+        size -= 1
+    return font(kind, size)
+
+
 def it_int(n: int) -> str:
     return f"{n:,}".replace(",", ".")
 
@@ -71,73 +78,51 @@ def main() -> int:
     im = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(im)
     pad = 56
+    # Thumbnail-legible (#44): nothing under 24 px, secondary lines dropped.
     for i, col in enumerate((IT_G, IT_W, IT_R)):
-        d.rectangle((pad + i * 34, 40, pad + i * 34 + 30, 46), fill=col)
-    d.text((pad, 58), "OSSERVATORIO NAZIONALE SOVRANITÀ DIGITALE", font=font("bold", 22), fill=US)
-    d.text((pad, 92), "Dove la PA italiana tiene la posta elettronica", font=font("bold", 42), fill=FG)
-    d.text(
-        (pad, 148),
-        f"{it_int(n)} enti pubblici · provider reale da analisi DNS · aggiornamento quotidiano",
-        font=font("regular", 23),
-        fill=MUT,
-    )
+        d.rectangle((pad + i * 34, 38, pad + i * 34 + 30, 44), fill=col)
+    d.text((pad, 56), "OSSERVATORIO NAZIONALE SOVRANITÀ DIGITALE", font=font("bold", 25), fill=US)
+    title = "Dove la PA italiana tiene la posta elettronica"
+    d.text((pad, 92), title, font=fit(d, title, "bold", 48, W - 2 * pad), fill=FG)
+    d.text((pad, 156), f"{it_int(n)} enti pubblici · analisi DNS quotidiana", font=font("regular", 28), fill=MUT)
 
-    y = 206
-    d.text((pad, y), it_pct(sov["extra_eu"]["pct"]), font=font("bold", 96), fill=US)
-    d.text((pad, y + 112), "su provider extra-UE", font=font("bold", 26), fill=FG)
-    d.text(
-        (pad, y + 146),
-        f"{it_int(sov['extra_eu']['count'])} enti · CLOUD Act USA",
-        font=font("regular", 21),
-        fill=MUT,
-    )
-    x2 = pad + 330
-    d.text((x2, y), it_pct(sov["it"]["pct"]), font=font("bold", 96), fill=NAT)
-    d.text((x2, y + 112), "su provider italiani", font=font("bold", 26), fill=FG)
-    d.text((x2, y + 146), f"{it_int(sov['it']['count'])} enti", font=font("regular", 21), fill=MUT)
+    y = 222
+    d.text((pad, y), it_pct(sov["extra_eu"]["pct"]), font=font("bold", 112), fill=US)
+    d.text((pad, y + 130), "su provider extra-UE", font=font("bold", 27), fill=FG)
+    d.text((pad, y + 170), f"{it_int(sov['extra_eu']['count'])} enti", font=font("regular", 26), fill=MUT)
+    x2 = pad + 372
+    d.text((x2, y), it_pct(sov["it"]["pct"]), font=font("bold", 112), fill=NAT)
+    d.text((x2, y + 130), "su provider italiani", font=font("bold", 27), fill=FG)
+    d.text((x2, y + 170), f"{it_int(sov['it']['count'])} enti", font=font("regular", 26), fill=MUT)
 
     d.text(
-        (pad, 420),
-        f"Provider europei {str(sov['eu_non_it']['pct']).replace('.', ',')}% · "
+        (pad, y + 232),
+        f"Europei {str(sov['eu_non_it']['pct']).replace('.', ',')}% · "
         f"non determinabili {str(sov['unknown']['pct']).replace('.', ',')}%",
-        font=font("regular", 21),
+        font=font("regular", 24),
         fill=MUT,
     )
-    d.text(
-        (pad, 460),
-        "Nuovo: la mappa della sicurezza europea",
-        font=font("bold", 20),
-        fill=FG,
-    )
-    d.text((pad, 488), "mxmap.it/eu-security", font=font("regular", 20), fill=US)
 
-    rx = 760
-    d.line((rx - 30, 206, rx - 30, 520), fill=LINE, width=2)
-    d.text((rx, 202), "Quota su provider USA", font=font("bold", 24), fill=FG)
-    bar_w = 260
-    for i, c in enumerate(top):
-        yy = 250 + i * 54
+    rx = 770
+    d.line((rx - 28, 214, rx - 28, 520), fill=LINE, width=2)
+    d.text((rx, 208), "Quota su provider USA", font=font("bold", 28), fill=FG)
+    bar_w = 270
+    for i, c in enumerate(top[:4]):
+        yy = 260 + i * 66
         name = SHORT.get(c["cluster"], c["cluster"])
-        if len(name) > 24:
-            name = name[:23] + "…"
-        d.text((rx, yy), name, font=font("regular", 21), fill=FG)
-        by = yy + 31
-        d.rounded_rectangle((rx, by, rx + bar_w, by + 9), radius=4, fill=LINE)
+        d.text((rx, yy), name, font=fit(d, name, "regular", 26, bar_w), fill=FG)
+        by = yy + 37
+        d.rounded_rectangle((rx, by, rx + bar_w, by + 11), radius=5, fill=LINE)
         w = int(bar_w * c["usa_pct"] / 100)
         if w > 0:
-            d.rounded_rectangle((rx, by, rx + w, by + 9), radius=4, fill=US)
-        d.text((rx + bar_w + 14, yy + 13), it_pct(c["usa_pct"]), font=font("bold", 22), fill=US)
+            d.rounded_rectangle((rx, by, rx + w, by + 11), radius=5, fill=US)
+        d.text((rx + bar_w + 14, yy + 16), it_pct(c["usa_pct"]), font=font("bold", 28), fill=US)
 
-    d.line((pad, 548, W - pad, 548), fill=LINE, width=2)
-    d.text(
-        (pad, 566),
-        "Misura passiva su DNS pubblico · dati aperti CC BY-SA 4.0",
-        font=font("regular", 21),
-        fill=MUT,
-    )
-    f_url = font("bold", 28)
+    d.line((pad, 544, W - pad, 544), fill=LINE, width=2)
+    d.text((pad, 562), "Dati aperti CC BY-SA 4.0", font=font("regular", 26), fill=MUT)
+    f_url = font("bold", 34)
     tw = d.textlength("mxmap.it", font=f_url)
-    d.text((W - pad - tw, 560), "mxmap.it", font=f_url, fill=FG)
+    d.text((W - pad - tw, 556), "mxmap.it", font=f_url, fill=FG)
 
     im.save(OUT, optimize=True)
     print(f"wrote {OUT} ({OUT.stat().st_size // 1024} KB)")

@@ -61,90 +61,74 @@ def main() -> int:
     d = ImageDraw.Draw(im)
     pad = 56
 
-    d.text((pad, 44), "EU SECURITY MAIL MAP", font=font("bold", 22), fill=US)
-    d.text(
-        (pad, 78),
-        "Where Europe's security bodies host their email",
-        font=font("bold", 44),
-        fill=FG,
-    )
-    d.text(
-        (pad, 138),
-        f"Police, intelligence, defence, border & cyber agencies — {n} bodies in "
-        f"{n_countries} countries + EU",
-        font=font("regular", 24),
-        fill=MUT,
-    )
+    # Thumbnail-legible (#44): title must fit, nothing under 22 px.
+    def fit(text: str, kind: str, size: int, max_w: int, min_size: int = 22):
+        while size > min_size and d.textlength(text, font=font(kind, size)) > max_w:
+            size -= 1
+        return font(kind, size)
 
-    # Statistiche principali
-    y = 200
-    d.text((pad, y), f"{us_pct}%", font=font("bold", 96), fill=US)
-    d.text((pad, y + 112), "on US providers", font=font("bold", 26), fill=FG)
-    d.text((pad, y + 146), f"{us} bodies · US CLOUD Act", font=font("regular", 21), fill=MUT)
-    x2 = pad + 330
-    d.text((x2, y), f"{nat_pct}%", font=font("bold", 96), fill=NAT)
-    d.text((x2, y + 112), "national jurisdiction", font=font("bold", 26), fill=FG)
-    d.text((x2, y + 146), f"{nat} bodies", font=font("regular", 21), fill=MUT)
+    d.text((pad, 40), "EU SECURITY MAIL MAP", font=font("bold", 25), fill=US)
+    title = "Where Europe's security bodies host their email"
+    d.text((pad, 76), title, font=fit(title, "bold", 48, W - 2 * pad), fill=FG)
+    sub = f"{n} police, intelligence, defence, border & cyber bodies · {n_countries} countries + EU"
+    d.text((pad, 140), sub, font=fit(sub, "regular", 27, W - 2 * pad), fill=MUT)
 
-    # Sintesi per settore (quota USA sui classificati)
+    y = 196
+    d.text((pad, y), f"{us_pct}%", font=font("bold", 104), fill=US)
+    d.text((pad, y + 120), "on US providers", font=font("bold", 27), fill=FG)
+    d.text((pad, y + 158), f"{us} bodies", font=font("regular", 25), fill=MUT)
+    x2 = pad + 345
+    d.text((x2, y), f"{nat_pct}%", font=font("bold", 104), fill=NAT)
+    d.text((x2, y + 120), "national jurisdiction", font=font("bold", 27), fill=FG)
+    d.text((x2, y + 158), f"{nat} bodies", font=font("regular", 25), fill=MUT)
+
+    # US share by sector: 4 most exposed sectors, larger tiles
     fam_label = {
         "police": "Police",
         "defence": "Defence",
-        "intelligence": "Intelligence",
+        "intelligence": "Intel",
         "border": "Border",
         "interior_justice": "Interior",
         "cyber": "Cyber",
-        "civil_other": "Civil prot.",
+        "civil_other": "Civil",
     }
-    d.text((pad, 404), "US share by sector", font=font("bold", 22), fill=FG)
-    cw, ch, gap = 88, 74, 6
-    for i, (fam, fk) in enumerate(k.get("by_family", {}).items()):
+    fams = []
+    for fam, fk in k.get("by_family", {}).items():
         c_cls = fk["n_entities"] - fk["overall"]["unknown"]
-        pct = round(100 * fk["overall"]["us"] / c_cls) if c_cls else 0
+        fams.append((round(100 * fk["overall"]["us"] / c_cls) if c_cls else 0, fam))
+    fams.sort(key=lambda t: -t[0])
+    cw, ch, gap = 152, 86, 10
+    for i, (pct, fam) in enumerate(fams[:4]):
         cx = pad + i * (cw + gap)
-        d.rounded_rectangle((cx, 440, cx + cw, 440 + ch), radius=10, fill=LINE)
-        f_p = font("bold", 28)
+        d.rounded_rectangle((cx, 412, cx + cw, 412 + ch), radius=12, fill=LINE)
+        f_p = font("bold", 34)
         t = f"{pct}%"
-        d.text((cx + (cw - d.textlength(t, font=f_p)) / 2, 448), t, font=f_p, fill=US)
-        f_l = font("regular", 15)
+        d.text((cx + (cw - d.textlength(t, font=f_p)) / 2, 420), t, font=f_p, fill=US)
+        f_l = font("regular", 23)
         lab = fam_label.get(fam, fam)
-        d.text((cx + (cw - d.textlength(lab, font=f_l)) / 2, 488), lab, font=f_l, fill=MUT)
+        d.text((cx + (cw - d.textlength(lab, font=f_l)) / 2, 463), lab, font=f_l, fill=FG)
 
-    # Classifica più esposti
-    rx = 760
-    d.line((rx - 30, 200, rx - 30, 520), fill=LINE, width=2)
-    d.text((rx, 196), "Highest US exposure", font=font("bold", 24), fill=FG)
-    bar_w = 260
-    for i, c in enumerate(top):
-        yy = 246 + i * 54
+    rx = 770
+    d.line((rx - 28, 200, rx - 28, 520), fill=LINE, width=2)
+    d.text((rx, 194), "Highest US exposure", font=font("bold", 28), fill=FG)
+    bar_w = 270
+    for i, c in enumerate(top[:4]):
+        yy = 246 + i * 66
         name = c.get("name", c["country"])
-        if len(name) > 16:
-            name = name[:15] + "…"
-        d.text((rx, yy), name, font=font("regular", 22), fill=FG)
-        by = yy + 32
-        d.rounded_rectangle((rx, by, rx + bar_w, by + 9), radius=4, fill=LINE)
+        d.text((rx, yy), name, font=fit(name, "regular", 26, bar_w), fill=FG)
+        by = yy + 37
+        d.rounded_rectangle((rx, by, rx + bar_w, by + 11), radius=5, fill=LINE)
         w = int(bar_w * c["us_exposure_pct"] / 100)
         if w > 0:
-            d.rounded_rectangle((rx, by, rx + w, by + 9), radius=4, fill=US)
-        d.text(
-            (rx + bar_w + 14, yy + 14),
-            f"{c['us_exposure_pct']:.0f}%",
-            font=font("bold", 22),
-            fill=US,
-        )
+            d.rounded_rectangle((rx, by, rx + w, by + 11), radius=5, fill=US)
+        d.text((rx + bar_w + 12, yy + 16), f"{c['us_exposure_pct']:.0f}%", font=font("bold", 28), fill=US)
 
-    # Piè di pagina
-    d.line((pad, 548, W - pad, 548), fill=LINE, width=2)
-    d.text(
-        (pad, 566),
-        "Passive public-DNS measurement · weekly update · open data CC BY-SA",
-        font=font("regular", 21),
-        fill=MUT,
-    )
+    d.line((pad, 544, W - pad, 544), fill=LINE, width=2)
+    d.text((pad, 562), "Open data CC BY-SA · weekly update", font=font("regular", 26), fill=MUT)
     url = "mxmap.it/eu-security"
-    f_url = font("bold", 26)
+    f_url = font("bold", 32)
     tw = d.textlength(url, font=f_url)
-    d.text((W - pad - tw, 562), url, font=f_url, fill=FG)
+    d.text((W - pad - tw, 557), url, font=f_url, fill=FG)
 
     im.save(OUT, optimize=True)
     print(f"wrote {OUT} ({OUT.stat().st_size // 1024} KB)")
