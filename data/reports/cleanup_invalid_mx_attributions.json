@@ -1,5 +1,5 @@
 {
-  "n_purged": 504,
+  "n_purged": 505,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -1773,17 +1773,6 @@
       "old_reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
     },
     {
-      "id": "IT-CONS-cbsap",
-      "name": "Consorzio Bassa Sabina Acqua Peschiera",
-      "codice_ipa": "cbsap",
-      "seed_domain": "consorzioacquapeschiera.it",
-      "claimed_domain": "galsabina.com",
-      "reject_reason": "unrelated",
-      "old_mx": "localhost",
-      "old_provider": "independent",
-      "old_reason": "MX (localhost) is self-hosted"
-    },
-    {
       "id": "IT-CONS-cccfgnf",
       "name": "Consorzio Cimiteriale Fra I Comuni di Frattamaggiore Grumo Nevano e Frattaminore",
       "codice_ipa": "cccfgnf",
@@ -1949,6 +1938,17 @@
       "old_reason": "MX record (es1.gvcc.net, es2.gvcc.net) matches Italian regional public ICT"
     },
     {
+      "id": "IT-L1-asbucry",
+      "name": "Amministrazione Separata Beni Usi Civici Oris",
+      "codice_ipa": "asbucry",
+      "seed_domain": "data.gvcc.net",
+      "claimed_domain": "comune.lasa.bz.it",
+      "reject_reason": "unrelated",
+      "old_mx": "es1.gvcc.net",
+      "old_provider": "regional-public",
+      "old_reason": "MX record (es1.gvcc.net, es2.gvcc.net) matches Italian regional public ICT"
+    },
+    {
       "id": "IT-L1-asbucter",
       "name": "Amministrazione Separata Beni Usi Civici di Termon",
       "codice_ipa": "asbucter",
@@ -1958,6 +1958,17 @@
       "old_mx": "mx.comunecampodenno.it",
       "old_provider": "aruba",
       "old_reason": "MX (mx.comunecampodenno.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)"
+    },
+    {
+      "id": "IT-L1-asbucua",
+      "name": "Amministrazione Separata Beni Usi Civici di Ultimo-Alsago",
+      "codice_ipa": "asbucua",
+      "seed_domain": "data.gvcc.net",
+      "claimed_domain": "comune.malles.bz.it",
+      "reject_reason": "unrelated",
+      "old_mx": "es1.gvcc.net",
+      "old_provider": "regional-public",
+      "old_reason": "MX record (es1.gvcc.net, es2.gvcc.net) matches Italian regional public ICT"
     },
     {
       "id": "IT-L1-asbucval",
@@ -3254,8 +3265,8 @@
       "claimed_domain": "comune.raiano.aq.it",
       "reject_reason": "unrelated",
       "old_mx": "mail.comune.raiano.aq.it",
-      "old_provider": "aruba",
-      "old_reason": "MX (mail.comune.raiano.aq.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)"
+      "old_provider": "independent",
+      "old_reason": "MX (mail.comune.raiano.aq.it) is self-hosted"
     },
     {
       "id": "IT-L18-uva",
@@ -3947,8 +3958,8 @@
       "claimed_domain": "comune.paterno.ct.it",
       "reject_reason": "unrelated",
       "old_mx": "mail.comune.paterno.ct.it",
-      "old_provider": "local-isp",
-      "old_reason": "MX (mail.comune.paterno.ct.it) hosted on Local ISP (Fastweb (IT))"
+      "old_provider": "independent",
+      "old_reason": "MX (mail.comune.paterno.ct.it) is self-hosted"
     },
     {
       "id": "IT-L34-isalt",

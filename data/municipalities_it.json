@@ -7121,7 +7121,9 @@
     "district": "Cosenza",
     "domain": "comuneaprigliano.it",
     "osm_relation_id": 39838,
-    "domain_fallbacks": [],
+    "domain_fallbacks": [
+      "pec.comuneaprigliano.it"
+    ],
     "ipa_codice_ipa": "c_a340",
     "ipa_codice_categoria": "L6",
     "ipa_codice_istat": "10700937",
@@ -31655,7 +31657,10 @@
     "district": "Como",
     "domain": "comune.ceranodintelvi.co.it",
     "osm_relation_id": 46490,
-    "domain_fallbacks": [],
+    "domain_fallbacks": [
+      "comune.ceranodintelvi.it",
+      "comune.ceranodintelvi.it.co.it"
+    ],
     "ipa_codice_ipa": "C_C482",
     "ipa_codice_categoria": "L6",
     "ipa_codice_istat": "709065",
@@ -65764,9 +65769,7 @@
     "district": "Alessandria",
     "domain": "comune.montecastello.al.it",
     "osm_relation_id": 43859,
-    "domain_fallbacks": [
-      "pec.comune.montecastello.al.it"
-    ],
+    "domain_fallbacks": [],
     "ipa_codice_ipa": "c_f455",
     "ipa_codice_categoria": "L6",
     "ipa_codice_istat": "11119015",
@@ -216649,8 +216652,7 @@
     "domain": "liceosabin.edu.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
-      "istruzione.it",
-      "liceosabin.eu"
+      "istruzione.it"
     ],
     "ipa_codice_ipa": "istsc_bops04000p",
     "ipa_codice_categoria": "L33",
@@ -218298,8 +218300,7 @@
     "domain": "iccastelcovati.edu.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
-      "istruzione.it",
-      "gmail.com"
+      "istruzione.it"
     ],
     "ipa_codice_ipa": "istsc_bsic86200l",
     "ipa_codice_categoria": "L33",
@@ -233134,7 +233135,7 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "icpascoliforgione.it",
+    "domain": "pascolifmelchiondadb.edu.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
       "istruzione.it"
@@ -265840,7 +265841,7 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "trasparenza-pa.net",
+    "domain": "liceocannizzaropalermo.edu.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
       "istruzione.it"
@@ -267322,7 +267323,7 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "primoicpadova.edu.it",
+    "domain": "primoicpadova.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
       "istruzione.it"
@@ -279621,23 +279622,6 @@
     "ipa_codice_categoria": "L33",
     "ipa_codice_istat": null,
     "ipa_codice_comune_istat": "057059",
-    "domain_source": "sito_istituzionale"
-  },
-  {
-    "id": "IT-L33-istsc_rmee220001",
-    "name": "DIREZIONE DIDATTICA - CIAMPINO I - V. BACHELET",
-    "country": "IT",
-    "region": null,
-    "district": null,
-    "domain": "1circolociampino.edu.it",
-    "osm_relation_id": null,
-    "domain_fallbacks": [
-      "istruzione.it"
-    ],
-    "ipa_codice_ipa": "istsc_rmee220001",
-    "ipa_codice_categoria": "L33",
-    "ipa_codice_istat": null,
-    "ipa_codice_comune_istat": "058118",
     "domain_source": "sito_istituzionale"
   },
   {
@@ -295333,23 +295317,6 @@
       "istruzione.it"
     ],
     "ipa_codice_ipa": "istsc_toee00400r",
-    "ipa_codice_categoria": "L33",
-    "ipa_codice_istat": null,
-    "ipa_codice_comune_istat": "001272",
-    "domain_source": "sito_istituzionale"
-  },
-  {
-    "id": "IT-L33-istsc_toee01400b",
-    "name": "DIREZIONE DIDATTICA - COLLODI",
-    "country": "IT",
-    "region": null,
-    "district": null,
-    "domain": "scuolaelementarecolloditorino.edu.it",
-    "osm_relation_id": null,
-    "domain_fallbacks": [
-      "istruzione.it"
-    ],
-    "ipa_codice_ipa": "istsc_toee01400b",
     "ipa_codice_categoria": "L33",
     "ipa_codice_istat": null,
     "ipa_codice_comune_istat": "001272",
@@ -312031,6 +311998,23 @@
     "ipa_codice_categoria": "L33",
     "ipa_codice_istat": null,
     "ipa_codice_comune_istat": "083086",
+    "domain_source": "sito_istituzionale"
+  },
+  {
+    "id": "IT-L33-K6RYEHEA",
+    "name": "ISTITUTO COMPRENSIVO VILLABATE 1",
+    "country": "IT",
+    "region": null,
+    "district": null,
+    "domain": "icvillabate1.edu.it",
+    "osm_relation_id": null,
+    "domain_fallbacks": [
+      "istruzione.it"
+    ],
+    "ipa_codice_ipa": "K6RYEHEA",
+    "ipa_codice_categoria": "L33",
+    "ipa_codice_istat": null,
+    "ipa_codice_comune_istat": "082079",
     "domain_source": "sito_istituzionale"
   },
   {
@@ -338724,6 +338708,21 @@
     "ipa_codice_categoria": "L37",
     "ipa_codice_istat": null,
     "ipa_codice_comune_istat": "093025",
+    "domain_source": "sito_istituzionale"
+  },
+  {
+    "id": "IT-L37-MLV2OU6Q",
+    "name": "ENTE NAZIONALE DI ASSISTENZA AL CITTADINO - ENAC",
+    "country": "IT",
+    "region": null,
+    "district": null,
+    "domain": "patronatoenac.it",
+    "osm_relation_id": null,
+    "domain_fallbacks": [],
+    "ipa_codice_ipa": "MLV2OU6Q",
+    "ipa_codice_categoria": "L37",
+    "ipa_codice_istat": null,
+    "ipa_codice_comune_istat": "058091",
     "domain_source": "sito_istituzionale"
   },
   {

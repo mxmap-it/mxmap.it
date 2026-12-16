@@ -5,9 +5,9 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 
 | Type | What | Open | Claimed | Evidence submitted | Done |
 |---|---|---:|---:|---:|---:|
-| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 625 | 0 | 0 | 0 |
+| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 627 | 0 | 0 | 0 |
 | `IT-BACKEND` | Find public evidence of the mailbox provider behind a security gateway | 685 | 0 | 0 | 0 |
-| `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 118 | 0 | 0 | 0 |
+| `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 119 | 0 | 0 | 0 |
 | `EU-DOMAIN` | Document with an official source the mail domain of an EU security body | 114 | 0 | 0 | 0 |
 
 ## IT-DOMAIN — Find the official mail domain of an Italian PA entity with no MX
@@ -26,6 +26,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066044` | Comune di Fossa | IT / Abruzzo | comunedifossa.it | cleared by is_legit gate: unrelated |
+| `IT-DOMAIN:IT-COM-066093` | Comune di Scanno | IT / Abruzzo | comune.scanno.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066097` | Comune di Secinaro | IT / Abruzzo | secinaro.comnet-ra.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-067021` | Comune di Corropoli | IT / Abruzzo | comune.corropoli.te.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-067023` | Comune di Crognaleto | IT / Abruzzo | comune.crognaleto.te.it | cleared by is_legit gate: unrelated |
@@ -53,8 +54,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-L37-fccsa` | Tribuzio Mobility Srl | IT / Abruzzo | farmacomcsa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-L47-cslssaq` | Commissario Straordinario per La Sicurezza del Sistema Idrico del Gran | IT / Abruzzo | commissario.gransasso.gov.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-cdpid_ax` | Collegio Dei Periti Industriali e Dei Periti Industriali Laureati dell | IT / Basilicata | perindpotenza.it | cleared by is_legit gate: unrelated |
-| `IT-DOMAIN:IT-C14-cida_076` | Collegio Interprovinciale degli Agrotecnici e degli Agrotecnici Laurea | IT / Basilicata | agrotecnicipotenzamatera.wordpress.com | cleared by is_legit gate: unrelated |
-| … | 585 more in tasks.jsonl | | | |
+| … | 587 more in tasks.jsonl | | | |
 
 ## IT-BACKEND — Find public evidence of the mailbox provider behind a security gateway
 
@@ -107,6 +107,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | Task id | Entity | Country/region | Domain | Hint |
 |---|---|---|---|---|
 | `IT-VERIFY:IT-C14-odmc_069` | Ordine Dei Medici Chirurghi e Degli Odontoiatri della Provincia di Chi | IT / Abruzzo | omceoch.it | MX is hornetsecurity gateway; autodiscover points to aruba |
+| `IT-VERIFY:IT-COM-068046` | Comune di Villa Celiera | IT / Abruzzo | ww.comune.villaceliera.pe.it | MX (mail.comune.villaceliera.pe.it) is self-hosted |
 | `IT-VERIFY:IT-L33-istsc_chpm02000g` | ISTITUTO MAGISTRALE - I. GONZAGA | IT / Abruzzo | magistralechieti.edu.it | MX is gecomail vendor relay; mail managed by the PA vendor (no primary cloud signal) |
 | `IT-VERIFY:IT-SA-7P9NB79B` | ARAP SERVIZI S.R.L. | IT / Abruzzo | arapservizi.it | MX is ilger gateway; autodiscover points to aruba |
 | `IT-VERIFY:IT-L18-udcac` | Unione Dei Comuni Antico Clanis | IT / Campania | unioneanticoclanis.it | MX (mail.parktons.com) is self-hosted |
@@ -145,8 +146,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-VERIFY:IT-L33-istsc_riic806008` | ISTITUTO COMPRENSIVO - LEONESSA | IT / Lazio | istitutocomprensivodileonessa.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
 | `IT-VERIFY:IT-L33-istsc_rmic892003` | ISTITUTO COMPRENSIVO - IC V. PACIFICI | IT / Lazio | tivoli4pacifici.edu.it | MX is gecomail gateway; autodiscover points to aruba |
 | `IT-VERIFY:IT-L33-istsc_rmic8c3007` | Istituto Comprensivo di Frascati | IT / Lazio | icdifrascati.edu.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
-| `IT-VERIFY:IT-L43-isl_058` | Istituto Superiore per Le Industrie Artistiche di Roma | IT / Lazio | isiaroma.it | MX (_dc-mx.36a27af53e79.isiaroma.it) is local gateway; DKIM reveals google backend |
-| … | 78 more in tasks.jsonl | | | |
+| … | 79 more in tasks.jsonl | | | |
 
 ## EU-DOMAIN — Document with an official source the mail domain of an EU security body
 

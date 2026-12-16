@@ -8,23 +8,23 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 
 | fascia | enti | % |
 |---|---:|---:|
-| 0.90-1.00 (molto alta) | 12138 | 52.9% |
-| 0.80-0.89 (alta) | 8067 | 35.2% |
+| 0.90-1.00 (molto alta) | 12136 | 52.9% |
+| 0.80-0.89 (alta) | 8066 | 35.2% |
 | 0.60-0.79 (media) | 1303 | 5.7% |
-| 0.01-0.59 (bassa) | 118 | 0.5% |
-| 0.00 (nulla / unknown) | 1310 | 5.7% |
+| 0.01-0.59 (bassa) | 119 | 0.5% |
+| 0.00 (nulla / unknown) | 1312 | 5.7% |
 
 ## 2. Confidenza media per provider
 
 | provider | enti | confidenza media | min | max |
 |---|---:|---:|---:|---:|
 | google | 6216 | 0.871 | 0.44 | 0.94 |
-| aruba | 5106 | 0.885 | 0.40 | 0.90 |
-| microsoft | 2955 | 0.923 | 0.44 | 0.98 |
-| pa-contractor-private | 2395 | 0.744 | 0.40 | 0.80 |
-| local-isp | 1534 | 0.801 | 0.80 | 0.90 |
-| unknown | 1310 | 0.000 | 0.00 | 0.00 |
-| regional-public | 895 | 0.866 | 0.80 | 0.90 |
+| aruba | 5105 | 0.885 | 0.40 | 0.90 |
+| microsoft | 2957 | 0.923 | 0.44 | 0.98 |
+| pa-contractor-private | 2396 | 0.744 | 0.40 | 0.80 |
+| local-isp | 1532 | 0.801 | 0.80 | 0.90 |
+| unknown | 1312 | 0.000 | 0.00 | 0.00 |
+| regional-public | 893 | 0.866 | 0.80 | 0.90 |
 | independent | 852 | 0.715 | 0.50 | 0.80 |
 | istruzione-miur-tenant | 805 | 0.980 | 0.98 | 0.98 |
 | register-it | 663 | 0.800 | 0.80 | 0.90 |
@@ -41,15 +41,15 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 
 | regola | enti | % |
 |---|---:|---:|
-| `mx_spf` | 12138 | 52.9% |
-| `mx_only` | 5911 | 25.8% |
+| `mx_spf` | 12136 | 52.9% |
+| `mx_only` | 5910 | 25.8% |
 | `dom_mx_spf` | 2156 | 9.4% |
-| `frgn_mx_spf` | 784 | 3.4% |
+| `frgn_mx_spf` | 785 | 3.4% |
 | `gateway_no_primary` | 685 | 3.0% |
-| `no_mx` | 625 | 2.7% |
+| `no_mx` | 627 | 2.7% |
 | `spf_gw` | 291 | 1.3% |
-| `dom_mx_only` | 221 | 1.0% |
-| `frgn_mx_only` | 71 | 0.3% |
+| `dom_mx_only` | 220 | 1.0% |
+| `frgn_mx_only` | 72 | 0.3% |
 | `fallback` | 47 | 0.2% |
 | `dkim_gw` | 7 | 0.0% |
 
@@ -59,26 +59,26 @@ Dove risiede fisicamente il server di posta in entrata (Team Cymru ASN country):
 
 | giurisdizione | enti | % |
 |---|---:|---:|
-| 🇮🇹 Domestica (IT) | 10395 | 45.3% |
+| 🇮🇹 Domestica (IT) | 10390 | 45.3% |
 | Mista (IT + estero) | 243 | 1.1% |
-| 🌍 Estera | 11590 | 50.5% |
-| Sconosciuta | 708 | 3.1% |
+| 🌍 Estera | 11592 | 50.5% |
+| Sconosciuta | 711 | 3.1% |
 
 **Domestic MX override** applicato a **201** enti: classificati cloud (Microsoft/Google) per segnale tenant/DKIM, ma con MX in entrata self-hosted domestico → riclassificati `independent` (il tenant cloud riflette Teams/SharePoint, non la posta).
 
 ## 5. Anticipazione bounce-probing: candidati prioritari
 
-**118 enti** hanno confidenza < 0.60 pur essendo classificati: sono i casi dove la verifica via bounce (invio a indirizzo inesistente + analisi NDR) aggiunge più valore. Priorità per provider:
+**119 enti** hanno confidenza < 0.60 pur essendo classificati: sono i casi dove la verifica via bounce (invio a indirizzo inesistente + analisi NDR) aggiunge più valore. Priorità per provider:
 
 | provider | enti a bassa confidenza |
 |---|---:|
-| independent | 65 |
+| independent | 66 |
 | aruba | 23 |
 | pa-contractor-private | 20 |
 | microsoft | 8 |
 | ovh | 1 |
 | google | 1 |
 
-Per giurisdizione: unknown=43, foreign=40, domestic=35
+Per giurisdizione: unknown=44, foreign=40, domestic=35
 
 > La validazione bounce confermerà o smentirà queste classificazioni incerte analizzando il backend MTA reale dal messaggio di ritorno, chiudendo il gap di confidenza.
