@@ -1,5 +1,5 @@
 {
-  "n_purged": 503,
+  "n_purged": 504,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -968,6 +968,17 @@
       "old_mx": "comune-laquila-it.mail.protection.outlook.com",
       "old_provider": "microsoft",
       "old_reason": "MX record (comune-laquila-it.mail.protection.outlook.com) matches Microsoft"
+    },
+    {
+      "id": "IT-C14-oics",
+      "name": "Ordine Interprovinciale Chimici Sicilia",
+      "codice_ipa": "oics",
+      "seed_domain": "ordinechimicisicilia.it",
+      "claimed_domain": "comune.palermo.it",
+      "reject_reason": "unrelated",
+      "old_mx": "smtp.google.com",
+      "old_provider": "google",
+      "old_reason": "MX record (smtp.google.com) matches Google"
     },
     {
       "id": "IT-C14-omv_ce",

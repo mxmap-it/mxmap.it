@@ -1,6 +1,6 @@
 # Work queue
 
-Generated 2026-12-14 by `scripts/build_queue.py` from the current data — do not edit by hand.
+Generated 2026-12-16 by `scripts/build_queue.py` from the current data — do not edit by hand.
 Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/README.md`.
 
 | Type | What | Open | Claimed | Evidence submitted | Done |
@@ -26,7 +26,6 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066044` | Comune di Fossa | IT / Abruzzo | comunedifossa.it | cleared by is_legit gate: unrelated |
-| `IT-DOMAIN:IT-COM-066093` | Comune di Scanno | IT / Abruzzo | comune.scanno.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066097` | Comune di Secinaro | IT / Abruzzo | secinaro.comnet-ra.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-067021` | Comune di Corropoli | IT / Abruzzo | comune.corropoli.te.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-067023` | Comune di Crognaleto | IT / Abruzzo | comune.crognaleto.te.it | cleared by is_legit gate: unrelated |
@@ -54,6 +53,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-L37-fccsa` | Tribuzio Mobility Srl | IT / Abruzzo | farmacomcsa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-L47-cslssaq` | Commissario Straordinario per La Sicurezza del Sistema Idrico del Gran | IT / Abruzzo | commissario.gransasso.gov.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-cdpid_ax` | Collegio Dei Periti Industriali e Dei Periti Industriali Laureati dell | IT / Basilicata | perindpotenza.it | cleared by is_legit gate: unrelated |
+| `IT-DOMAIN:IT-C14-cida_076` | Collegio Interprovinciale degli Agrotecnici e degli Agrotecnici Laurea | IT / Basilicata | agrotecnicipotenzamatera.wordpress.com | cleared by is_legit gate: unrelated |
 | … | 585 more in tasks.jsonl | | | |
 
 ## IT-BACKEND — Find public evidence of the mailbox provider behind a security gateway

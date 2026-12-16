@@ -1,7 +1,7 @@
 {
-  "total": 22937,
+  "total": 22936,
   "average_score": 80.6,
-  "high_confidence_pct": 73.9,
+  "high_confidence_pct": 73.8,
   "quality_passed": false,
   "entries": {
     "IT-C1-KH5RHFCV": {
@@ -3881,14 +3881,14 @@
     },
     "IT-C14-cdpida": {
       "name": "Collegio Dei Periti Industriali e Dei Periti Industriali Laureati della Provincia di L' Aquila",
-      "provider": "microsoft",
+      "provider": "google",
       "domain": "peritiindustriali.laquila.it",
       "confidence": 93,
       "flags": [
+        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "IT-C14-cdpidc": {
@@ -19277,14 +19277,13 @@
     },
     "IT-C14-oics": {
       "name": "Ordine Interprovinciale Chimici Sicilia",
-      "provider": "independent",
+      "provider": "unknown",
       "domain": "ordinechimicisicilia.it",
-      "confidence": 93,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-C14-oidc_037": {
@@ -25650,7 +25649,7 @@
     "IT-C8-isuc": {
       "name": "Istituto per La Storia dell'Umbria Contemporanea",
       "provider": "google",
-      "domain": "isuc.alumbria.it",
+      "domain": "alumbria.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -81763,14 +81762,12 @@
     },
     "IT-COM-058122": {
       "name": "Comune di Fonte Nuova",
-      "provider": "microsoft",
-      "domain": "comune.fontenuova.rm.it",
-      "confidence": 95,
+      "provider": "independent",
+      "domain": "cert.fonte-nuova.it",
+      "confidence": 50,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-COM-059001": {
@@ -90523,13 +90520,12 @@
     },
     "IT-COM-066093": {
       "name": "Comune di Scanno",
-      "provider": "unknown",
+      "provider": "aruba",
       "domain": "comune.scanno.aq.it",
-      "confidence": 15,
+      "confidence": 68,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "provider_classified"
       ]
     },
     "IT-COM-066094": {
@@ -154364,7 +154360,7 @@
       ]
     },
     "IT-L33-istsc_LTIS01600E": {
-      "name": "ISTITUTO SUPERIORE - SAN BENEDETTO",
+      "name": "IIS SAN BENEDETTO EINAUDI MATTEI",
       "provider": "google",
       "domain": "ipasanbenedetto.edu.it",
       "confidence": 93,
@@ -163480,12 +163476,13 @@
     },
     "IT-L33-istsc_boic82800e": {
       "name": "ISTITUTO COMPRENSIVO - IC DI OZZANO DELL'EMILIA",
-      "provider": "google",
-      "domain": "icozzano.istruzioneer.it",
-      "confidence": 88,
+      "provider": "istruzione-miur-tenant",
+      "domain": "icozzano.edu.it",
+      "confidence": 80,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -170965,18 +170962,6 @@
         "autodiscover_confirms"
       ]
     },
-    "IT-L33-istsc_csic80900l": {
-      "name": "ISTITUTO COMPRENSIVO - IC ROSE L. DOCIMO",
-      "provider": "istruzione-miur-tenant",
-      "domain": "istitutocomprensivorose.edu.it",
-      "confidence": 80,
-      "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
-        "provider_classified"
-      ]
-    },
     "IT-L33-istsc_csic81000r": {
       "name": "ISTITUTO COMPRENSIVO - IC APRIGLIANO",
       "provider": "istruzione-miur-tenant",
@@ -173716,7 +173701,7 @@
       ]
     },
     "IT-L33-istsc_czic835001": {
-      "name": "ISTITUTO COMPRENSIVO - IC SERSALE 'G.BIANCO'",
+      "name": "IC G. Bianco C. Alvaro Sersale/Petronà",
       "provider": "google",
       "domain": "icsersale.edu.it",
       "confidence": 55,
@@ -193624,14 +193609,13 @@
     },
     "IT-L33-istsc_naps43000t": {
       "name": "LICEO SCIENTIFICO - LICEO SCIENTIFICO - ARZANO",
-      "provider": "google",
-      "domain": "liceobruno.edu.it",
-      "confidence": 93,
+      "provider": "pa-contractor-private",
+      "domain": "liceoscientificogiordanobruno.it",
+      "confidence": 85,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L33-istsc_naps540009": {
@@ -198552,7 +198536,7 @@
     "IT-L33-istsc_peis001008": {
       "name": "ISTITUTO OMNICOMPRENSIVO POPOLI",
       "provider": "local-isp",
-      "domain": "omnicomprensivopopoli.edu.it",
+      "domain": "omnicomprensivopopoli.it",
       "confidence": 85,
       "flags": [
         "mx_spf_match",
@@ -199286,13 +199270,14 @@
     },
     "IT-L33-istsc_pgpc04000q": {
       "name": "LICEO CLASSICO - 'JACOPONE DA TODI'",
-      "provider": "google",
-      "domain": "liceojacopone.it",
-      "confidence": 55,
+      "provider": "microsoft",
+      "domain": "liceojacopone.edu.it",
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
-        "no_spf",
-        "provider_classified"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-L33-istsc_pgpc05000a": {
@@ -214425,7 +214410,7 @@
       ]
     },
     "IT-L33-istsc_ssic83200c": {
-      "name": "ISTITUTO COMPRENSIVO - I. C. ARZACHENA N. 1",
+      "name": "ISTITUTO COMPRENSIVO  ARZACHENA N. 1-2",
       "provider": "google",
       "domain": "comprensivoarzachena1.edu.it",
       "confidence": 93,
@@ -219004,7 +218989,7 @@
     "IT-L33-istsc_tris00100e": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - NARNI I.I.S. SC. MAG. GEOM. GANDHI",
       "provider": "google",
-      "domain": "gandhinarni.it",
+      "domain": "gandhinarni.edu.it",
       "confidence": 73,
       "flags": [
         "multiple_mx",
@@ -228690,7 +228675,7 @@
     "IT-L34-XQZEJ3XC": {
       "name": "arciconfraternita sant'angelo dei rossi",
       "provider": "aruba",
-      "domain": "arciconfraternitadeiross.altervista.org",
+      "domain": "arciconfraternitadeirossi.it",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -243778,7 +243763,7 @@
     "IT-L37-asaspa": {
       "name": "PLURES S.P.A.",
       "provider": "microsoft",
-      "domain": "plures.aliaserviziambientali.it",
+      "domain": "aliaserviziambientali.it",
       "confidence": 95,
       "flags": [
         "spf_strict",
@@ -261289,14 +261274,12 @@
     },
     "IT-SA-ADZ4T32G": {
       "name": "PORT MOBILITY S.p.A. con Socio Unico",
-      "provider": "microsoft",
-      "domain": "civitavecchia.portmobility.it",
-      "confidence": 95,
+      "provider": "aruba",
+      "domain": "pec.portmobility.it",
+      "confidence": 68,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "spf_softfail",
+        "provider_classified"
       ]
     },
     "IT-SA-AKP3SCHD": {
@@ -265061,18 +265044,6 @@
         "autodiscover_confirms"
       ]
     },
-    "IT-SA-asia": {
-      "name": "Azienda Servizi Integrati Ambientali Trentino Srl",
-      "provider": "microsoft",
-      "domain": "asia.tn.it",
-      "confidence": 95,
-      "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
-      ]
-    },
     "IT-SA-asssrl": {
       "name": "Ambiente e Salute Srl",
       "provider": "aruba",
@@ -266866,6 +266837,18 @@
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
+      ]
+    },
+    "IT-SAG-asia": {
+      "name": "Azienda Servizi Integrati Ambientali Trentino Srl",
+      "provider": "microsoft",
+      "domain": "asia.tn.it",
+      "confidence": 95,
+      "flags": [
+        "spf_strict",
+        "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
       ]
