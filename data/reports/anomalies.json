@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-16 16:01 UTC",
+ "generated_at": "2026-12-17 12:37 UTC",
  "country": "IT",
  "total_entities": 22936,
- "anomalies_total": 1473,
- "anomalies_pct": 6.42,
+ "anomalies_total": 1480,
+ "anomalies_pct": 6.45,
  "by_type": {
-  "no_mx": 623,
-  "gateway_no_primary": 689,
-  "low_confidence": 119,
-  "geo_unknown": 88
+  "no_mx": 626,
+  "gateway_no_primary": 688,
+  "low_confidence": 126,
+  "geo_unknown": 87
  },
  "by_type_label": {
   "no_mx": "Nessun MX",
@@ -17,15 +17,15 @@
   "low_confidence": "Bassa confidenza (<0,60)"
  },
  "by_provider": {
-  "unknown": 1312,
-  "independent": 97,
+  "unknown": 1314,
+  "independent": 100,
   "aruba": 23,
-  "pa-contractor-private": 20,
-  "microsoft": 18,
+  "pa-contractor-private": 21,
+  "microsoft": 19,
   "google": 2,
   "ovh": 1
  },
- "classified_but_anomalous": 161,
+ "classified_but_anomalous": 166,
  "entries": [
   {
    "name": "ISTITUTO COMPRENSIVO  SANTE GIUFFRIDA - DON LA MELA",
@@ -190,7 +190,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Agenzia per lo Sviluppo",
@@ -1236,7 +1236,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Consorzio Dei Comuni del Bacino Imbrifero Montano del Piave dell'Alta Valcellina",
@@ -1522,7 +1522,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Cavriagoservizi",
@@ -1907,7 +1907,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Collegio Provinciale Geometri e Geometri Laureati di Reggio Calabria",
@@ -2128,6 +2128,17 @@
    ],
    "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
    "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+  },
+  {
+   "name": "Comune di Albera Ligure",
+   "domain": "comune.alberaligure.al.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "no_mx"
+   ],
+   "mx": null,
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Albisola Superiore",
@@ -2809,7 +2820,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Cairo Montenotte",
@@ -2820,7 +2831,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Calderara di Reno",
@@ -2886,7 +2897,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Campoformido",
@@ -3370,7 +3381,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Cavasso Nuovo",
@@ -4327,7 +4338,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Gaiole in Chianti",
@@ -4646,7 +4657,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Loreo",
@@ -4844,7 +4855,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Marano Equo",
@@ -4932,7 +4943,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Massarosa",
@@ -5746,7 +5757,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Pietracupa",
@@ -6010,7 +6021,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Porcia",
@@ -6054,7 +6065,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Portici",
@@ -6167,17 +6178,6 @@
    "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
-   "name": "Comune di Prato",
-   "domain": "comune.prato.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "gateway_no_primary"
-   ],
-   "mx": "comuneprato.in.tmes.trendmicro.eu",
-   "reason": "MX is trendmicro gateway; no primary signal identifies the backend (gateway_no_primary)"
-  },
-  {
    "name": "Comune di Pratovecchio Stia",
    "domain": "comune.pratovecchiostia.ar.it",
    "provider": "unknown",
@@ -6285,7 +6285,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Ravenna",
@@ -6527,7 +6527,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Romans d'Isonzo",
@@ -6934,7 +6934,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di San Quirico d'Orcia",
@@ -7000,7 +7000,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Santhia'",
@@ -7154,7 +7154,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Scorze'",
@@ -7506,7 +7506,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Terlizzi",
@@ -7528,7 +7528,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Terzo di Aquileia",
@@ -7737,7 +7737,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Trezzano Sul Naviglio",
@@ -8089,7 +8089,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Zone",
@@ -8144,7 +8144,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Berzano di Tortona",
@@ -8485,7 +8485,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Zocca",
@@ -9332,7 +9332,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Unione Dei Comuni dall'Eleuterio a Rocca Busambra",
@@ -9354,7 +9354,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Emmegi S.R.L.",
@@ -9541,7 +9541,18 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
+  },
+  {
+   "name": "Ordine dei Farmacisti della Provincia di Trieste",
+   "domain": "farmacistitrieste.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "no_mx"
+   ],
+   "mx": null,
+   "reason": "cleared by is_legit gate: unrelated"
   },
   {
    "name": "Tribuzio Mobility Srl",
@@ -10212,7 +10223,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Istituto Comprensivo di Scuola Primaria e Secondaria di Primo Grado Rovereto - Sud Via Benacense, 32",
@@ -12503,17 +12514,6 @@
    "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
-   "name": "Provincia di Verona",
-   "domain": "provincia.vr.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "gateway_no_primary"
-   ],
-   "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
-   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
-  },
-  {
    "name": "Provincia del Sulcis Iglesiente",
    "domain": "provinciasulcisiglesiente.it",
    "provider": "unknown",
@@ -12753,7 +12753,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Azienda Ospedaliera Santobono Pausilipon",
@@ -12786,7 +12786,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Agenzia Forestale Regionale per Lo Sviluppo del Territorio e dell'Ambiente della Sardegna",
@@ -13198,6 +13198,17 @@
   {
    "name": "Istituzione Scolastica Saint Roch",
    "domain": "sroch.edu.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "no_mx"
+   ],
+   "mx": null,
+   "reason": "cleared by is_legit gate: unrelated"
+  },
+  {
+   "name": "Srr 4 Ato Caltanissetta Provincia Sud",
+   "domain": "srrato4clsud.it",
    "provider": "unknown",
    "confidence": 0.0,
    "anomaly": [
@@ -14316,7 +14327,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Valvasone Arzene",
@@ -14383,6 +14394,17 @@
    ],
    "mx": null,
    "reason": "cleared by is_legit gate: unrelated"
+  },
+  {
+   "name": "Provincia di Verona",
+   "domain": "web.provincia.vr.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "gateway_no_primary"
+   ],
+   "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
+   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
    "name": "Consiglio Notarile Dei Distretti Riuniti di Forli' e Rimini",
@@ -14792,6 +14814,17 @@
    "reason": "MX is vianova gateway; autodiscover points to aruba"
   },
   {
+   "name": "LIBERO CONSORZIO COMUNALE DI TRAPANI",
+   "domain": "provincia.trapani.it",
+   "provider": "pa-contractor-private",
+   "confidence": 0.4,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "cloudscan12.ilger.com",
+   "reason": "MX is ilger vendor relay; mail managed by the PA vendor (no primary cloud signal)"
+  },
+  {
    "name": "Comune di Sant'Oreste",
    "domain": "santoreste.it",
    "provider": "aruba",
@@ -14902,6 +14935,17 @@
    "reason": "MX is halley gateway; autodiscover points to microsoft"
   },
   {
+   "name": "Conservatorio di Monopoli Nino Rota",
+   "domain": "conservatoriodimonopoli.org",
+   "provider": "microsoft",
+   "confidence": 0.44,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "d340120.a.ess.de.barracudanetworks.com",
+   "reason": "MX is barracuda gateway; autodiscover points to microsoft"
+  },
+  {
    "name": "Istituto Superiore per Le Industrie Artistiche di Roma",
    "domain": "isiaroma.it",
    "provider": "google",
@@ -14980,6 +15024,17 @@
    "reason": "MX is libraesva gateway; autodiscover points to microsoft"
   },
   {
+   "name": "ISTITUTI RIUNITI DI ASSISTENZA ALL'INFANZIA",
+   "domain": "aspmassalubrense.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.aspmassalubrense.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
+  },
+  {
    "name": "Asp 'Casa di Riposo Giuseppe Sirch'",
    "domain": "aspsirch.it",
    "provider": "independent",
@@ -15047,6 +15102,17 @@
    ],
    "mx": "relay1.altovicentino.it",
    "reason": "MX (relay1.altovicentino.it, relay2.altovicentino.it) is self-hosted"
+  },
+  {
+   "name": "Comune di Brancaleone",
+   "domain": "comune.brancaleone.rc.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.comune.brancaleone.rc.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
    "name": "Comune di Cervatto",
@@ -15168,6 +15234,29 @@
    "reason": "MX (mail7.cs.interbusiness.it) is self-hosted"
   },
   {
+   "name": "Comune di Mioglia",
+   "domain": "comune.mioglia.sv.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "geo_unknown",
+    "low_confidence"
+   ],
+   "mx": "mail.comune.mioglia.sv.it",
+   "reason": "MX (mail.comune.mioglia.sv.it) is self-hosted"
+  },
+  {
+   "name": "Comune di Molochio",
+   "domain": "comune.molochio.rc.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.comune.molochio.rc.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
+  },
+  {
    "name": "Comune di Mortegliano",
    "domain": "comune.mortegliano.ud.it",
    "provider": "independent",
@@ -15225,6 +15314,18 @@
    ],
    "mx": "comune.portosangiorgio.fm.it",
    "reason": "riclassificato da google: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Sh"
+  },
+  {
+   "name": "Comune di Pozzuolo del Friuli",
+   "domain": "comune.pozzuolo.udine.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "geo_unknown",
+    "low_confidence"
+   ],
+   "mx": "mail03.regione.fvg.it",
+   "reason": "MX (mail03.regione.fvg.it, mail04.regione.fvg.it) is self-hosted"
   },
   {
    "name": "Comune di Priero",
@@ -15406,6 +15507,17 @@
    "reason": "MX (mail.comune.torresina.cn.it) is self-hosted"
   },
   {
+   "name": "Comune di Torrita Tiberina",
+   "domain": "comune.torritatiberina.rm.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.comune.torritatiberina.rm.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
+  },
+  {
    "name": "Comune di Trisobbio",
    "domain": "comune.trisobbio.al.it",
    "provider": "independent",
@@ -15416,6 +15528,18 @@
    ],
    "mx": "mail.comune.trisobbio.al.it",
    "reason": "MX (mail.comune.trisobbio.al.it) is self-hosted"
+  },
+  {
+   "name": "Comune di Trivignano Udinese",
+   "domain": "comune.trivignano-udinese.ud.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "geo_unknown",
+    "low_confidence"
+   ],
+   "mx": "mail21.regione.fvg.it",
+   "reason": "MX (mail21.regione.fvg.it, mail22.regione.fvg.it) is self-hosted"
   },
   {
    "name": "Comune di Turriaco",
@@ -15466,16 +15590,15 @@
    "reason": "MX (mail.comune.vocca.vc.it) is self-hosted"
   },
   {
-   "name": "Consiglio di Bacino Dolomiti Bellunesi",
-   "domain": "consigliobacinoidrico.belluno.it",
+   "name": "Comune di Petina",
+   "domain": "comunedipetina.it",
    "provider": "independent",
    "confidence": 0.5,
    "anomaly": [
-    "geo_unknown",
     "low_confidence"
    ],
-   "mx": "mail.consigliobacinoidrico.belluno.it",
-   "reason": "MX (mail.consigliobacinoidrico.belluno.it) is self-hosted"
+   "mx": "mx.comunedipetina.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
    "name": "Consiglio Notarile di Padova",
@@ -15512,28 +15635,6 @@
    "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
-   "name": "Istituto Comprensivo di Frascati",
-   "domain": "icdifrascati.edu.it",
-   "provider": "independent",
-   "confidence": 0.5,
-   "anomaly": [
-    "low_confidence"
-   ],
-   "mx": "mx.icdifrascati.edu.it",
-   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
-  },
-  {
-   "name": "Istituto Comprensivo Fonni",
-   "domain": "icfonni.edu.it",
-   "provider": "independent",
-   "confidence": 0.5,
-   "anomaly": [
-    "low_confidence"
-   ],
-   "mx": "mx.icfonni.edu.it",
-   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
-  },
-  {
    "name": "ISTITUTO COMPRENSIVO - IST.TO COMPR.VO LACCHIARELLA",
    "domain": "iclacchiarella.edu.it",
    "provider": "independent",
@@ -15567,6 +15668,17 @@
    ],
    "mx": "mail.gecomail.net",
    "reason": "MX is gecomail vendor relay; mail managed by the PA vendor (no primary cloud signal)"
+  },
+  {
+   "name": "Istituto Comprensivo Gino Strada",
+   "domain": "icstradagino.edu.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.icstradagino.edu.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
    "name": "I.I.S. Elena Principessa di Napoli",
@@ -15669,17 +15781,6 @@
    "reason": "MX is gecomail vendor relay; mail managed by the PA vendor (no primary cloud signal)"
   },
   {
-   "name": "ISTRUZIONE SECONDARIA SUPERIORE - IS 'MARTINI' SCHIO",
-   "domain": "martini.edu.it",
-   "provider": "independent",
-   "confidence": 0.5,
-   "anomaly": [
-    "low_confidence"
-   ],
-   "mx": "mx.martini.edu.it",
-   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
-  },
-  {
    "name": "Comune di Monte Giberto",
    "domain": "montegiberto.net",
    "provider": "independent",
@@ -15746,6 +15847,17 @@
    "reason": "MX is gecomail vendor relay; mail managed by the PA vendor (no primary cloud signal)"
   },
   {
+   "name": "Collegio Dei Periti Industriali e Dei Periti Industriali Laureati della Provincia di Foggia",
+   "domain": "peritindustriali-foggia.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.peritindustriali-foggia.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
+  },
+  {
    "name": "COMMISSARIO DELEGATO STRAORDINARIO EMERGENZA COVID-19 - REGIONE SICILIANA",
    "domain": "potenziamentoreteospedaliera.sicilia.it",
    "provider": "independent",
@@ -15758,6 +15870,17 @@
    "reason": "MX (mail.potenziamentoreteospedaliera.sicilia.it) is self-hosted"
   },
   {
+   "name": "I CIRCOLO DIDATTICO 'BASILIO CECCHI' DI CASTELLAMMARE DI STABIA",
+   "domain": "primocircolocecchi.edu.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.primocircolocecchi.edu.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
+  },
+  {
    "name": "Societa' della Salute Zona Fiorentina Nord Ovest",
    "domain": "sds-nordovest.fi.it",
    "provider": "independent",
@@ -15767,17 +15890,6 @@
    ],
    "mx": "mail.smtp2go.com",
    "reason": "MX (mail.smtp2go.com) is self-hosted"
-  },
-  {
-   "name": "Srr 4 Ato Caltanissetta Provincia Sud",
-   "domain": "srrato4clsud.it",
-   "provider": "independent",
-   "confidence": 0.5,
-   "anomaly": [
-    "low_confidence"
-   ],
-   "mx": "mx.srrato4clsud.it",
-   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
    "name": "Unione dei Comuni dei Colli Euganei",
@@ -15801,18 +15913,6 @@
    ],
    "mx": "mail.parktons.com",
    "reason": "MX (mail.parktons.com) is self-hosted"
-  },
-  {
-   "name": "Comune di Villa Celiera",
-   "domain": "ww.comune.villaceliera.pe.it",
-   "provider": "independent",
-   "confidence": 0.5,
-   "anomaly": [
-    "geo_unknown",
-    "low_confidence"
-   ],
-   "mx": "mail.comune.villaceliera.pe.it",
-   "reason": "MX (mail.comune.villaceliera.pe.it) is self-hosted"
   },
   {
    "name": "Assemblea Territoriale Idrica di Siracusa",
@@ -15857,17 +15957,6 @@
    ],
    "mx": "mail.comune.moiola.cn.it",
    "reason": "MX (mail.comune.moiola.cn.it) is self-hosted"
-  },
-  {
-   "name": "Comune di Moriago della Battaglia",
-   "domain": "comune.moriago.tv.it",
-   "provider": "independent",
-   "confidence": 0.6,
-   "anomaly": [
-    "geo_unknown"
-   ],
-   "mx": "mail.comune.moriago.tv.it",
-   "reason": "MX (mail.comune.moriago.tv.it) is self-hosted"
   },
   {
    "name": "Comune di Quarrata",
@@ -16077,17 +16166,6 @@
    ],
    "mx": "_dc-mx.68cf6eeb2b5d.mirabilianetwork.eu",
    "reason": "MX (_dc-mx.68cf6eeb2b5d.mirabilianetwork.eu) is self-hosted"
-  },
-  {
-   "name": "Ordine delle Professioni Infermieristiche di Aosta",
-   "domain": "opiaosta.it",
-   "provider": "independent",
-   "confidence": 0.6,
-   "anomaly": [
-    "geo_unknown"
-   ],
-   "mx": "mail.opiaosta.it",
-   "reason": "MX (mail.opiaosta.it) is self-hosted"
   },
   {
    "name": "ORDINE DELLE PROFESSIONI INFERMIERISTICHE PALERMO",

@@ -5,17 +5,17 @@ Total classified IT entries: 22936
 Distinct clusters:           15
 
 === Aggregate (all clusters) ===
-  USA share:  40.0%
-    Google Workspace            6216  ( 27.1%)
-    Provider Italiano           5105  ( 22.3%)
-    Microsoft 365               2957  ( 12.9%)
-    Contractor PA privato       2396  ( 10.4%)
-    Provider Italiano           1532  (  6.7%)
-    Sconosciuto                 1312  (  5.7%)
-    Cloud Italiano               893  (  3.9%)
-    Infrastruttura autonoma      852  (  3.7%)
-    istruzione-miur-tenant       805  (  3.5%)
-    Provider Italiano            663  (  2.9%)
+  USA share:  40.1%
+    Google Workspace            6222  ( 27.1%)
+    Provider Italiano           5106  ( 22.3%)
+    Microsoft 365               2965  ( 12.9%)
+    Contractor PA privato       2387  ( 10.4%)
+    Provider Italiano           1540  (  6.7%)
+    Sconosciuto                 1314  (  5.7%)
+    Cloud Italiano               896  (  3.9%)
+    Infrastruttura autonoma      836  (  3.6%)
+    istruzione-miur-tenant       804  (  3.5%)
+    Provider Italiano            661  (  2.9%)
     ovh                           78  (  0.3%)
     Provider Italiano             74  (  0.3%)
     hetzner                       30  (  0.1%)
@@ -28,18 +28,18 @@ Distinct clusters:           15
 ====================================================================================================
 ## Enti territoriali  (cluster: territoriale, viz=map)
 ====================================================================================================
-  N: 8167    USA share:  18.8%
+  N: 8167    USA share:  18.9%
   Regioni, Province, Città Metropolitane e Comuni — i tre livelli amministrativi geografici della Repubblica italiana.
 
-    Provider Italiano          2438  ( 29.9%)
-    Contractor PA privato      1600  ( 19.6%)
-    Microsoft 365              1098  ( 13.4%)
-    Cloud Italiano              732  (  9.0%)
+    Provider Italiano          2436  ( 29.8%)
+    Contractor PA privato      1594  ( 19.5%)
+    Microsoft 365              1105  ( 13.5%)
+    Cloud Italiano              735  (  9.0%)
     Sconosciuto                 625  (  7.7%)
-    Google Workspace            439  (  5.4%)
+    Google Workspace            440  (  5.4%)
     Provider Italiano           421  (  5.2%)
-    Provider Italiano           417  (  5.1%)
-    Infrastruttura autonoma     342  (  4.2%)
+    Provider Italiano           420  (  5.1%)
+    Infrastruttura autonoma     336  (  4.1%)
     Provider Italiano            27  (  0.3%)
     ovh                          16  (  0.2%)
     infomaniak                    5  (  0.1%)
@@ -52,23 +52,23 @@ Distinct clusters:           15
     L4    N=51     USA=47.1%   top: Microsoft 365=18, Provider Italiano=8, Infrastruttura autonoma=6
     L5    N=90     USA=43.3%   top: Microsoft 365=26, Sconosciuto=15, Google Workspace=13
     L45   N=15     USA=66.7%   top: Microsoft 365=7, Contractor PA privato=4, Google Workspace=3
-    L6    N=8011   USA=18.3%   top: Provider Italiano=2426, Contractor PA privato=1592, Microsoft 365=1047
+    L6    N=8011   USA=18.4%   top: Provider Italiano=2424, Contractor PA privato=1586, Microsoft 365=1054
 
 ====================================================================================================
 ## Istruzione  (cluster: istruzione, viz=map)
 ====================================================================================================
-  N: 8315    USA share:  67.5%
+  N: 8313    USA share:  67.6%
   Scuole statali di ogni ordine e grado, università pubbliche, istituzioni AFAM (alta formazione artistica/musicale/coreutica), enti per il diritto allo studio universitario, consorzi interuniversitari di ricerca.
 
-    Google Workspace           5099  ( 61.3%)
-    Provider Italiano           809  (  9.7%)
-    istruzione-miur-tenant      805  (  9.7%)
+    Google Workspace           5103  ( 61.4%)
+    Provider Italiano           810  (  9.7%)
+    istruzione-miur-tenant      804  (  9.7%)
     Microsoft 365               514  (  6.2%)
-    Contractor PA privato       461  (  5.5%)
-    Provider Italiano           382  (  4.6%)
-    Infrastruttura autonoma     119  (  1.4%)
+    Contractor PA privato       458  (  5.5%)
+    Provider Italiano           381  (  4.6%)
+    Infrastruttura autonoma     118  (  1.4%)
     Sconosciuto                  59  (  0.7%)
-    Provider Italiano            29  (  0.3%)
+    Provider Italiano            28  (  0.3%)
     hetzner                      27  (  0.3%)
     Provider Italiano             7  (  0.1%)
     Cloud Italiano                2  (  0.0%)
@@ -76,7 +76,7 @@ Distinct clusters:           15
     ionos                         1  (  0.0%)
 
   --- breakdown per Codice IPA ---
-    L33   N=8079   USA=67.6%   top: Google Workspace=5011, istruzione-miur-tenant=805, Provider Italiano=768
+    L33   N=8077   USA=67.7%   top: Google Workspace=5015, istruzione-miur-tenant=804, Provider Italiano=769
     L17   N=71     USA=88.7%   top: Google Workspace=34, Microsoft 365=29, Provider Italiano=5
     L43   N=105    USA=66.7%   top: Google Workspace=47, Provider Italiano=25, Microsoft 365=23
     L15   N=30     USA=36.7%   top: Provider Italiano=9, Microsoft 365=6, Google Workspace=5
@@ -130,12 +130,12 @@ Distinct clusters:           15
   N: 2018    USA share:  22.1%
   Federazioni nazionali, ordini, collegi e consigli professionali (Avvocati, Medici, Ingegneri, ecc.), Camere di Commercio Industria Artigianato e Agricoltura, Automobile Club federati ACI.
 
-    Provider Italiano           776  ( 38.5%)
-    Provider Italiano           334  ( 16.6%)
+    Provider Italiano           774  ( 38.4%)
+    Provider Italiano           338  ( 16.7%)
     Google Workspace            230  ( 11.4%)
     Microsoft 365               214  ( 10.6%)
-    Sconosciuto                 144  (  7.1%)
-    Infrastruttura autonoma     111  (  5.5%)
+    Sconosciuto                 145  (  7.2%)
+    Infrastruttura autonoma     108  (  5.4%)
     Provider Italiano            67  (  3.3%)
     Contractor PA privato        64  (  3.2%)
     ovh                          44  (  2.2%)
@@ -146,7 +146,7 @@ Distinct clusters:           15
     gandi                         1  (  0.0%)
 
   --- breakdown per Codice IPA ---
-    C14   N=1837   USA=16.0%   top: Provider Italiano=772, Provider Italiano=330, Microsoft 365=208
+    C14   N=1837   USA=16.0%   top: Provider Italiano=770, Provider Italiano=334, Microsoft 365=208
     L35   N=80     USA=73.8%   top: Google Workspace=57, Infrastruttura autonoma=10, Provider Italiano=4
     C13   N=101    USA=92.1%   top: Google Workspace=89, Microsoft 365=4, Contractor PA privato=2
 
@@ -156,21 +156,21 @@ Distinct clusters:           15
   N: 464    USA share:  25.4%
   Aziende Pubbliche di Servizi alla Persona (ex-IPAB), Aziende e Consorzi per l'Edilizia Residenziale Pubblica.
 
-    Provider Italiano           168  ( 36.2%)
+    Provider Italiano           167  ( 36.0%)
     Microsoft 365                84  ( 18.1%)
     Provider Italiano            55  ( 11.9%)
     Sconosciuto                  42  (  9.1%)
     Google Workspace             34  (  7.3%)
     Contractor PA privato        25  (  5.4%)
     Provider Italiano            18  (  3.9%)
-    Infrastruttura autonoma      17  (  3.7%)
+    Infrastruttura autonoma      18  (  3.9%)
     Cloud Italiano               15  (  3.2%)
     Provider Italiano             3  (  0.6%)
     ovh                           2  (  0.4%)
     infomaniak                    1  (  0.2%)
 
   --- breakdown per Codice IPA ---
-    L34   N=437    USA=25.4%   top: Provider Italiano=154, Microsoft 365=79, Provider Italiano=55
+    L34   N=437    USA=25.4%   top: Provider Italiano=153, Microsoft 365=79, Provider Italiano=55
     L39   N=27     USA=25.9%   top: Provider Italiano=14, Microsoft 365=5, Infrastruttura autonoma=2
 
 ====================================================================================================
@@ -179,13 +179,13 @@ Distinct clusters:           15
   N: 290    USA share:  24.8%
   Parchi nazionali e regionali, autorità di bacino, consorzi sviluppo industriale, enti di regolazione servizi idrici e rifiuti.
 
-    Provider Italiano           108  ( 37.2%)
-    Microsoft 365                52  ( 17.9%)
+    Provider Italiano           109  ( 37.6%)
+    Microsoft 365                51  ( 17.6%)
     Provider Italiano            35  ( 12.1%)
     Sconosciuto                  25  (  8.6%)
-    Google Workspace             20  (  6.9%)
+    Google Workspace             21  (  7.2%)
     Contractor PA privato        16  (  5.5%)
-    Infrastruttura autonoma      14  (  4.8%)
+    Infrastruttura autonoma      13  (  4.5%)
     Cloud Italiano               10  (  3.4%)
     Provider Italiano             7  (  2.4%)
     ovh                           1  (  0.3%)
@@ -194,9 +194,9 @@ Distinct clusters:           15
 
   --- breakdown per Codice IPA ---
     L38   N=162    USA=21.6%   top: Provider Italiano=57, Provider Italiano=24, Microsoft 365=23
-    L40   N=18     USA=50.0%   top: Microsoft 365=9, Provider Italiano=4, Cloud Italiano=1
+    L40   N=18     USA=44.4%   top: Microsoft 365=8, Provider Italiano=5, Cloud Italiano=1
     L42   N=17     USA=11.8%   top: Provider Italiano=11, Microsoft 365=2, Sconosciuto=2
-    L44   N=93     USA=28.0%   top: Provider Italiano=36, Microsoft 365=18, Provider Italiano=8
+    L44   N=93     USA=29.0%   top: Provider Italiano=36, Microsoft 365=18, Google Workspace=9
 
 ====================================================================================================
 ## Cultura  (cluster: cultura, viz=table)
@@ -308,15 +308,15 @@ Distinct clusters:           15
 ====================================================================================================
 ## Gestori di pubblici servizi  (cluster: gestori_pubblici_servizi, viz=table)
 ====================================================================================================
-  N: 1238    USA share:  42.7%
+  N: 1240    USA share:  42.8%
   Gestori di Pubblici Servizi (utility, trasporto, etc.), Società in Conto Economico Consolidato, Enti Pubblici Non Economici.
 
-    Microsoft 365               404  ( 32.6%)
-    Provider Italiano           301  ( 24.3%)
+    Microsoft 365               406  ( 32.7%)
+    Provider Italiano           305  ( 24.6%)
     Google Workspace            124  ( 10.0%)
-    Provider Italiano           111  (  9.0%)
-    Sconosciuto                 106  (  8.6%)
-    Infrastruttura autonoma      78  (  6.3%)
+    Provider Italiano           112  (  9.0%)
+    Sconosciuto                 107  (  8.6%)
+    Infrastruttura autonoma      72  (  5.8%)
     Contractor PA privato        46  (  3.7%)
     Provider Italiano            35  (  2.8%)
     Cloud Italiano               17  (  1.4%)
@@ -325,8 +325,8 @@ Distinct clusters:           15
     AWS                           1  (  0.1%)
 
   --- breakdown per Codice IPA ---
-    L37   N=1042   USA=41.4%   top: Microsoft 365=330, Provider Italiano=263, Google Workspace=100
-    S01   N=127    USA=52.8%   top: Microsoft 365=52, Provider Italiano=24, Google Workspace=15
+    L37   N=1043   USA=41.4%   top: Microsoft 365=331, Provider Italiano=267, Google Workspace=100
+    S01   N=128    USA=53.1%   top: Microsoft 365=53, Provider Italiano=24, Google Workspace=15
     S01G  N=4      USA=100.0%   top: Microsoft 365=3, Google Workspace=1
     C3    N=65     USA=41.5%   top: Microsoft 365=19, Provider Italiano=14, Google Workspace=8
 
@@ -350,8 +350,8 @@ Distinct clusters:           15
     Provider Italiano             1  (  0.2%)
 
   --- breakdown per Codice IPA ---
-    SA    N=484    USA=49.0%   top: Microsoft 365=166, Provider Italiano=115, Google Workspace=71
-    SAG   N=148    USA=50.0%   top: Microsoft 365=60, Provider Italiano=32, Provider Italiano=14
+    SA    N=483    USA=48.9%   top: Microsoft 365=165, Provider Italiano=115, Google Workspace=71
+    SAG   N=149    USA=50.3%   top: Microsoft 365=61, Provider Italiano=32, Provider Italiano=14
 
 ====================================================================================================
 ## Previdenza e Assistenza Sociale  (cluster: previdenza_assistenza, viz=table)

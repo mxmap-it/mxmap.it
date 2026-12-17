@@ -1,13 +1,13 @@
 # Work queue
 
-Generated 2026-12-16 by `scripts/build_queue.py` from the current data — do not edit by hand.
+Generated 2026-12-17 by `scripts/build_queue.py` from the current data — do not edit by hand.
 Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/README.md`.
 
 | Type | What | Open | Claimed | Evidence submitted | Done |
 |---|---|---:|---:|---:|---:|
-| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 627 | 0 | 0 | 0 |
-| `IT-BACKEND` | Find public evidence of the mailbox provider behind a security gateway | 685 | 0 | 0 | 0 |
-| `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 119 | 0 | 0 | 0 |
+| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 631 | 0 | 0 | 0 |
+| `IT-BACKEND` | Find public evidence of the mailbox provider behind a security gateway | 683 | 0 | 0 | 0 |
+| `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 126 | 0 | 0 | 0 |
 | `EU-DOMAIN` | Document with an official source the mail domain of an EU security body | 114 | 0 | 0 | 0 |
 
 ## IT-DOMAIN — Find the official mail domain of an Italian PA entity with no MX
@@ -22,9 +22,9 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-C14-odadfch` | Ordine Dottori Agronomi e Dottori Forestali della Provincia di Chieti | IT / Abruzzo | ordinechieti.conaf.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-odopla` | Ordine Delle Ostetriche della Provincia di L'Aquila | IT / Abruzzo | ordineostetricheaq.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C7-nscm` | Nuova Scuola Comunale di Musica | IT / Abruzzo | scuolamusicamontesilvano.it | cleared by is_legit gate: unrelated |
-| `IT-DOMAIN:IT-COM-066009` | Comune di Barisciano | IT / Abruzzo | comunebarisciano.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
-| `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
-| `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
+| `IT-DOMAIN:IT-COM-066009` | Comune di Barisciano | IT / Abruzzo | comunebarisciano.it | search engine returned 1 candidates; none yielded MX |
+| `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | search engine returned 1 candidates; none yielded MX |
+| `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | search engine returned 1 candidates; none yielded MX |
 | `IT-DOMAIN:IT-COM-066044` | Comune di Fossa | IT / Abruzzo | comunedifossa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-066093` | Comune di Scanno | IT / Abruzzo | comune.scanno.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066097` | Comune di Secinaro | IT / Abruzzo | secinaro.comnet-ra.it | cleared by is_legit gate: unrelated |
@@ -54,7 +54,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-L37-fccsa` | Tribuzio Mobility Srl | IT / Abruzzo | farmacomcsa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-L47-cslssaq` | Commissario Straordinario per La Sicurezza del Sistema Idrico del Gran | IT / Abruzzo | commissario.gransasso.gov.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-cdpid_ax` | Collegio Dei Periti Industriali e Dei Periti Industriali Laureati dell | IT / Basilicata | perindpotenza.it | cleared by is_legit gate: unrelated |
-| … | 587 more in tasks.jsonl | | | |
+| … | 591 more in tasks.jsonl | | | |
 
 ## IT-BACKEND — Find public evidence of the mailbox provider behind a security gateway
 
@@ -100,18 +100,22 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-BACKEND:IT-COM-037007` | Comune di Borgo Tossignano | IT / Emilia-Romagna | comune.borgotossignano.bo.it | MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary) |
 | `IT-BACKEND:IT-COM-037009` | Comune di Calderara di Reno | IT / Emilia-Romagna | comune.calderaradireno.bo.it | MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary) |
 | `IT-BACKEND:IT-COM-037012` | Comune di Casalfiumanese | IT / Emilia-Romagna | comune.casalfiumanese.bo.it | MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary) |
-| … | 645 more in tasks.jsonl | | | |
+| … | 643 more in tasks.jsonl | | | |
 
 ## IT-VERIFY — Verify a low-confidence classification (0 < confidence < 0.60)
 
 | Task id | Entity | Country/region | Domain | Hint |
 |---|---|---|---|---|
 | `IT-VERIFY:IT-C14-odmc_069` | Ordine Dei Medici Chirurghi e Degli Odontoiatri della Provincia di Chi | IT / Abruzzo | omceoch.it | MX is hornetsecurity gateway; autodiscover points to aruba |
-| `IT-VERIFY:IT-COM-068046` | Comune di Villa Celiera | IT / Abruzzo | ww.comune.villaceliera.pe.it | MX (mail.comune.villaceliera.pe.it) is self-hosted |
 | `IT-VERIFY:IT-L33-istsc_chpm02000g` | ISTITUTO MAGISTRALE - I. GONZAGA | IT / Abruzzo | magistralechieti.edu.it | MX is gecomail vendor relay; mail managed by the PA vendor (no primary cloud signal) |
 | `IT-VERIFY:IT-SA-7P9NB79B` | ARAP SERVIZI S.R.L. | IT / Abruzzo | arapservizi.it | MX is ilger gateway; autodiscover points to aruba |
+| `IT-VERIFY:IT-COM-080014` | Comune di Brancaleone | IT / Calabria | comune.brancaleone.rc.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
+| `IT-VERIFY:IT-COM-080051` | Comune di Molochio | IT / Calabria | comune.molochio.rc.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
+| `IT-VERIFY:IT-COM-065094` | Comune di Petina | IT / Campania | comunedipetina.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
 | `IT-VERIFY:IT-L18-udcac` | Unione Dei Comuni Antico Clanis | IT / Campania | unioneanticoclanis.it | MX (mail.parktons.com) is self-hosted |
+| `IT-VERIFY:IT-L33-istsc_naee125008` | I CIRCOLO DIDATTICO 'BASILIO CECCHI' DI CASTELLAMMARE DI STABIA | IT / Campania | primocircolocecchi.edu.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
 | `IT-VERIFY:IT-L33-istsc_sais00600e` | ISTITUTO SUPERIORE - GIOVANNI XXIII | IT / Campania | iisgiovanni23.edu.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
+| `IT-VERIFY:IT-L34-XNCRNJTA` | ISTITUTI RIUNITI DI ASSISTENZA ALL'INFANZIA | IT / Campania | aspmassalubrense.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
 | `IT-VERIFY:IT-L37-gisec` | Gisec S.P.A. - Gestione Impianti e Servizi Ecologici Casertani S.P.A. | IT / Campania | gisecspa.it | MX is sophos gateway; autodiscover points to aruba |
 | `IT-VERIFY:IT-SA-KHD93DIQ` | Training & Job cooperativa arl | IT / Campania | ipsarcangelo.com | MX (ipsarcangelo.com) is self-hosted |
 | `IT-VERIFY:IT-C13-ac_fe` | Automobile Club Ferrara | IT / Emilia-Romagna | ferrara.aci.it | MX is cbsolt vendor relay; mail managed by the PA vendor (no primary cloud signal) |
@@ -123,7 +127,9 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-VERIFY:IT-COM-030026` | Comune di Cividale del Friuli | IT / Friuli-Venezia Giulia | comune.cividale-del-friuli.ud.it | MX (mail03.regione.fvg.it, mail04.regione.fvg.it) is self-hosted |
 | `IT-VERIFY:IT-COM-030030` | Comune di Corno di Rosazzo | IT / Friuli-Venezia Giulia | comune.corno-di-rosazzo.ud.it | MX (relay-rupar-pri.regione.fvg.it, relay-rupar-sec.regione.fvg.it) is self-hosted |
 | `IT-VERIFY:IT-COM-030062` | Comune di Mortegliano | IT / Friuli-Venezia Giulia | comune.mortegliano.ud.it | MX (mx1.nauta.it) is self-hosted |
+| `IT-VERIFY:IT-COM-030079` | Comune di Pozzuolo del Friuli | IT / Friuli-Venezia Giulia | comune.pozzuolo.udine.it | MX (mail03.regione.fvg.it, mail04.regione.fvg.it) is self-hosted |
 | `IT-VERIFY:IT-COM-030116` | Comune di Tarcento | IT / Friuli-Venezia Giulia | comune.tarcento.ud.it | MX (relay-rupar-pri.regione.fvg.it, relay-rupar-sec.regione.fvg.it) is self-hosted |
+| `IT-VERIFY:IT-COM-030128` | Comune di Trivignano Udinese | IT / Friuli-Venezia Giulia | comune.trivignano-udinese.ud.it | MX (mail21.regione.fvg.it, mail22.regione.fvg.it) is self-hosted |
 | `IT-VERIFY:IT-COM-030131` | Comune di Venzone | IT / Friuli-Venezia Giulia | comune.venzone.ud.it | MX (relay-rupar-pri.regione.fvg.it, relay-rupar-sec.regione.fvg.it) is self-hosted |
 | `IT-VERIFY:IT-COM-031008` | Comune di Gradisca d'Isonzo | IT / Friuli-Venezia Giulia | comune.gradisca-d-isonzo.go.it | MX (relay-rupar-pri.regione.fvg.it, relay-rupar-sec.regione.fvg.it) is self-hosted |
 | `IT-VERIFY:IT-COM-031023` | Comune di Staranzano | IT / Friuli-Venezia Giulia | comune.staranzano.go.it | MX (relay-rupar-pri.regione.fvg.it, relay-rupar-sec.regione.fvg.it) is self-hosted |
@@ -138,15 +144,9 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-VERIFY:IT-COM-058047` | Comune di Guidonia Montecelio | IT / Lazio | comune.guidoniamontecelio.rm.it | MX is carbonio gateway; autodiscover points to aruba |
 | `IT-VERIFY:IT-COM-058049` | Comune di Labico | IT / Lazio | comune.labico.rm.it | MX (mail.comune.labico.rm.it) is self-hosted |
 | `IT-VERIFY:IT-COM-058099` | Comune di Sant'Oreste | IT / Lazio | santoreste.it | MX is sophos gateway; autodiscover points to aruba |
+| `IT-VERIFY:IT-COM-058106` | Comune di Torrita Tiberina | IT / Lazio | comune.torritatiberina.rm.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
 | `IT-VERIFY:IT-COM-058119` | Comune di San Cesareo | IT / Lazio | comune.sancesareo.rm.it | MX is sophos gateway; autodiscover points to aruba |
-| `IT-VERIFY:IT-COM-059020` | Comune di Prossedi | IT / Lazio | comune.prossedi.lt.it | MX (mail.global.frontbridge.com) is self-hosted |
-| `IT-VERIFY:IT-COM-060001` | Comune di Acquafondata | IT / Lazio | comune.acquafondata.fr.it | MX (mail.comune.acquafondata.fr.it) is self-hosted |
-| `IT-VERIFY:IT-L18-udcvt` | Unione Dei Comuni Valle del Tevere Soratte | IT / Lazio | santoreste.rm.gov.it | MX is sophos gateway; autodiscover points to aruba |
-| `IT-VERIFY:IT-L33-iisepri` | I.I.S. Elena Principessa di Napoli | IT / Lazio | iisepnrieti.edu.it | MX is gecomail vendor relay; mail managed by the PA vendor (no primary cloud signal) |
-| `IT-VERIFY:IT-L33-istsc_riic806008` | ISTITUTO COMPRENSIVO - LEONESSA | IT / Lazio | istitutocomprensivodileonessa.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
-| `IT-VERIFY:IT-L33-istsc_rmic892003` | ISTITUTO COMPRENSIVO - IC V. PACIFICI | IT / Lazio | tivoli4pacifici.edu.it | MX is gecomail gateway; autodiscover points to aruba |
-| `IT-VERIFY:IT-L33-istsc_rmic8c3007` | Istituto Comprensivo di Frascati | IT / Lazio | icdifrascati.edu.it | riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted d |
-| … | 79 more in tasks.jsonl | | | |
+| … | 86 more in tasks.jsonl | | | |
 
 ## EU-DOMAIN — Document with an official source the mail domain of an EU security body
 

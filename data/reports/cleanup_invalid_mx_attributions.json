@@ -1,5 +1,5 @@
 {
-  "n_purged": 505,
+  "n_purged": 507,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -1056,6 +1056,17 @@
       "old_mx": "smtp1.invallee.it",
       "old_provider": "microsoft",
       "old_reason": "MX is invallee gateway; SPF+DKIM confirm microsoft"
+    },
+    {
+      "id": "IT-C14-orfap_ts",
+      "name": "Ordine dei Farmacisti della Provincia di Trieste",
+      "codice_ipa": "orfap_ts",
+      "seed_domain": "farmacistitrieste.it",
+      "claimed_domain": "comune.trieste.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mx-01-eu-central-1.prod.hydra.sophos.com",
+      "old_provider": "unknown",
+      "old_reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
     },
     {
       "id": "IT-C3-anlpa",
@@ -3265,8 +3276,8 @@
       "claimed_domain": "comune.raiano.aq.it",
       "reject_reason": "unrelated",
       "old_mx": "mail.comune.raiano.aq.it",
-      "old_provider": "independent",
-      "old_reason": "MX (mail.comune.raiano.aq.it) is self-hosted"
+      "old_provider": "aruba",
+      "old_reason": "MX (mail.comune.raiano.aq.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)"
     },
     {
       "id": "IT-L18-uva",
@@ -3958,8 +3969,8 @@
       "claimed_domain": "comune.paterno.ct.it",
       "reject_reason": "unrelated",
       "old_mx": "mail.comune.paterno.ct.it",
-      "old_provider": "independent",
-      "old_reason": "MX (mail.comune.paterno.ct.it) is self-hosted"
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.comune.paterno.ct.it) hosted on Local ISP (Fastweb (IT))"
     },
     {
       "id": "IT-L34-isalt",
@@ -5368,6 +5379,17 @@
       "old_mx": "smtp.google.com",
       "old_provider": "google",
       "old_reason": "MX record (smtp.google.com) matches Google"
+    },
+    {
+      "id": "IT-S01-sacps",
+      "name": "Srr 4 Ato Caltanissetta Provincia Sud",
+      "codice_ipa": "sacps",
+      "seed_domain": "srrato4clsud.it",
+      "claimed_domain": "comune.gela.cl.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mail.comune.gela.cl.it",
+      "old_provider": "aruba",
+      "old_reason": "MX (mail.comune.gela.cl.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)"
     },
     {
       "id": "IT-S01-scshpsrl",

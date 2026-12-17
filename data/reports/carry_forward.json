@@ -1,19 +1,38 @@
 {
- "date": "2026-12-16",
- "candidates": 1,
+ "date": "2026-12-17",
+ "candidates": 3,
  "by_action": {
-  "accepted_none": 1
+  "accepted_none": 1,
+  "carried": 2
  },
  "systemic": false,
  "entities": [
   {
-   "id": "IT-COM-066093",
-   "name": "Comune di Scanno",
-   "domain": "comune.scanno.aq.it",
+   "id": "IT-C14-orfap_ts",
+   "name": "Ordine dei Farmacisti della Provincia di Trieste",
+   "domain": "farmacistitrieste.it",
    "previous_provider": "aruba",
    "mx_status": "none",
    "action": "accepted_none",
    "since": null
+  },
+  {
+   "id": "IT-COM-096004",
+   "name": "Comune di Biella",
+   "domain": "comune.biella.it",
+   "previous_provider": "pa-contractor-private",
+   "mx_status": "ok",
+   "action": "carried",
+   "since": "2026-12-17"
+  },
+  {
+   "id": "IT-L2-arpa_laz",
+   "name": "Agenzia Regionale per la Protezione dell'Ambiente del Lazio",
+   "domain": "arpalazio.it",
+   "previous_provider": "aruba",
+   "mx_status": "ok",
+   "action": "carried",
+   "since": "2026-12-17"
   }
  ]
 }
