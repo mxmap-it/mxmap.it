@@ -23443,7 +23443,7 @@
     "IT-C3-AGENAS": {
       "name": "Agenzia Nazionale per i Servizi Sanitari Regionali - AGENAS",
       "provider": "microsoft",
-      "domain": "agenas.gov.it",
+      "domain": "agenas.it",
       "confidence": 95,
       "flags": [
         "spf_strict",
@@ -30147,12 +30147,12 @@
     },
     "IT-COM-002096": {
       "name": "Comune di Pila",
-      "provider": "regional-public",
-      "domain": "comune.pila.vc.it",
-      "confidence": 90,
+      "provider": "independent",
+      "domain": "cert.ruparpiemonte.it",
+      "confidence": 80,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -31604,12 +31604,12 @@
     },
     "IT-COM-004005": {
       "name": "Comune di Alto",
-      "provider": "regional-public",
-      "domain": "comune.alto.cn.it",
-      "confidence": 90,
+      "provider": "independent",
+      "domain": "cert.ruparpiemonte.it",
+      "confidence": 80,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -33711,12 +33711,12 @@
     },
     "IT-COM-004188": {
       "name": "Comune di Rocca Ciglie'",
-      "provider": "regional-public",
-      "domain": "comune.roccaciglie.cn.it",
-      "confidence": 90,
+      "provider": "independent",
+      "domain": "cert.ruparpiemonte.it",
+      "confidence": 80,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -35775,13 +35775,13 @@
     },
     "IT-COM-006002": {
       "name": "Comune di Albera Ligure",
-      "provider": "unknown",
-      "domain": "comune.alberaligure.al.it",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "cert.ruparpiemonte.it",
+      "confidence": 80,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "independent_mx_with_cloud_spf",
+        "provider_classified"
       ]
     },
     "IT-COM-006003": {
@@ -90513,13 +90513,12 @@
     },
     "IT-COM-066093": {
       "name": "Comune di Scanno",
-      "provider": "unknown",
+      "provider": "aruba",
       "domain": "comune.scanno.aq.it",
-      "confidence": 15,
+      "confidence": 68,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "provider_classified"
       ]
     },
     "IT-COM-066094": {
@@ -108573,11 +108572,10 @@
     "IT-COM-096077": {
       "name": "Comune di Vigliano Biellese",
       "provider": "aruba",
-      "domain": "comune.vigliano.bi.it",
-      "confidence": 78,
+      "domain": "pec.vigliano.info",
+      "confidence": 68,
       "flags": [
         "spf_softfail",
-        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -119051,7 +119049,7 @@
     "IT-CONS-cidssos": {
       "name": "Consorzio Intercomunale Dei Servizi Sociali - Ciss Ossola",
       "provider": "aruba",
-      "domain": "cissossola.it",
+      "domain": "ciss-ossola.it",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -137834,12 +137832,13 @@
     },
     "IT-L33-KUA0LWFK": {
       "name": "ISTITUTO D'ISTRUZIONE SUPERIORE ARIANO IRPINO",
-      "provider": "seeweb",
-      "domain": "istitutosuperioreariano.it",
-      "confidence": 90,
+      "provider": "google",
+      "domain": "polotecnicoariano.edu.it",
+      "confidence": 78,
       "flags": [
-        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
+        "multi_provider_spf:aruba+google",
         "provider_classified"
       ]
     },
@@ -143696,14 +143695,13 @@
     },
     "IT-L33-icdbos": {
       "name": "Istituto Comprensivo Don Bosco",
-      "provider": "google",
-      "domain": "icdonboscocava.edu.it",
-      "confidence": 93,
+      "provider": "pa-contractor-private",
+      "domain": "icdonboscocava.it",
+      "confidence": 85,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L33-icdc": {
@@ -163463,12 +163461,13 @@
     },
     "IT-L33-istsc_boic82800e": {
       "name": "ISTITUTO COMPRENSIVO - IC DI OZZANO DELL'EMILIA",
-      "provider": "google",
-      "domain": "icozzano.istruzioneer.it",
-      "confidence": 88,
+      "provider": "istruzione-miur-tenant",
+      "domain": "icozzano.edu.it",
+      "confidence": 80,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -169054,14 +169053,13 @@
     },
     "IT-L33-istsc_clis01300e": {
       "name": "ISTITUTO SUPERIORE - L. RUSSO",
-      "provider": "google",
-      "domain": "iissrusso.edu.it",
-      "confidence": 53,
+      "provider": "pa-contractor-private",
+      "domain": "issrusso.edu.it",
+      "confidence": 85,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L33-istsc_clpc02000x": {
@@ -173081,10 +173079,11 @@
     "IT-L33-istsc_ctic8ax00p": {
       "name": "ISTITUTO COMPRENSIVO \"MONTESSORI-GOBETTI\"",
       "provider": "google",
-      "domain": "icmontessoricaltagirone.edu.it",
-      "confidence": 50,
+      "domain": "montessorigobetti.edu.it",
+      "confidence": 88,
       "flags": [
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -218575,7 +218574,7 @@
       ]
     },
     "IT-L33-istsc_tpis02100e": {
-      "name": "ISTRUZIONE SECONDARIA SUPERIORE - 'G.B.FERRIGNO' C/VETRANO",
+      "name": "ISTITUTO SUPERIORE  G.B. FERRIGNO  V. ACCARDI  V. TITONE",
       "provider": "google",
       "domain": "ferrignoaccardititone.edu.it",
       "confidence": 53,
@@ -232084,7 +232083,7 @@
     "IT-L34-icriv": {
       "name": "A.P.S.P. \"CASE DI RIPOSO DI SOLERO\"",
       "provider": "aruba",
-      "domain": "casadiripososolero.it",
+      "domain": "casediripososolero.it",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -254232,11 +254231,11 @@
     },
     "IT-L47-csdpcm": {
       "name": "Commissario Straordinario D.P.C.M. del 21 Gennaio 2011",
-      "provider": "aruba",
-      "domain": "pec.regione.campania.it",
-      "confidence": 88,
+      "provider": "microsoft",
+      "domain": "mitigazione-rischioidrogeologico.regione.campania.it",
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -258553,6 +258552,20 @@
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
+      ]
+    },
+    "IT-S01-T3OG32BI": {
+      "name": "FVG PLUS S.P.A.",
+      "provider": "microsoft",
+      "domain": "fvgplus.it",
+      "confidence": 88,
+      "flags": [
+        "multiple_mx",
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "provider_via_gateway_spf",
+        "autodiscover_confirms"
       ]
     },
     "IT-S01-TQNOGMFE": {
@@ -262973,11 +262986,11 @@
     },
     "IT-SA-MH8PWLTO": {
       "name": "Fondazione POL.I.S.",
-      "provider": "aruba",
-      "domain": "pec.regione.campania.it",
-      "confidence": 88,
+      "provider": "microsoft",
+      "domain": "fondazionepolis.regione.campania.it",
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -266436,20 +266449,6 @@
         "spf_softfail",
         "mx_spf_match",
         "provider_classified",
-        "autodiscover_confirms"
-      ]
-    },
-    "IT-SAG-T3OG32BI": {
-      "name": "FVG PLUS S.P.A.",
-      "provider": "microsoft",
-      "domain": "fvgplus.it",
-      "confidence": 88,
-      "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },

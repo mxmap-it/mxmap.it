@@ -58322,7 +58322,9 @@
     "district": "Rieti",
     "domain": "comune.maglianosabina.ri.it",
     "osm_relation_id": 41980,
-    "domain_fallbacks": [],
+    "domain_fallbacks": [
+      "pec.comune.maglianosabina.ri.it"
+    ],
     "ipa_codice_ipa": "c_e812",
     "ipa_codice_categoria": "L6",
     "ipa_codice_istat": "11116252",
@@ -188730,7 +188732,7 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "icdonboscocava.edu.it",
+    "domain": "icdonboscocava.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
       "istruzione.it"
@@ -224263,7 +224265,7 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "iissrusso.edu.it",
+    "domain": "issrusso.edu.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
       "istruzione.it"
@@ -230343,7 +230345,7 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "icmontessoricaltagirone.edu.it",
+    "domain": "montessorigobetti.edu.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
       "istruzione.it"
@@ -298911,7 +298913,7 @@
   },
   {
     "id": "IT-L33-istsc_tpis02100e",
-    "name": "ISTRUZIONE SECONDARIA SUPERIORE - 'G.B.FERRIGNO' C/VETRANO",
+    "name": "ISTITUTO SUPERIORE  G.B. FERRIGNO  V. ACCARDI  V. TITONE",
     "country": "IT",
     "region": null,
     "district": null,
@@ -312071,9 +312073,11 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "istitutosuperioreariano.it",
+    "domain": "polotecnicoariano.edu.it",
     "osm_relation_id": null,
-    "domain_fallbacks": [],
+    "domain_fallbacks": [
+      "istruzione.it"
+    ],
     "ipa_codice_ipa": "KUA0LWFK",
     "ipa_codice_categoria": "L33",
     "ipa_codice_istat": null,
@@ -355805,6 +355809,21 @@
     "domain_source": "sito_istituzionale"
   },
   {
+    "id": "IT-S01-T3OG32BI",
+    "name": "FVG PLUS S.P.A.",
+    "country": "IT",
+    "region": null,
+    "district": null,
+    "domain": "fvgplus.it",
+    "osm_relation_id": null,
+    "domain_fallbacks": [],
+    "ipa_codice_ipa": "T3OG32BI",
+    "ipa_codice_categoria": "S01",
+    "ipa_codice_istat": null,
+    "ipa_codice_comune_istat": "030129",
+    "domain_source": "sito_istituzionale"
+  },
+  {
     "id": "IT-S01-tnspa",
     "name": "Trentino Sviluppo S.P.A.",
     "country": "IT",
@@ -365244,21 +365263,6 @@
     "ipa_codice_istat": null,
     "ipa_codice_comune_istat": "059011",
     "domain_source": "email_non_pec_fallback"
-  },
-  {
-    "id": "IT-SAG-T3OG32BI",
-    "name": "FVG PLUS S.P.A.",
-    "country": "IT",
-    "region": null,
-    "district": null,
-    "domain": "fvgplus.it",
-    "osm_relation_id": null,
-    "domain_fallbacks": [],
-    "ipa_codice_ipa": "T3OG32BI",
-    "ipa_codice_categoria": "SAG",
-    "ipa_codice_istat": null,
-    "ipa_codice_comune_istat": "030129",
-    "domain_source": "sito_istituzionale"
   },
   {
     "id": "IT-SAG-T9WXKSGC",

@@ -8,28 +8,28 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 
 | fascia | enti | % |
 |---|---:|---:|
-| 0.90-1.00 (molto alta) | 12160 | 53.0% |
-| 0.80-0.89 (alta) | 8038 | 35.0% |
-| 0.60-0.79 (media) | 1298 | 5.7% |
+| 0.90-1.00 (molto alta) | 12158 | 53.0% |
+| 0.80-0.89 (alta) | 8040 | 35.1% |
+| 0.60-0.79 (media) | 1300 | 5.7% |
 | 0.01-0.59 (bassa) | 126 | 0.5% |
-| 0.00 (nulla / unknown) | 1314 | 5.7% |
+| 0.00 (nulla / unknown) | 1312 | 5.7% |
 
 ## 2. Confidenza media per provider
 
 | provider | enti | confidenza media | min | max |
 |---|---:|---:|---:|---:|
-| google | 6222 | 0.871 | 0.44 | 0.94 |
-| aruba | 5106 | 0.885 | 0.40 | 0.90 |
-| microsoft | 2965 | 0.923 | 0.44 | 0.98 |
-| pa-contractor-private | 2387 | 0.744 | 0.40 | 0.80 |
+| google | 6220 | 0.871 | 0.44 | 0.94 |
+| aruba | 5105 | 0.885 | 0.40 | 0.90 |
+| microsoft | 2967 | 0.923 | 0.44 | 0.98 |
+| pa-contractor-private | 2389 | 0.744 | 0.40 | 0.80 |
 | local-isp | 1540 | 0.801 | 0.80 | 0.90 |
-| unknown | 1314 | 0.000 | 0.00 | 0.00 |
-| regional-public | 896 | 0.867 | 0.80 | 0.90 |
-| independent | 836 | 0.712 | 0.50 | 0.80 |
-| istruzione-miur-tenant | 804 | 0.980 | 0.98 | 0.98 |
+| unknown | 1312 | 0.000 | 0.00 | 0.00 |
+| regional-public | 893 | 0.866 | 0.80 | 0.90 |
+| independent | 840 | 0.713 | 0.50 | 0.80 |
+| istruzione-miur-tenant | 805 | 0.980 | 0.98 | 0.98 |
 | register-it | 661 | 0.800 | 0.80 | 0.90 |
 | ovh | 78 | 0.894 | 0.40 | 0.90 |
-| seeweb | 74 | 0.842 | 0.80 | 0.90 |
+| seeweb | 73 | 0.841 | 0.80 | 0.90 |
 | hetzner | 30 | 0.800 | 0.80 | 0.80 |
 | ionos | 8 | 0.900 | 0.90 | 0.90 |
 | infomaniak | 6 | 0.900 | 0.90 | 0.90 |
@@ -41,12 +41,12 @@ Livelli di confidenza della classificazione email, analitici e aggregati. Metodo
 
 | regola | enti | % |
 |---|---:|---:|
-| `mx_spf` | 12160 | 53.0% |
-| `mx_only` | 5908 | 25.8% |
-| `dom_mx_spf` | 2130 | 9.3% |
-| `frgn_mx_spf` | 782 | 3.4% |
+| `mx_spf` | 12158 | 53.0% |
+| `mx_only` | 5906 | 25.7% |
+| `dom_mx_spf` | 2134 | 9.3% |
+| `frgn_mx_spf` | 784 | 3.4% |
 | `gateway_no_primary` | 683 | 3.0% |
-| `no_mx` | 631 | 2.8% |
+| `no_mx` | 629 | 2.7% |
 | `spf_gw` | 291 | 1.3% |
 | `dom_mx_only` | 218 | 1.0% |
 | `frgn_mx_only` | 77 | 0.3% |
@@ -59,10 +59,10 @@ Dove risiede fisicamente il server di posta in entrata (Team Cymru ASN country):
 
 | giurisdizione | enti | % |
 |---|---:|---:|
-| 🇮🇹 Domestica (IT) | 10371 | 45.2% |
+| 🇮🇹 Domestica (IT) | 10370 | 45.2% |
 | Mista (IT + estero) | 241 | 1.1% |
-| 🌍 Estera | 11611 | 50.6% |
-| Sconosciuta | 713 | 3.1% |
+| 🌍 Estera | 11614 | 50.6% |
+| Sconosciuta | 711 | 3.1% |
 
 **Domestic MX override** applicato a **204** enti: classificati cloud (Microsoft/Google) per segnale tenant/DKIM, ma con MX in entrata self-hosted domestico → riclassificati `independent` (il tenant cloud riflette Teams/SharePoint, non la posta).
 

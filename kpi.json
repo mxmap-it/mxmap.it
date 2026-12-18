@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-17T12:37:16Z",
+  "generated_at": "2026-12-18T11:29:24Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
     "n_entities": 22936,
-    "n_with_mx": 22310,
-    "coverage_pct": 94.27
+    "n_with_mx": 22312,
+    "coverage_pct": 94.28
   },
   "indices": {
     "isd": 53.19,
     "cloud_act_pct": 46.23,
-    "n_classified": 21622
+    "n_classified": 21624
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 9998,
+      "count": 9999,
       "pct": 43.6,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -25,12 +25,12 @@
       "label": "Europeo (non italiano)"
     },
     "it": {
-      "count": 11500,
+      "count": 11501,
       "pct": 50.1,
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1314,
+      "count": 1312,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -44,32 +44,32 @@
     },
     {
       "name": "Google Workspace",
-      "count": 6222,
+      "count": 6220,
       "pct": 27.1,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Microsoft 365",
-      "count": 3769,
+      "count": 3772,
       "pct": 16.4,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Sconosciuto",
-      "count": 1314,
+      "count": 1312,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
     {
       "name": "Cloud Italiano",
-      "count": 896,
+      "count": 893,
       "pct": 3.9,
       "sovereignty": "it"
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 836,
-      "pct": 3.6,
+      "count": 840,
+      "pct": 3.7,
       "sovereignty": "it"
     },
     {
@@ -113,19 +113,19 @@
     {
       "cluster": "Consorzi e Unioni di enti locali",
       "n_entities": 1429,
-      "usa_pct": 19.3,
+      "usa_pct": 19.4,
       "dominant_provider": "Provider Italiano"
     },
     {
       "cluster": "Gestori di pubblici servizi",
-      "n_entities": 1175,
+      "n_entities": 1176,
       "usa_pct": 42.9,
       "dominant_provider": "Microsoft 365"
     },
     {
       "cluster": "Stazioni Appaltanti",
-      "n_entities": 632,
-      "usa_pct": 49.2,
+      "n_entities": 631,
+      "usa_pct": 49.3,
       "dominant_provider": "Microsoft 365"
     },
     {
