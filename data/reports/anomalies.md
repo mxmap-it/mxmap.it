@@ -1,10 +1,10 @@
 # Anomalie — Osservatorio Sovranità PA (IT)
 
-**1478 enti anomali** su 22936 (6.44%). Di cui 166 classificati ma anomali.
+**1475 enti anomali** su 22937 (6.43%). Di cui 163 classificati ma anomali.
 
 | tipo | enti |
 |---|---:|
-| Backend dietro gateway non determinabile | 688 |
-| Nessun MX | 624 |
+| Backend dietro gateway non determinabile | 687 |
+| Nessun MX | 625 |
 | Bassa confidenza (<0,60) | 126 |
-| MX non geolocalizzato | 87 |
+| MX non geolocalizzato | 84 |

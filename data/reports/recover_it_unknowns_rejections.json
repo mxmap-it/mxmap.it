@@ -2,11 +2,6 @@
   "n_rejected": 366,
   "items": [
     {
-      "id": "IT-C14-cip_a",
-      "fallback": "opi-go.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-C14-citsr",
       "fallback": "tsrm.org",
       "reason": "unrelated"
@@ -15,11 +10,6 @@
       "id": "IT-C14-cnav",
       "fallback": "notariato.it",
       "reason": "pec_provider:notariato.it"
-    },
-    {
-      "id": "IT-L33-gkic_ud",
-      "fallback": "schule.suedtirol.it",
-      "reason": "pa_shared_platform_out_of_scope:schule.suedtirol.it"
     },
     {
       "id": "IT-C14-cnbl",
@@ -47,14 +37,14 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-C14-cpa_006",
-      "fallback": "agrotecnici.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-L33-icbcs_bz",
       "fallback": "scuola.alto-adige.it",
       "reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it"
+    },
+    {
+      "id": "IT-C14-cpa_006",
+      "fallback": "agrotecnici.it",
+      "reason": "unrelated"
     },
     {
       "id": "IT-C14-cpar",
@@ -187,12 +177,17 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-icspm_tn",
+      "fallback": "scuole.provincia.tn.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-C14-odcec_at",
       "fallback": "odcec-asti.it",
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-icspm_tn",
+      "id": "IT-L33-icspstn5",
       "fallback": "scuole.provincia.tn.it",
       "reason": "unrelated"
     },
@@ -207,9 +202,9 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-icspstn5",
-      "fallback": "scuole.provincia.tn.it",
-      "reason": "unrelated"
+      "id": "IT-L33-icsvm_bz",
+      "fallback": "scuola.alto-adige.it",
+      "reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it"
     },
     {
       "id": "IT-C14-oddadfro",
@@ -220,11 +215,6 @@
       "id": "IT-C14-oddadfv",
       "fallback": "fodafveneto.it",
       "reason": "unrelated"
-    },
-    {
-      "id": "IT-L33-icsvm_bz",
-      "fallback": "scuola.alto-adige.it",
-      "reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it"
     },
     {
       "id": "IT-C14-oddadnu",
@@ -252,6 +242,11 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-iiad_tn",
+      "fallback": "scuole.provincia.tn.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-C14-oddc_060",
       "fallback": "fr.odcec.com",
       "reason": "unrelated"
@@ -259,11 +254,6 @@
     {
       "id": "IT-C14-oddc_095",
       "fallback": "gmail.com",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L33-iiad_tn",
-      "fallback": "scuole.provincia.tn.it",
       "reason": "unrelated"
     },
     {
@@ -307,6 +297,11 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-ipbp_",
+      "fallback": "scuola.alto-adige.it",
+      "reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it"
+    },
+    {
       "id": "IT-C14-omvna",
       "fallback": "gmail.com",
       "reason": "unrelated"
@@ -315,11 +310,6 @@
       "id": "IT-C14-opapp_02",
       "fallback": "rovigo.archiworld.it",
       "reason": "unrelated"
-    },
-    {
-      "id": "IT-L33-ipbp_",
-      "fallback": "scuola.alto-adige.it",
-      "reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it"
     },
     {
       "id": "IT-C14-opmv_093",
@@ -352,11 +342,6 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-C5-gnddp",
-      "fallback": "garantenpl.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-L33-isajm_",
       "fallback": "mail.scuole.vda.it",
       "reason": "unrelated"
@@ -367,14 +352,19 @@
       "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
     },
     {
-      "id": "IT-C7-eaipa",
-      "fallback": "giustizia.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-L33-isapdcao",
       "fallback": "regione.vda.it",
       "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
+    },
+    {
+      "id": "IT-C5-gnddp",
+      "fallback": "garantenpl.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-C7-eaipa",
+      "fallback": "giustizia.it",
+      "reason": "unrelated"
     },
     {
       "id": "IT-L33-iscme_",
@@ -392,12 +382,17 @@
       "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
     },
     {
+      "id": "IT-L33-iscmv_",
+      "fallback": "regione.vda.it",
+      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
+    },
+    {
       "id": "IT-COM-001113",
       "fallback": "municipiodigermagnano.it",
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-iscmv_",
+      "id": "IT-L33-isem_",
       "fallback": "regione.vda.it",
       "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
     },
@@ -407,18 +402,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-isem_",
-      "fallback": "regione.vda.it",
-      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
-    },
-    {
       "id": "IT-COM-001223",
       "fallback": "comuneromano.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-COM-001262",
-      "fallback": "comunedisciolze.it",
       "reason": "unrelated"
     },
     {
@@ -437,6 +422,11 @@
       "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
     },
     {
+      "id": "IT-COM-001262",
+      "fallback": "comunedisciolze.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-L33-isle",
       "fallback": "regione.vda.it",
       "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
@@ -452,6 +442,11 @@
       "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
     },
     {
+      "id": "IT-L33-isrma_",
+      "fallback": "regione.vda.it",
+      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
+    },
+    {
       "id": "IT-COM-004121",
       "fallback": "martiniana.po.it",
       "reason": "unrelated"
@@ -462,29 +457,19 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-isrma_",
-      "fallback": "regione.vda.it",
-      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
-    },
-    {
       "id": "IT-COM-004212",
       "fallback": "comunedisantavittoriadalba.it",
       "reason": "unrelated"
     },
     {
-      "id": "IT-COM-004249",
-      "fallback": "reteunitaria.piemonte.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L33-iswm_",
-      "fallback": "regione.vda.it",
-      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
-    },
-    {
       "id": "IT-L33-issr_",
       "fallback": "regione.vda.it",
       "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
+    },
+    {
+      "id": "IT-COM-004249",
+      "fallback": "reteunitaria.piemonte.it",
+      "reason": "unrelated"
     },
     {
       "id": "IT-COM-006016",
@@ -507,24 +492,9 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-itr",
-      "fallback": "regione.vda.it",
-      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
-    },
-    {
-      "id": "IT-L33-lc_tn",
-      "fallback": "scuole.provincia.tn.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-COM-009015",
       "fallback": "comunecairo.it",
       "reason": "unrelated"
-    },
-    {
-      "id": "IT-L33-lseb_",
-      "fallback": "regione.vda.it",
-      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
     },
     {
       "id": "IT-COM-009033",
@@ -547,28 +517,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-itongr",
-      "fallback": "gmail.com",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-COM-018156",
       "fallback": "libero.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L33-st_",
-      "fallback": "schule.suedtirol.it",
-      "reason": "pa_shared_platform_out_of_scope:schule.suedtirol.it"
-    },
-    {
-      "id": "IT-COM-021019",
-      "fallback": "kastelruth.eu",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L34-cotl",
-      "fallback": "gmail.com",
       "reason": "unrelated"
     },
     {
@@ -577,8 +527,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L34-crca",
-      "fallback": "gmail.com",
+      "id": "IT-COM-021019",
+      "fallback": "kastelruth.eu",
       "reason": "unrelated"
     },
     {
@@ -587,18 +537,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L34-crgx_",
-      "fallback": "libero.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-COM-022157",
       "fallback": "comune.ronchivalsugana.tn.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L34-crmadd",
-      "fallback": "gmail.com",
       "reason": "unrelated"
     },
     {
@@ -607,18 +547,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L34-crssa",
-      "fallback": "gmail.com",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-COM-022244",
       "fallback": "comuneportedirendena.tn.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L34-csaasb",
-      "fallback": "virgilio.it",
       "reason": "unrelated"
     },
     {
@@ -632,18 +562,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L34-irsbs",
-      "fallback": "tiscali.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-COM-023056",
       "fallback": "comunepalu.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L34-isalt",
-      "fallback": "hotmail.it",
       "reason": "unrelated"
     },
     {
@@ -652,23 +572,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L34-itlep",
-      "fallback": "virgilio.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-COM-025046",
       "fallback": "cmcs.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L34-opasm",
-      "fallback": "inwind.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L34-silb",
-      "fallback": "gmail.com",
       "reason": "unrelated"
     },
     {
@@ -682,38 +587,13 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L35-urdcca",
-      "fallback": "abruzzo.camcom.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L36-VTH34HOV",
-      "fallback": "uslcentro.toscana.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-COM-033036",
       "fallback": "comune-pontedellolio.it",
       "reason": "unrelated"
     },
     {
-      "id": "IT-L36-ZQMO4KDH",
-      "fallback": "consorziopagus.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L36-camam",
-      "fallback": "virgilio.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-COM-036020",
       "fallback": "comune.marano.mo.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L36-cassb",
-      "fallback": "libero.it",
       "reason": "unrelated"
     },
     {
@@ -757,6 +637,11 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-iswm_",
+      "fallback": "regione.vda.it",
+      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
+    },
+    {
       "id": "IT-COM-058070",
       "fallback": "comunedinemi.rm.it",
       "reason": "unrelated"
@@ -777,9 +662,24 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-itr",
+      "fallback": "regione.vda.it",
+      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
+    },
+    {
+      "id": "IT-L33-lc_tn",
+      "fallback": "scuole.provincia.tn.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-058109",
       "fallback": "comunevallinfreda.rm.it",
       "reason": "unrelated"
+    },
+    {
+      "id": "IT-L33-lseb_",
+      "fallback": "regione.vda.it",
+      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
     },
     {
       "id": "IT-COM-059013",
@@ -817,6 +717,11 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-itongr",
+      "fallback": "gmail.com",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-063019",
       "fallback": "comunecasamicciola.it",
       "reason": "unrelated"
@@ -827,6 +732,11 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-st_",
+      "fallback": "schule.suedtirol.it",
+      "reason": "pa_shared_platform_out_of_scope:schule.suedtirol.it"
+    },
+    {
       "id": "IT-COM-064120",
       "fallback": "comunezungoli.it",
       "reason": "unrelated"
@@ -834,6 +744,11 @@
     {
       "id": "IT-COM-065065",
       "fallback": "tiscali.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L34-cotl",
+      "fallback": "gmail.com",
       "reason": "unrelated"
     },
     {
@@ -847,8 +762,18 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L34-crca",
+      "fallback": "gmail.com",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-066009",
       "fallback": "comune.barisciano.aq.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L34-crgx_",
+      "fallback": "libero.it",
       "reason": "unrelated"
     },
     {
@@ -857,8 +782,18 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L34-crmadd",
+      "fallback": "gmail.com",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-066031",
       "fallback": "katamail.com",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L34-crssa",
+      "fallback": "gmail.com",
       "reason": "unrelated"
     },
     {
@@ -867,8 +802,18 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L34-csaasb",
+      "fallback": "virgilio.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-066097",
       "fallback": "comunesecinaro.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L34-irsbs",
+      "fallback": "tiscali.it",
       "reason": "unrelated"
     },
     {
@@ -877,12 +822,32 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L34-isalt",
+      "fallback": "hotmail.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L34-itlep",
+      "fallback": "virgilio.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-068031",
       "fallback": "comune.picciano.pe.it",
       "reason": "unrelated"
     },
     {
+      "id": "IT-L34-opasm",
+      "fallback": "inwind.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-069029",
+      "fallback": "gmail.com",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L34-silb",
       "fallback": "gmail.com",
       "reason": "unrelated"
     },
@@ -897,13 +862,28 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L35-urdcca",
+      "fallback": "abruzzo.camcom.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-069072",
       "fallback": "comune.ripateatina.ch.it",
       "reason": "unrelated"
     },
     {
+      "id": "IT-L36-VTH34HOV",
+      "fallback": "uslcentro.toscana.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-COM-069078",
       "fallback": "comune.rosello.ch.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L36-ZQMO4KDH",
+      "fallback": "consorziopagus.it",
       "reason": "unrelated"
     },
     {
@@ -914,6 +894,16 @@
     {
       "id": "IT-COM-070004",
       "fallback": "tin.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L36-camam",
+      "fallback": "virgilio.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L36-cassb",
+      "fallback": "libero.it",
       "reason": "unrelated"
     },
     {
@@ -1122,13 +1112,13 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-COM-114051",
-      "fallback": "tiscali.it",
+      "id": "IT-L37-scirs",
+      "fallback": "libero.it",
       "reason": "unrelated"
     },
     {
-      "id": "IT-L37-scirs",
-      "fallback": "libero.it",
+      "id": "IT-COM-114051",
+      "fallback": "tiscali.it",
       "reason": "unrelated"
     },
     {
@@ -1287,18 +1277,13 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L1-asbucdo",
-      "fallback": "rolmail.net",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-L47-cslssaq",
       "fallback": "mit.gov.it",
       "reason": "unrelated"
     },
     {
-      "id": "IT-L1-asbucter",
-      "fallback": "virgilio.it",
+      "id": "IT-L1-asbucdo",
+      "fallback": "rolmail.net",
       "reason": "unrelated"
     },
     {
@@ -1307,8 +1292,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L1-asbucua",
-      "fallback": "rolmail.net",
+      "id": "IT-L1-asbucter",
+      "fallback": "virgilio.it",
       "reason": "unrelated"
     },
     {
@@ -1317,13 +1302,23 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L1-asbucvt",
-      "fallback": "virgilio.it",
+      "id": "IT-L1-asbucua",
+      "fallback": "rolmail.net",
       "reason": "unrelated"
     },
     {
       "id": "IT-L8-irpsm_pv",
       "fallback": "smatteo.pv.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L1-asbucvt",
+      "fallback": "virgilio.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-SA-MT4NWYDE",
+      "fallback": "fondazioneunibs.eu",
       "reason": "unrelated"
     },
     {
@@ -1334,11 +1329,6 @@
     {
       "id": "IT-L1-assapcbz",
       "fallback": "provinz.bz.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-SA-MT4NWYDE",
-      "fallback": "fondazioneunibs.eu",
       "reason": "unrelated"
     },
     {
@@ -1582,6 +1572,11 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-istsc_cric80600n",
+      "fallback": "icsergnano.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-L18-udcfle",
       "fallback": "gmail.com",
       "reason": "unrelated"
@@ -1599,11 +1594,6 @@
     {
       "id": "IT-L18-udctc",
       "fallback": "comune.serradifalco.cl.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-L33-istsc_cric80600n",
-      "fallback": "icsergnano.it",
       "reason": "unrelated"
     },
     {
@@ -1672,11 +1662,6 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-C13-acicl",
-      "fallback": "acicl.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-L24-cdcbiim",
       "fallback": "comune.cimolais.pn.it",
       "reason": "unrelated"
@@ -1687,8 +1672,18 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-C13-acicl",
+      "fallback": "acicl.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-L28-ccars",
       "fallback": "uniba.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-L28-inn",
+      "fallback": "gmail.com",
       "reason": "unrelated"
     },
     {
@@ -1697,9 +1692,9 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L28-inn",
-      "fallback": "gmail.com",
-      "reason": "unrelated"
+      "id": "IT-L33-EEYO9QFD",
+      "fallback": "regione.vda.it",
+      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
     },
     {
       "id": "IT-C14-ZMK7OVXU",
@@ -1712,18 +1707,8 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-EEYO9QFD",
-      "fallback": "regione.vda.it",
-      "reason": "pa_shared_platform_out_of_scope:regione.vda.it"
-    },
-    {
       "id": "IT-C14-cdad_020",
       "fallback": "agrotecnici.it",
-      "reason": "unrelated"
-    },
-    {
-      "id": "IT-C14-cdglbz",
-      "fallback": "collegio.geometri.bz.it",
       "reason": "unrelated"
     },
     {
@@ -1732,23 +1717,28 @@
       "reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it"
     },
     {
-      "id": "IT-C14-cdobn",
-      "fallback": "virgilio.it",
-      "reason": "unrelated"
-    },
-    {
       "id": "IT-L33-ITECB",
       "fallback": "scuola.alto-adige.it",
       "reason": "pa_shared_platform_out_of_scope:scuola.alto-adige.it"
     },
     {
-      "id": "IT-C14-cdom_mo",
-      "fallback": "gmail.com",
+      "id": "IT-C14-cdglbz",
+      "fallback": "collegio.geometri.bz.it",
       "reason": "unrelated"
     },
     {
       "id": "IT-L33-LAR",
       "fallback": "scuole.provincia.tn.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-C14-cdobn",
+      "fallback": "virgilio.it",
+      "reason": "unrelated"
+    },
+    {
+      "id": "IT-C14-cdom_mo",
+      "fallback": "gmail.com",
       "reason": "unrelated"
     },
     {
@@ -1817,6 +1807,11 @@
       "reason": "unrelated"
     },
     {
+      "id": "IT-L33-css_001",
+      "fallback": "libero.it",
+      "reason": "unrelated"
+    },
+    {
       "id": "IT-C14-cidoap",
       "fallback": "gmail.com",
       "reason": "unrelated"
@@ -1827,9 +1822,14 @@
       "reason": "unrelated"
     },
     {
-      "id": "IT-L33-css_001",
-      "fallback": "libero.it",
+      "id": "IT-C14-cip_a",
+      "fallback": "opi-go.it",
       "reason": "unrelated"
+    },
+    {
+      "id": "IT-L33-gkic_ud",
+      "fallback": "schule.suedtirol.it",
+      "reason": "pa_shared_platform_out_of_scope:schule.suedtirol.it"
     }
   ]
 }

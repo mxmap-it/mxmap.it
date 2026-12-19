@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-18T11:29:24Z",
+  "generated_at": "2026-12-19T10:48:13Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
-    "n_entities": 22936,
+    "n_entities": 22937,
     "n_with_mx": 22312,
     "coverage_pct": 94.28
   },
   "indices": {
-    "isd": 53.19,
+    "isd": 53.18,
     "cloud_act_pct": 46.23,
-    "n_classified": 21624
+    "n_classified": 21625
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 9999,
+      "count": 10000,
       "pct": 43.6,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -38,19 +38,19 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9768,
+      "count": 9767,
       "pct": 42.6,
       "sovereignty": "it"
     },
     {
       "name": "Google Workspace",
-      "count": 6220,
+      "count": 6222,
       "pct": 27.1,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Microsoft 365",
-      "count": 3772,
+      "count": 3771,
       "pct": 16.4,
       "sovereignty": "extra_eu"
     },
@@ -68,7 +68,7 @@
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 840,
+      "count": 841,
       "pct": 3.7,
       "sovereignty": "it"
     },
@@ -94,7 +94,7 @@
   "by_cluster": [
     {
       "cluster": "Istruzione",
-      "n_entities": 8313,
+      "n_entities": 8314,
       "usa_pct": 77.2,
       "dominant_provider": "Google Workspace"
     },
@@ -113,7 +113,7 @@
     {
       "cluster": "Consorzi e Unioni di enti locali",
       "n_entities": 1429,
-      "usa_pct": 19.4,
+      "usa_pct": 19.3,
       "dominant_provider": "Provider Italiano"
     },
     {
@@ -167,7 +167,7 @@
     {
       "cluster": "PA Centrale",
       "n_entities": 55,
-      "usa_pct": 61.8,
+      "usa_pct": 63.6,
       "dominant_provider": "Microsoft 365"
     },
     {
@@ -184,7 +184,7 @@
     }
   ],
   "confidence": {
-    "mean": 0.8087,
+    "mean": 0.8088,
     "high_pct": 88.1
   }
 }

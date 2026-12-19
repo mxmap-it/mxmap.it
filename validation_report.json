@@ -1,5 +1,5 @@
 {
-  "total": 22936,
+  "total": 22937,
   "average_score": 80.6,
   "high_confidence_pct": 73.9,
   "quality_passed": false,
@@ -24357,14 +24357,14 @@
     },
     "IT-C5-cvtiap": {
       "name": "Autorita' Nazionale Anticorruzione - A.N.AC.",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "anticorruzione.it",
       "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
-        "provider_unknown",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
         "provider_via_gateway_spf"
       ]
     },
@@ -25331,7 +25331,7 @@
     "IT-C8-csgp": {
       "name": "Centro Studi Giuridici e Politici",
       "provider": "google",
-      "domain": "centrostudi.alumbria.it",
+      "domain": "alumbria.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -25540,9 +25540,8 @@
       "name": "Istituto Nazionale di Ricerca Metrologica - INRIM",
       "provider": "google",
       "domain": "inrim.it",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -25645,7 +25644,7 @@
     "IT-C8-isuc": {
       "name": "Istituto per La Storia dell'Umbria Contemporanea",
       "provider": "google",
-      "domain": "isuc.alumbria.it",
+      "domain": "alumbria.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -39043,11 +39042,13 @@
       "name": "Comune di Cervo",
       "provider": "google",
       "domain": "comune.cervo.im.it",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
+        "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-COM-008018": {
@@ -42120,13 +42121,14 @@
     },
     "IT-COM-012053": {
       "name": "Comune di Cocquio Trevisago",
-      "provider": "local-isp",
+      "provider": "aruba",
       "domain": "comune.cocquio-trevisago.va.it",
-      "confidence": 90,
+      "confidence": 83,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-012054": {
@@ -59016,9 +59018,8 @@
       "name": "Comune di Croviana",
       "provider": "google",
       "domain": "comune.croviana.tn.it",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -62623,11 +62624,11 @@
       "name": "Comune di Sarcedo",
       "provider": "pa-contractor-private",
       "domain": "comune.sarcedo.vi.it",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -64511,14 +64512,13 @@
     },
     "IT-COM-026079": {
       "name": "Comune di Segusino",
-      "provider": "microsoft",
+      "provider": "google",
       "domain": "comune.segusino.tv.it",
       "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "IT-COM-026080": {
@@ -67332,13 +67332,14 @@
     "IT-COM-030023": {
       "name": "Comune di Cervignano del Friuli",
       "provider": "unknown",
-      "domain": "cervignanodelfriuli.net",
+      "domain": "comune.cervignanodelfriuli.ud.it",
       "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_unknown"
+        "provider_unknown",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-COM-030024": {
@@ -81755,14 +81756,12 @@
     },
     "IT-COM-058122": {
       "name": "Comune di Fonte Nuova",
-      "provider": "microsoft",
-      "domain": "comune.fontenuova.rm.it",
-      "confidence": 95,
+      "provider": "independent",
+      "domain": "cert.fonte-nuova.it",
+      "confidence": 50,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-COM-059001": {
@@ -90513,12 +90512,13 @@
     },
     "IT-COM-066093": {
       "name": "Comune di Scanno",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "comune.scanno.aq.it",
-      "confidence": 68,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-COM-066094": {
@@ -122233,11 +122233,10 @@
     "IT-L1-azcv": {
       "name": "Azienda Calabria Verde",
       "provider": "aruba",
-      "domain": "calabriaverde.regione.calabria.it",
-      "confidence": 78,
+      "domain": "pec.calabriaverde.eu",
+      "confidence": 50,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -138415,6 +138414,17 @@
       "flags": [
         "spf_softfail",
         "mx_spf_mismatch",
+        "provider_classified"
+      ]
+    },
+    "IT-L33-OZXBB5ZQ": {
+      "name": "Istituto Comprensivo Collodi - Calamandrei",
+      "provider": "google",
+      "domain": "collodicalamandrei.edu.it",
+      "confidence": 88,
+      "flags": [
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -170627,7 +170637,7 @@
     },
     "IT-L33-istsc_cric80100e": {
       "name": "ISTITUTO COMPRENSIVO - IC 'DIOTTI' (CASALMAGGIORE)",
-      "provider": "local-isp",
+      "provider": "google",
       "domain": "icdiotti.edu.it",
       "confidence": 88,
       "flags": [
@@ -176033,7 +176043,7 @@
     "IT-L33-istsc_fiis00700q": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO TECNICO AGRARIO STATALE",
       "provider": "google",
-      "domain": "agrariofirenze.eu",
+      "domain": "agrariofirenze.edu.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -216502,13 +216512,13 @@
     },
     "IT-L33-istsc_toic831003": {
       "name": "ISTITUTO COMPRENSIVO - I.C.S.MAURIZIO-MARIA MONTESSORI",
-      "provider": "pa-contractor-private",
+      "provider": "google",
       "domain": "icsanmaurizio.edu.it",
-      "confidence": 85,
+      "confidence": 88,
       "flags": [
+        "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "IT-L33-istsc_toic83200v": {
@@ -217195,14 +217205,13 @@
     },
     "IT-L33-istsc_toic8ad009": {
       "name": "ISTITUTO COMPRENSIVO DAVID BERTRAND PIOSSASCO",
-      "provider": "google",
-      "domain": "icpiossasco2.edu.it",
-      "confidence": 93,
+      "provider": "pa-contractor-private",
+      "domain": "icdavidbertrand.edu.it",
+      "confidence": 85,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-L33-istsc_toic8ae005": {
@@ -227833,12 +227842,11 @@
     "IT-L33-lsmc": {
       "name": "Liceo Scientifico Marie Curie",
       "provider": "google",
-      "domain": "liceocurie.it",
-      "confidence": 53,
+      "domain": "liceocurie.edu.it",
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "mx_spf_mismatch",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -228620,7 +228628,7 @@
     "IT-L34-XQZEJ3XC": {
       "name": "arciconfraternita sant'angelo dei rossi",
       "provider": "aruba",
-      "domain": "arciconfraternitadeiross.altervista.org",
+      "domain": "arciconfraternitadeirossi.it",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -243734,7 +243742,7 @@
     "IT-L37-asaspa": {
       "name": "PLURES S.P.A.",
       "provider": "microsoft",
-      "domain": "plures.aliaserviziambientali.it",
+      "domain": "aliaserviziambientali.it",
       "confidence": 95,
       "flags": [
         "spf_strict",
@@ -254231,11 +254239,11 @@
     },
     "IT-L47-csdpcm": {
       "name": "Commissario Straordinario D.P.C.M. del 21 Gennaio 2011",
-      "provider": "microsoft",
-      "domain": "mitigazione-rischioidrogeologico.regione.campania.it",
-      "confidence": 90,
+      "provider": "aruba",
+      "domain": "pec.regione.campania.it",
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -257007,13 +257015,14 @@
     "IT-PRO-123395": {
       "name": "Provincia di Verona",
       "provider": "unknown",
-      "domain": "web.provincia.vr.it",
+      "domain": "provincia.vr.it",
       "confidence": 83,
       "flags": [
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_unknown"
+        "provider_unknown",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-PRO-12537612": {
@@ -257888,7 +257897,7 @@
     "IT-PRO-7503982": {
       "name": "Provincia di Massa Carrara",
       "provider": "google",
-      "domain": "portale.provincia.ms.it",
+      "domain": "provincia.ms.it",
       "confidence": 90,
       "flags": [
         "spf_strict",
@@ -262986,11 +262995,11 @@
     },
     "IT-SA-MH8PWLTO": {
       "name": "Fondazione POL.I.S.",
-      "provider": "microsoft",
-      "domain": "fondazionepolis.regione.campania.it",
-      "confidence": 90,
+      "provider": "aruba",
+      "domain": "pec.regione.campania.it",
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -263656,11 +263665,12 @@
       "name": "Ge.A.S.C. Gestione Aziendale Servizi Comunali",
       "provider": "microsoft",
       "domain": "geasc.it",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-SA-QWYEL3K7": {
@@ -264971,14 +264981,15 @@
     },
     "IT-SA-ZSCN5WMF": {
       "name": "Società Gasdotti Italia S.p.A.",
-      "provider": "aruba",
+      "provider": "independent",
       "domain": "sgispa.com",
       "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_suggests:microsoft"
       ]
     },
     "IT-SA-ZZ9VFE0Y": {
@@ -265010,13 +265021,12 @@
       "name": "Amaie S.P.A.",
       "provider": "microsoft",
       "domain": "amaie.it",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf"
+        "autodiscover_confirms"
       ]
     },
     "IT-SA-anci": {
@@ -265516,14 +265526,14 @@
     },
     "IT-SA-trmark": {
       "name": "Trentino Marketing S.r.l.",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "trentinomarketing.org",
-      "confidence": 83,
+      "confidence": 93,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-SAG-048X8EU7": {
@@ -265576,9 +265586,10 @@
       "name": "Consorzio di Bonifica A Sud di Anagni",
       "provider": "local-isp",
       "domain": "consorziodibonificasudanagni.it",
-      "confidence": 50,
+      "confidence": 88,
       "flags": [
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -266778,15 +266789,15 @@
     },
     "IT-SAG-asalm": {
       "name": "Atac Spa Azienda per La Mobilita'",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "atac.roma.it",
       "confidence": 85,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "multi_provider_spf:google+microsoft",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-SAG-ascg": {

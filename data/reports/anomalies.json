@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18 11:29 UTC",
+ "generated_at": "2026-12-19 10:47 UTC",
  "country": "IT",
- "total_entities": 22936,
- "anomalies_total": 1478,
- "anomalies_pct": 6.44,
+ "total_entities": 22937,
+ "anomalies_total": 1475,
+ "anomalies_pct": 6.43,
  "by_type": {
-  "no_mx": 624,
-  "gateway_no_primary": 688,
+  "no_mx": 625,
+  "gateway_no_primary": 687,
   "low_confidence": 126,
-  "geo_unknown": 87
+  "geo_unknown": 84
  },
  "by_type_label": {
   "no_mx": "Nessun MX",
@@ -21,11 +21,11 @@
   "independent": 100,
   "aruba": 23,
   "pa-contractor-private": 21,
-  "microsoft": 19,
+  "microsoft": 16,
   "google": 2,
   "ovh": 1
  },
- "classified_but_anomalous": 166,
+ "classified_but_anomalous": 163,
  "entries": [
   {
    "name": "ISTITUTO COMPRENSIVO  SANTE GIUFFRIDA - DON LA MELA",
@@ -433,17 +433,6 @@
    ],
    "mx": null,
    "reason": "cleared by is_legit gate: unrelated"
-  },
-  {
-   "name": "Autorita' Nazionale Anticorruzione - A.N.AC.",
-   "domain": "anticorruzione.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "gateway_no_primary"
-   ],
-   "mx": "mxa-003bb802.gslb.pphosted.com",
-   "reason": "MX is proofpoint gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
    "name": "Azienda Ospedaliera per L'Emergenza Cannizzaro",
@@ -1624,17 +1613,6 @@
    "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
-   "name": "Comune di Cervignano del Friuli",
-   "domain": "cervignanodelfriuli.net",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "gateway_no_primary"
-   ],
-   "mx": "mx-01-eu-central-1.prod.hydra.sophos.com",
-   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
-  },
-  {
    "name": "Consorzio Forestale Pizzo Badile",
    "domain": "cfpizzobadile.it",
    "provider": "unknown",
@@ -1907,7 +1885,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Collegio Provinciale Geometri e Geometri Laureati di Reggio Calabria",
@@ -3459,6 +3437,17 @@
    ],
    "mx": "spamtitan.antispamsolution.it",
    "reason": "MX is antispamsolution gateway; no primary signal identifies the backend (gateway_no_primary)"
+  },
+  {
+   "name": "Comune di Cervignano del Friuli",
+   "domain": "comune.cervignanodelfriuli.ud.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "gateway_no_primary"
+   ],
+   "mx": "mx-01-eu-central-1.prod.hydra.sophos.com",
+   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
    "name": "Comune di Ceto",
@@ -6538,7 +6527,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Ronchi dei Legionari",
@@ -7111,6 +7100,17 @@
    ],
    "mx": "mx-01-eu-central-1.prod.hydra.sophos.com",
    "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+  },
+  {
+   "name": "Comune di Scanno",
+   "domain": "comune.scanno.aq.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "no_mx"
+   ],
+   "mx": null,
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Schilpario",
@@ -12492,6 +12492,17 @@
    "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
+   "name": "Provincia di Verona",
+   "domain": "provincia.vr.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "gateway_no_primary"
+   ],
+   "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
+   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+  },
+  {
    "name": "Provincia del Sulcis Iglesiente",
    "domain": "provinciasulcisiglesiente.it",
    "provider": "unknown",
@@ -12731,7 +12742,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Azienda Ospedaliera Santobono Pausilipon",
@@ -12753,7 +12764,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Agenzia Regionale per la Protezione dell'Ambiente della Sardegna",
@@ -14372,17 +14383,6 @@
    ],
    "mx": null,
    "reason": "cleared by is_legit gate: unrelated"
-  },
-  {
-   "name": "Provincia di Verona",
-   "domain": "web.provincia.vr.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "gateway_no_primary"
-   ],
-   "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
-   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
   },
   {
    "name": "Consiglio Notarile Dei Distretti Riuniti di Forli' e Rimini",
@@ -16223,28 +16223,6 @@
    "reason": "MX record (ms77336148.msv1.invalid.outlook.com) matches Microsoft"
   },
   {
-   "name": "LICEO SCIENTIFICO - LS L. DA VINCI",
-   "domain": "liceodavinci.edu.it",
-   "provider": "microsoft",
-   "confidence": 0.9,
-   "anomaly": [
-    "geo_unknown"
-   ],
-   "mx": "liceodavinci-edu-it.mail.protection.outlook.com",
-   "reason": "MX record (liceodavinci-edu-it.mail.protection.outlook.com) matches Microsoft"
-  },
-  {
-   "name": "DIREZIONE DIDATTICA - DIREZIONE DIDATTICA 'A. FRANK'",
-   "domain": "afrankleini.edu.it",
-   "provider": "microsoft",
-   "confidence": 0.92,
-   "anomaly": [
-    "geo_unknown"
-   ],
-   "mx": "afrankleini-edu-it.mail.protection.outlook.com",
-   "reason": "MX record (afrankleini-edu-it.mail.protection.outlook.com) matches Microsoft"
-  },
-  {
    "name": "ISTITUTO COMPRENSIVO STATALE ANTONIO ROSMINI-DANTE ALIGHIERI",
    "domain": "icrosminialighieri.edu.it",
    "provider": "google",
@@ -16265,17 +16243,6 @@
    ],
    "mx": "iispiria.onmicrosoft.com.mail.protection.outlook.com",
    "reason": "MX record (iispiria.onmicrosoft.com.mail.protection.outlook.com, istitutopiriarosarno.edu.it.mail.protection.outlook.com) matches Microsoft"
-  },
-  {
-   "name": "DIREZIONE DIDATTICA - DIREZIONE DID.2 C. SAN FELICE",
-   "domain": "secondocircolonicosia.edu.it",
-   "provider": "microsoft",
-   "confidence": 0.92,
-   "anomaly": [
-    "geo_unknown"
-   ],
-   "mx": "secondocircolonicosia-edu-it.mail.protection.outlook.com",
-   "reason": "MX record (secondocircolonicosia-edu-it.mail.protection.outlook.com) matches Microsoft"
   },
   {
    "name": "Comitato Organizzatore dei Campionati Internazionali di Canottaggio Varese",

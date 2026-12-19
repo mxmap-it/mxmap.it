@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T11:29:25Z",
+  "generated_at": "2026-12-19T10:48:14Z",
   "run_id": "2026-05-05",
   "edition": "dicembre 2026",
   "title": "Stato della sovranità digitale della posta elettronica della PA italiana",
@@ -12,19 +12,19 @@
       "kind": "executive",
       "findings": [
         "Il 46.23% delle PA usa provider extra-UE soggetti al CLOUD Act statunitense.",
-        "I provider italiani restano la prima scelta (53.19%), ma frammentati.",
-        "Scarto tra controllo legale (53.19%) e collocazione tecnica dell'MX (domestico 45.21%): è esso stesso un segnale.",
-        "Settori più esposti al CLOUD Act: Istruzione 77.78% · Sanità 61.76% · Ricerca 56.72%.",
+        "I provider italiani restano la prima scelta (53.18%), ma frammentati.",
+        "Scarto tra controllo legale (53.18%) e collocazione tecnica dell'MX (domestico 45.21%): è esso stesso un segnale.",
+        "Settori più esposti al CLOUD Act: Istruzione 77.8% · Sanità 61.76% · Ricerca 56.72%.",
         "Divario territoriale: Molise guida la sovranità (ISD 73.73%), Friuli-Venezia Giulia è la più esposta al CLOUD Act (62.76%)."
       ],
       "metrics": [
         {
           "label": "Enti monitorati",
-          "value": "22.936"
+          "value": "22.937"
         },
         {
           "label": "Sovranità italiana (ISD)",
-          "value": "53.19%"
+          "value": "53.18%"
         },
         {
           "label": "Soggette al CLOUD Act",
@@ -74,7 +74,7 @@
           "key": "extra_eu",
           "label": "Extra-UE (CLOUD Act)",
           "pct": 43.6,
-          "count": 9999
+          "count": 10000
         },
         {
           "key": "unknown",
@@ -86,19 +86,19 @@
       "top_providers": [
         {
           "name": "Provider Italiano",
-          "count": 9768,
+          "count": 9767,
           "pct": 42.6,
           "sovereignty": "it"
         },
         {
           "name": "Google Workspace",
-          "count": 6220,
+          "count": 6222,
           "pct": 27.1,
           "sovereignty": "extra_eu"
         },
         {
           "name": "Microsoft 365",
-          "count": 3772,
+          "count": 3771,
           "pct": 16.4,
           "sovereignty": "extra_eu"
         },
@@ -116,7 +116,7 @@
         },
         {
           "name": "Infrastruttura autonoma",
-          "count": 840,
+          "count": 841,
           "pct": 3.7,
           "sovereignty": "it"
         },
@@ -142,13 +142,13 @@
       "jurisdiction": [
         {
           "key": "domestic",
-          "count": 10370,
+          "count": 10369,
           "pct": 45.21
         },
         {
           "key": "foreign",
-          "count": 11614,
-          "pct": 50.64
+          "count": 11618,
+          "pct": 50.65
         },
         {
           "key": "mixed",
@@ -157,13 +157,13 @@
         },
         {
           "key": "unknown",
-          "count": 711,
-          "pct": 3.1
+          "count": 709,
+          "pct": 3.09
         }
       ],
       "market": {
-        "top3_pct": 66.09,
-        "hhi": 1801.2
+        "top3_pct": 66.1,
+        "hhi": 1801.7
       }
     },
     {
@@ -173,15 +173,15 @@
       "clusters": [
         {
           "cluster": "Istruzione (Scuole, Università, AFAM)",
-          "n_entities": 8313,
-          "usa_pct": 77.78,
-          "isd": 21.87
+          "n_entities": 8314,
+          "usa_pct": 77.8,
+          "isd": 21.85
         },
         {
           "cluster": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
           "n_entities": 8006,
-          "usa_pct": 20.66,
-          "isd": 79.01
+          "usa_pct": 20.64,
+          "isd": 79.02
         },
         {
           "cluster": "Ordini professionali, Camere di commercio, ACI",
@@ -192,8 +192,8 @@
         {
           "cluster": "Consorzi, Unioni di Comuni, Comunità montane",
           "n_entities": 1429,
-          "usa_pct": 23.61,
-          "isd": 76.13
+          "usa_pct": 23.53,
+          "isd": 76.21
         },
         {
           "cluster": "Società partecipate e fondazioni pubbliche",
@@ -246,8 +246,8 @@
         {
           "cluster": "Stato centrale, Ministeri e Autorità",
           "n_entities": 55,
-          "usa_pct": 66.67,
-          "isd": 33.33
+          "usa_pct": 67.31,
+          "isd": 32.69
         },
         {
           "cluster": "Cultura (teatri, fondazioni)",
@@ -265,8 +265,8 @@
       "spotlight": [
         {
           "cluster": "Istruzione (Scuole, Università, AFAM)",
-          "usa_pct": 77.78,
-          "n_entities": 8313
+          "usa_pct": 77.8,
+          "n_entities": 8314
         },
         {
           "cluster": "Sanità (ASL, Aziende ospedaliere)",
@@ -285,7 +285,7 @@
       "title": "Analisi per aree — la geografia della sovranità",
       "kind": "areas",
       "status": "active",
-      "n_total": 22936,
+      "n_total": 22937,
       "regions": [
         {
           "regione": "Molise",
@@ -307,9 +307,9 @@
         },
         {
           "regione": "Piemonte",
-          "n": 2271,
-          "isd": 69.12,
-          "usa_pct": 30.61
+          "n": 2272,
+          "isd": 69.09,
+          "usa_pct": 30.64
         },
         {
           "regione": "Sardegna",
@@ -326,8 +326,8 @@
         {
           "regione": "Abruzzo",
           "n": 709,
-          "isd": 65.66,
-          "usa_pct": 33.13
+          "isd": 65.61,
+          "usa_pct": 33.18
         },
         {
           "regione": "Liguria",
@@ -350,8 +350,8 @@
         {
           "regione": "Campania",
           "n": 1914,
-          "isd": 54.71,
-          "usa_pct": 45.02
+          "isd": 54.82,
+          "usa_pct": 44.91
         },
         {
           "regione": "Toscana",
@@ -362,8 +362,8 @@
         {
           "regione": "Lazio",
           "n": 1812,
-          "isd": 49.94,
-          "usa_pct": 49.48
+          "isd": 49.97,
+          "usa_pct": 49.45
         },
         {
           "regione": "Puglia",
@@ -392,14 +392,14 @@
         {
           "regione": "Lombardia",
           "n": 3368,
-          "isd": 42.5,
-          "usa_pct": 57.34
+          "isd": 42.47,
+          "usa_pct": 57.37
         },
         {
           "regione": "Trentino-Alto Adige",
           "n": 894,
-          "isd": 40.02,
-          "usa_pct": 56.49
+          "isd": 39.9,
+          "usa_pct": 56.61
         },
         {
           "regione": "Friuli-Venezia Giulia",
@@ -418,20 +418,20 @@
         {
           "macroarea": "Sud",
           "n": 5384,
-          "isd": 58.45,
-          "usa_pct": 41.01
+          "isd": 58.48,
+          "usa_pct": 40.98
         },
         {
           "macroarea": "Centro",
           "n": 4015,
-          "isd": 51.0,
-          "usa_pct": 48.31
+          "isd": 51.01,
+          "usa_pct": 48.3
         },
         {
           "macroarea": "Nord",
-          "n": 10852,
-          "isd": 49.42,
-          "usa_pct": 49.99
+          "n": 10853,
+          "isd": 49.4,
+          "usa_pct": 50.01
         }
       ],
       "most_sovereign": {
@@ -454,7 +454,7 @@
       "series": [
         {
           "date": "2026-12",
-          "isd": 53.19
+          "isd": 53.18
         }
       ],
       "note": "Monitoraggio appena avviato: la serie storica parte da questa edizione; i trend compariranno dai prossimi rilevamenti."
@@ -464,7 +464,7 @@
       "title": "Metodologia, limiti e dati aperti",
       "kind": "methodology",
       "coverage_pct": 94.28,
-      "mean_confidence": 0.8087,
+      "mean_confidence": 0.8088,
       "limits": "IndicePA non è una base dati pulita da cui inferire in modo immediato e senza rielaborazioni i domini email (non-PEC) degli enti: la bonifica continua è una dipendenza funzionale core, tracciata in mxmap.it#2.",
       "license": "CC BY-SA 4.0"
     }
