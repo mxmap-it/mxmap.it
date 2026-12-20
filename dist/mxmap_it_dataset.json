@@ -1,7 +1,7 @@
 {
   "_meta": {
     "name": "mxmap.it — Italian PA Email Sovereignty Dataset",
-    "generated": "2026-12-19T10:48:03Z",
+    "generated": "2026-12-20T10:47:54Z",
     "source": "https://github.com/mxmap-it/mxmap.it",
     "license": "ODbL-1.0 + CC-BY-4.0 (data); MIT (code)",
     "rows": 22937,
@@ -29377,6 +29377,39 @@
       "spf_includes": "",
       "classification_reason": "MX record (mx.servizi.tix.it) matches Italian regional public ICT",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/udcma"
+    },
+    {
+      "codice_ipa": "udcmc_",
+      "uid": "IT-L18-udcmc_",
+      "codice_categoria": "L18",
+      "categoria_label": "Unione di Comuni",
+      "cluster_key": "consorzi_unioni_locali",
+      "cluster_label": "Consorzi e Unioni di enti locali",
+      "denominazione": "Unione Dei Comuni Montani del Casentino",
+      "codice_istat": "27501199",
+      "codice_comune_istat": "051031",
+      "regione": "Toscana",
+      "provincia": "AR",
+      "sito_istituzionale": "uc.casentino.toscana.it",
+      "domain_used": "uc.casentino.toscana.it",
+      "domain_source": "sito_istituzionale",
+      "has_mx": "true",
+      "provider_raw": "regional-public",
+      "provider_display": "Cloud Italiano",
+      "sovereignty_bucket": "Italia — Cloud sovrano",
+      "classification_confidence": 0.8,
+      "confidence_band": "alta",
+      "mx_jurisdiction": "domestic",
+      "jurisdiction_label": "🇮🇹 Domestica (IT)",
+      "mx_records": "mailserver.casentino.toscana.it",
+      "mx_countries": "IT",
+      "gateway": "",
+      "gateway_category": "",
+      "gateway_keyword": "",
+      "dkim_tenant": "",
+      "spf_includes": "",
+      "classification_reason": "MX (mailserver.casentino.toscana.it) on AS6882 (?) -> regional-public (ASN-based override)",
+      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/udcmc_"
     },
     {
       "codice_ipa": "udcvcb",
@@ -200319,39 +200352,6 @@
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/istsc_mitf13000q"
     },
     {
-      "codice_ipa": "istsc_rmtf15000d",
-      "uid": "IT-L33-istsc_rmtf15000d",
-      "codice_categoria": "L33",
-      "categoria_label": "Scuola statale",
-      "cluster_key": "istruzione",
-      "cluster_label": "Istruzione",
-      "denominazione": "ISTITUTO TECNICO INDUSTRIALE - STANISLAO CANNIZZARO COLLEFERRO",
-      "codice_istat": "",
-      "codice_comune_istat": "058034",
-      "regione": "Lazio",
-      "provincia": "RM",
-      "sito_istituzionale": "itiscannizzarocolleferro.edu.it",
-      "domain_used": "itiscannizzarocolleferro.it",
-      "domain_source": "sito_istituzionale",
-      "has_mx": "true",
-      "provider_raw": "google",
-      "provider_display": "Google Workspace",
-      "sovereignty_bucket": "USA (CLOUD Act)",
-      "classification_confidence": 0.92,
-      "confidence_band": "molto alta",
-      "mx_jurisdiction": "foreign",
-      "jurisdiction_label": "🌍 Estera",
-      "mx_records": "alt1.aspmx.l.google.com;alt2.aspmx.l.google.com;alt3.aspmx.l.google.com;alt4.aspmx.l.google.com;aspmx.l.google.com",
-      "mx_countries": "US",
-      "gateway": "",
-      "gateway_category": "",
-      "gateway_keyword": "",
-      "dkim_tenant": "",
-      "spf_includes": "_spf.google.com",
-      "classification_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google",
-      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/istsc_rmtf15000d"
-    },
-    {
       "codice_ipa": "istsc_potf010003",
       "uid": "IT-L33-istsc_potf010003",
       "codice_categoria": "L33",
@@ -217081,39 +217081,6 @@
       "spf_includes": "_spf.google.com",
       "classification_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/istsc_gepc020009"
-    },
-    {
-      "codice_ipa": "istsc_fepc01000e",
-      "uid": "IT-L33-istsc_fepc01000e",
-      "codice_categoria": "L33",
-      "categoria_label": "Scuola statale",
-      "cluster_key": "istruzione",
-      "cluster_label": "Istruzione",
-      "denominazione": "LICEO CLASSICO - LC LICEO GINNASIO 'G.CEVOLANI'",
-      "codice_istat": "",
-      "codice_comune_istat": "038004",
-      "regione": "Emilia-Romagna",
-      "provincia": "FE",
-      "sito_istituzionale": "liceocevolani.edu.it",
-      "domain_used": "liceocevolani.it",
-      "domain_source": "sito_istituzionale",
-      "has_mx": "true",
-      "provider_raw": "google",
-      "provider_display": "Google Workspace",
-      "sovereignty_bucket": "USA (CLOUD Act)",
-      "classification_confidence": 0.9,
-      "confidence_band": "molto alta",
-      "mx_jurisdiction": "foreign",
-      "jurisdiction_label": "🌍 Estera",
-      "mx_records": "alt1.aspmx.l.google.com;alt2.aspmx.l.google.com;aspmx.l.google.com;aspmx2.googlemail.com;aspmx3.googlemail.com",
-      "mx_countries": "US",
-      "gateway": "",
-      "gateway_category": "",
-      "gateway_keyword": "",
-      "dkim_tenant": "",
-      "spf_includes": "",
-      "classification_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google",
-      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/istsc_fepc01000e"
     },
     {
       "codice_ipa": "istsc_ctpc070002",
@@ -235058,7 +235025,7 @@
       "mx_jurisdiction": "foreign",
       "jurisdiction_label": "🌍 Estera",
       "mx_records": "mxa-0033ee01.gslb.pphosted.com;mxb-0033ee01.gslb.pphosted.com",
-      "mx_countries": "US",
+      "mx_countries": "GB;US",
       "gateway": "",
       "gateway_category": "",
       "gateway_keyword": "",
@@ -243184,39 +243151,6 @@
       "spf_includes": "",
       "classification_reason": "MX (mail.comune.fontanigorda.ge.it) is self-hosted",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d677"
-    },
-    {
-      "codice_ipa": "c_m309",
-      "uid": "IT-COM-058122",
-      "codice_categoria": "L6",
-      "categoria_label": "Comune",
-      "cluster_key": "territoriale",
-      "cluster_label": "Enti territoriali",
-      "denominazione": "Comune di Fonte Nuova",
-      "codice_istat": "20219197",
-      "codice_comune_istat": "058122",
-      "regione": "Lazio",
-      "provincia": "RM",
-      "sito_istituzionale": "comune.fontenuova.rm.it",
-      "domain_used": "cert.fonte-nuova.it",
-      "domain_source": "sito_istituzionale",
-      "has_mx": "true",
-      "provider_raw": "independent",
-      "provider_display": "Infrastruttura autonoma",
-      "sovereignty_bucket": "Italia — Infrastruttura autonoma",
-      "classification_confidence": 0.7,
-      "confidence_band": "media",
-      "mx_jurisdiction": "domestic",
-      "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mx.cert.legalmail.it",
-      "mx_countries": "IT",
-      "gateway": "",
-      "gateway_category": "",
-      "gateway_keyword": "",
-      "dkim_tenant": "",
-      "spf_includes": "",
-      "classification_reason": "MX (mx.cert.legalmail.it) is self-hosted",
-      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m309"
     },
     {
       "codice_ipa": "c_d751",
@@ -262227,39 +262161,6 @@
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/udcmm"
     },
     {
-      "codice_ipa": "udcmc_",
-      "uid": "IT-L18-udcmc_",
-      "codice_categoria": "L18",
-      "categoria_label": "Unione di Comuni",
-      "cluster_key": "consorzi_unioni_locali",
-      "cluster_label": "Consorzi e Unioni di enti locali",
-      "denominazione": "Unione Dei Comuni Montani del Casentino",
-      "codice_istat": "27501199",
-      "codice_comune_istat": "051031",
-      "regione": "Toscana",
-      "provincia": "AR",
-      "sito_istituzionale": "uc.casentino.toscana.it",
-      "domain_used": "postacert.toscana.it",
-      "domain_source": "sito_istituzionale",
-      "has_mx": "true",
-      "provider_raw": "independent",
-      "provider_display": "Infrastruttura autonoma",
-      "sovereignty_bucket": "Italia — Infrastruttura autonoma",
-      "classification_confidence": 0.8,
-      "confidence_band": "alta",
-      "mx_jurisdiction": "domestic",
-      "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mailpro.sicurezzapostale.it",
-      "mx_countries": "IT",
-      "gateway": "",
-      "gateway_category": "",
-      "gateway_keyword": "",
-      "dkim_tenant": "",
-      "spf_includes": "_spf.sicurezzapostale.it",
-      "classification_reason": "MX (mailpro.sicurezzapostale.it) is self-hosted",
-      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/udcmc_"
-    },
-    {
       "codice_ipa": "ulm",
       "uid": "IT-L18-ulm",
       "codice_categoria": "L18",
@@ -280443,6 +280344,39 @@
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/crigrm"
     },
     {
+      "codice_ipa": "csdpcm",
+      "uid": "IT-L47-csdpcm",
+      "codice_categoria": "L47",
+      "categoria_label": "Commissario straordinario governativo",
+      "cluster_key": "consorzi_unioni_locali",
+      "cluster_label": "Consorzi e Unioni di enti locali",
+      "denominazione": "Commissario Straordinario D.P.C.M. del 21 Gennaio 2011",
+      "codice_istat": "",
+      "codice_comune_istat": "063049",
+      "regione": "Campania",
+      "provincia": "NA",
+      "sito_istituzionale": "mitigazione-rischioidrogeologico.regione.campania.it",
+      "domain_used": "mitigazione-rischioidrogeologico.regione.campania.it",
+      "domain_source": "sito_istituzionale",
+      "has_mx": "true",
+      "provider_raw": "microsoft",
+      "provider_display": "Microsoft 365",
+      "sovereignty_bucket": "USA (CLOUD Act)",
+      "classification_confidence": 0.96,
+      "confidence_band": "molto alta",
+      "mx_jurisdiction": "foreign",
+      "jurisdiction_label": "🌍 Estera",
+      "mx_records": "regione-campania-it.mail.protection.outlook.com",
+      "mx_countries": "US",
+      "gateway": "",
+      "gateway_category": "",
+      "gateway_keyword": "",
+      "dkim_tenant": "selector1-regione-campania-it._domainkey.regionecampania.onmicrosoft.com",
+      "spf_includes": "spf.protection.outlook.com;espf.regione.campania.it;musvc.com",
+      "classification_reason": "MX record (regione-campania-it.mail.protection.outlook.com) matches Microsoft",
+      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/csdpcm"
+    },
+    {
       "codice_ipa": "csdlr",
       "uid": "IT-L1-csdlr",
       "codice_categoria": "L1",
@@ -280488,7 +280422,7 @@
       "regione": "Lazio",
       "provincia": "RM",
       "sito_istituzionale": "commissariobonificadiscariche.governo.it",
-      "domain_used": "governo.it",
+      "domain_used": "commissariobonificadiscariche.governo.it",
       "domain_source": "sito_istituzionale",
       "has_mx": "true",
       "provider_raw": "microsoft",
@@ -293806,6 +293740,39 @@
       "spf_includes": "servers.mcsv.net;spf.protection.outlook.com",
       "classification_reason": "MX record (comune-fonte-tv-it.mail.protection.outlook.com) matches Microsoft",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d680"
+    },
+    {
+      "codice_ipa": "c_m309",
+      "uid": "IT-COM-058122",
+      "codice_categoria": "L6",
+      "categoria_label": "Comune",
+      "cluster_key": "territoriale",
+      "cluster_label": "Enti territoriali",
+      "denominazione": "Comune di Fonte Nuova",
+      "codice_istat": "20219197",
+      "codice_comune_istat": "058122",
+      "regione": "Lazio",
+      "provincia": "RM",
+      "sito_istituzionale": "comune.fontenuova.rm.it",
+      "domain_used": "comune.fontenuova.rm.it",
+      "domain_source": "sito_istituzionale",
+      "has_mx": "true",
+      "provider_raw": "microsoft",
+      "provider_display": "Microsoft 365",
+      "sovereignty_bucket": "USA (CLOUD Act)",
+      "classification_confidence": 0.96,
+      "confidence_band": "molto alta",
+      "mx_jurisdiction": "foreign",
+      "jurisdiction_label": "🌍 Estera",
+      "mx_records": "fontenuova-it01c.mail.protection.outlook.com",
+      "mx_countries": "US",
+      "gateway": "",
+      "gateway_category": "",
+      "gateway_keyword": "",
+      "dkim_tenant": "",
+      "spf_includes": "spf.protection.outlook.com",
+      "classification_reason": "MX record (fontenuova-it01c.mail.protection.outlook.com) matches Microsoft",
+      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m309"
     },
     {
       "codice_ipa": "c_d688",
@@ -327004,6 +326971,39 @@
       "spf_includes": "spf.protection.outlook.com;spf.tmes.trendmicro.com",
       "classification_reason": "MX record (sheggental-bz-it0e.mail.protection.outlook.com) matches Microsoft",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/fppsa"
+    },
+    {
+      "codice_ipa": "MH8PWLTO",
+      "uid": "IT-SA-MH8PWLTO",
+      "codice_categoria": "SA",
+      "categoria_label": "Stazione appaltante",
+      "cluster_key": "stazioni_appaltanti",
+      "cluster_label": "Stazioni Appaltanti (procurement)",
+      "denominazione": "Fondazione POL.I.S.",
+      "codice_istat": "",
+      "codice_comune_istat": "063049",
+      "regione": "Campania",
+      "provincia": "NA",
+      "sito_istituzionale": "fondazionepolis.regione.campania.it",
+      "domain_used": "fondazionepolis.regione.campania.it",
+      "domain_source": "sito_istituzionale",
+      "has_mx": "true",
+      "provider_raw": "microsoft",
+      "provider_display": "Microsoft 365",
+      "sovereignty_bucket": "USA (CLOUD Act)",
+      "classification_confidence": 0.96,
+      "confidence_band": "molto alta",
+      "mx_jurisdiction": "foreign",
+      "jurisdiction_label": "🌍 Estera",
+      "mx_records": "regione-campania-it.mail.protection.outlook.com",
+      "mx_countries": "US",
+      "gateway": "",
+      "gateway_category": "",
+      "gateway_keyword": "",
+      "dkim_tenant": "selector1-regione-campania-it._domainkey.regionecampania.onmicrosoft.com",
+      "spf_includes": "spf.protection.outlook.com;espf.regione.campania.it;musvc.com",
+      "classification_reason": "MX record (regione-campania-it.mail.protection.outlook.com) matches Microsoft",
+      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/MH8PWLTO"
     },
     {
       "codice_ipa": "4PKGIX8K",
@@ -361623,6 +361623,39 @@
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/istsc_bitf01000q"
     },
     {
+      "codice_ipa": "istsc_rmtf15000d",
+      "uid": "IT-L33-istsc_rmtf15000d",
+      "codice_categoria": "L33",
+      "categoria_label": "Scuola statale",
+      "cluster_key": "istruzione",
+      "cluster_label": "Istruzione",
+      "denominazione": "ISTITUTO TECNICO INDUSTRIALE - STANISLAO CANNIZZARO COLLEFERRO",
+      "codice_istat": "",
+      "codice_comune_istat": "058034",
+      "regione": "Lazio",
+      "provincia": "RM",
+      "sito_istituzionale": "itiscannizzarocolleferro.edu.it",
+      "domain_used": "itiscannizzarocolleferro.edu.it",
+      "domain_source": "sito_istituzionale",
+      "has_mx": "true",
+      "provider_raw": "istruzione-miur-tenant",
+      "provider_display": "Microsoft 365",
+      "sovereignty_bucket": "USA (CLOUD Act)",
+      "classification_confidence": 0.98,
+      "confidence_band": "molto alta",
+      "mx_jurisdiction": "foreign",
+      "jurisdiction_label": "🌍 Estera",
+      "mx_records": "istruzione-it.mail.protection.outlook.com",
+      "mx_countries": "US",
+      "gateway": "",
+      "gateway_category": "",
+      "gateway_keyword": "",
+      "dkim_tenant": "selector1-istruzione-it._domainkey.miuristruzione.onmicrosoft.com",
+      "spf_includes": "spfesg.sogei.it;spf.protection.outlook.com;spf.sendinblue.com;_spf.cineca.it",
+      "classification_reason": "Scuola statale (categoria IndicePA L33): posta dei dirigenti sul tenant centrale MIM (istruzione.it → miuristruzione.onmicrosoft.com, prova DKIM)",
+      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/istsc_rmtf15000d"
+    },
+    {
       "codice_ipa": "istsc_mite01000v",
       "uid": "IT-L33-istsc_mite01000v",
       "codice_categoria": "L33",
@@ -367429,6 +367462,39 @@
       "spf_includes": "spf.protection.outlook.com",
       "classification_reason": "MX record (liceokant-edu-it.mail.protection.outlook.com) matches Microsoft",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/istsc_rmpc31000g"
+    },
+    {
+      "codice_ipa": "istsc_fepc01000e",
+      "uid": "IT-L33-istsc_fepc01000e",
+      "codice_categoria": "L33",
+      "categoria_label": "Scuola statale",
+      "cluster_key": "istruzione",
+      "cluster_label": "Istruzione",
+      "denominazione": "LICEO CLASSICO - LC LICEO GINNASIO 'G.CEVOLANI'",
+      "codice_istat": "",
+      "codice_comune_istat": "038004",
+      "regione": "Emilia-Romagna",
+      "provincia": "FE",
+      "sito_istituzionale": "liceocevolani.edu.it",
+      "domain_used": "liceocevolani.edu.it",
+      "domain_source": "sito_istituzionale",
+      "has_mx": "true",
+      "provider_raw": "istruzione-miur-tenant",
+      "provider_display": "Microsoft 365",
+      "sovereignty_bucket": "USA (CLOUD Act)",
+      "classification_confidence": 0.98,
+      "confidence_band": "molto alta",
+      "mx_jurisdiction": "foreign",
+      "jurisdiction_label": "🌍 Estera",
+      "mx_records": "istruzione-it.mail.protection.outlook.com",
+      "mx_countries": "US",
+      "gateway": "",
+      "gateway_category": "",
+      "gateway_keyword": "",
+      "dkim_tenant": "selector1-istruzione-it._domainkey.miuristruzione.onmicrosoft.com",
+      "spf_includes": "spfesg.sogei.it;spf.protection.outlook.com;spf.sendinblue.com;_spf.cineca.it",
+      "classification_reason": "Scuola statale (categoria IndicePA L33): posta dei dirigenti sul tenant centrale MIM (istruzione.it → miuristruzione.onmicrosoft.com, prova DKIM)",
+      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/istsc_fepc01000e"
     },
     {
       "codice_ipa": "istsc_pcpc010004",
@@ -397275,24 +397341,24 @@
       "regione": "Calabria",
       "provincia": "CZ",
       "sito_istituzionale": "calabriaverde.regione.calabria.it",
-      "domain_used": "pec.calabriaverde.eu",
+      "domain_used": "calabriaverde.regione.calabria.it",
       "domain_source": "sito_istituzionale",
       "has_mx": "true",
       "provider_raw": "aruba",
       "provider_display": "Provider Italiano",
       "sovereignty_bucket": "Italia — Provider commerciali",
-      "classification_confidence": 0.8,
-      "confidence_band": "alta",
+      "classification_confidence": 0.9,
+      "confidence_band": "molto alta",
       "mx_jurisdiction": "domestic",
       "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mx.pec.aruba.it",
+      "mx_records": "mx.calabriaverde.eu",
       "mx_countries": "IT",
       "gateway": "",
       "gateway_category": "",
       "gateway_keyword": "",
       "dkim_tenant": "",
-      "spf_includes": "",
-      "classification_reason": "MX record (mx.pec.aruba.it) matches Aruba",
+      "spf_includes": "_spf.aruba.it",
+      "classification_reason": "MX (mx.calabriaverde.eu) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/azcv"
     },
     {
@@ -414850,39 +414916,6 @@
       "spf_includes": "",
       "classification_reason": "MX is ilger vendor relay; mail managed by the PA vendor (no primary cloud signal)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/csdla"
-    },
-    {
-      "codice_ipa": "csdpcm",
-      "uid": "IT-L47-csdpcm",
-      "codice_categoria": "L47",
-      "categoria_label": "Commissario straordinario governativo",
-      "cluster_key": "consorzi_unioni_locali",
-      "cluster_label": "Consorzi e Unioni di enti locali",
-      "denominazione": "Commissario Straordinario D.P.C.M. del 21 Gennaio 2011",
-      "codice_istat": "",
-      "codice_comune_istat": "063049",
-      "regione": "Campania",
-      "provincia": "NA",
-      "sito_istituzionale": "mitigazione-rischioidrogeologico.regione.campania.it",
-      "domain_used": "pec.regione.campania.it",
-      "domain_source": "sito_istituzionale",
-      "has_mx": "true",
-      "provider_raw": "aruba",
-      "provider_display": "Provider Italiano",
-      "sovereignty_bucket": "Italia — Provider commerciali",
-      "classification_confidence": 0.9,
-      "confidence_band": "molto alta",
-      "mx_jurisdiction": "domestic",
-      "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mx.pec.actalis.it",
-      "mx_countries": "IT",
-      "gateway": "",
-      "gateway_category": "",
-      "gateway_keyword": "",
-      "dkim_tenant": "",
-      "spf_includes": "pec.actalis.it",
-      "classification_reason": "MX (mx.pec.actalis.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)",
-      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/csdpcm"
     },
     {
       "codice_ipa": "4SK10CDN",
@@ -522477,7 +522510,7 @@
       "regione": "Liguria",
       "provincia": "IM",
       "sito_istituzionale": "comune.pornassio.im.it",
-      "domain_used": "pec.pornassio.org",
+      "domain_used": "comune.pornassio.im.it",
       "domain_source": "sito_istituzionale",
       "has_mx": "true",
       "provider_raw": "aruba",
@@ -522487,14 +522520,14 @@
       "confidence_band": "molto alta",
       "mx_jurisdiction": "domestic",
       "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mx.pec.aruba.it",
+      "mx_records": "mx.pornassio.org",
       "mx_countries": "IT",
       "gateway": "",
       "gateway_category": "",
       "gateway_keyword": "",
       "dkim_tenant": "",
-      "spf_includes": "pec.it",
-      "classification_reason": "MX record (mx.pec.aruba.it) matches Aruba",
+      "spf_includes": "_spf.aruba.it",
+      "classification_reason": "MX (mx.pornassio.org) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_g890"
     },
     {
@@ -600343,39 +600376,6 @@
       "spf_includes": "",
       "classification_reason": "MX (mail2.endo7.com) hosted on Local ISP (Hetzner (DE))",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/fpa"
-    },
-    {
-      "codice_ipa": "MH8PWLTO",
-      "uid": "IT-SA-MH8PWLTO",
-      "codice_categoria": "SA",
-      "categoria_label": "Stazione appaltante",
-      "cluster_key": "stazioni_appaltanti",
-      "cluster_label": "Stazioni Appaltanti (procurement)",
-      "denominazione": "Fondazione POL.I.S.",
-      "codice_istat": "",
-      "codice_comune_istat": "063049",
-      "regione": "Campania",
-      "provincia": "NA",
-      "sito_istituzionale": "fondazionepolis.regione.campania.it",
-      "domain_used": "pec.regione.campania.it",
-      "domain_source": "sito_istituzionale",
-      "has_mx": "true",
-      "provider_raw": "aruba",
-      "provider_display": "Provider Italiano",
-      "sovereignty_bucket": "Italia — Provider commerciali",
-      "classification_confidence": 0.9,
-      "confidence_band": "molto alta",
-      "mx_jurisdiction": "domestic",
-      "jurisdiction_label": "🇮🇹 Domestica (IT)",
-      "mx_records": "mx.pec.actalis.it",
-      "mx_countries": "IT",
-      "gateway": "",
-      "gateway_category": "",
-      "gateway_keyword": "",
-      "dkim_tenant": "",
-      "spf_includes": "pec.actalis.it",
-      "classification_reason": "MX (mx.pec.actalis.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)",
-      "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/MH8PWLTO"
     },
     {
       "codice_ipa": "fpoca",
@@ -710231,7 +710231,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/asde"
     },
     {
@@ -714422,7 +714422,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/cidada"
     },
     {
@@ -716204,7 +716204,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_a357"
     },
     {
@@ -716336,7 +716336,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_a380"
     },
     {
@@ -716435,7 +716435,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_a401"
     },
     {
@@ -716864,7 +716864,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_a667"
     },
     {
@@ -717293,7 +717293,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_a876"
     },
     {
@@ -717524,7 +717524,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_b058"
     },
     {
@@ -717953,7 +717953,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_b349"
     },
     {
@@ -718184,7 +718184,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_b526"
     },
     {
@@ -718283,7 +718283,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_b586"
     },
     {
@@ -719537,7 +719537,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_c279"
     },
     {
@@ -719735,7 +719735,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m308"
     },
     {
@@ -721286,7 +721286,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d165"
     },
     {
@@ -721715,7 +721715,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d395"
     },
     {
@@ -722837,7 +722837,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_d818"
     },
     {
@@ -723695,7 +723695,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_e441"
     },
     {
@@ -724025,7 +724025,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_e700"
     },
     {
@@ -724553,7 +724553,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_e905"
     },
     {
@@ -724685,7 +724685,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_e972"
     },
     {
@@ -725477,7 +725477,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_f616"
     },
     {
@@ -727292,7 +727292,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_g580"
     },
     {
@@ -727787,7 +727787,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_g842"
     },
     {
@@ -728678,7 +728678,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_h118"
     },
     {
@@ -729569,7 +729569,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_h532"
     },
     {
@@ -730691,7 +730691,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_i063"
     },
     {
@@ -730790,7 +730790,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_I088"
     },
     {
@@ -730922,7 +730922,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_i151"
     },
     {
@@ -731252,7 +731252,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_i448"
     },
     {
@@ -732638,7 +732638,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m282"
     },
     {
@@ -732704,7 +732704,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_l112"
     },
     {
@@ -732737,7 +732737,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_l140"
     },
     {
@@ -733331,7 +733331,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m361"
     },
     {
@@ -733529,7 +733529,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_l423"
     },
     {
@@ -734552,7 +734552,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/c_m108"
     },
     {
@@ -736433,7 +736433,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/caidp"
     },
     {
@@ -739238,7 +739238,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
+      "classification_reason": "search engine returned 1 candidates; none yielded MX",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/NC62PHAX"
     },
     {
@@ -741680,7 +741680,7 @@
       "gateway_keyword": "",
       "dkim_tenant": "",
       "spf_includes": "",
-      "classification_reason": "search engine returned 1 candidates; none yielded MX",
+      "classification_reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)",
       "ipa_url": "https://indicepa.gov.it/ipa-portale/visualizza-scheda/K5WYC3QT"
     },
     {

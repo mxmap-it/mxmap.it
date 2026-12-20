@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T10:48:14Z",
+  "generated_at": "2026-12-20T10:48:03Z",
   "run_id": "2026-05-05",
   "edition": "dicembre 2026",
   "title": "Stato della sovranità digitale della posta elettronica della PA italiana",
@@ -11,9 +11,9 @@
       "title": "Sintesi per i decisori",
       "kind": "executive",
       "findings": [
-        "Il 46.23% delle PA usa provider extra-UE soggetti al CLOUD Act statunitense.",
-        "I provider italiani restano la prima scelta (53.18%), ma frammentati.",
-        "Scarto tra controllo legale (53.18%) e collocazione tecnica dell'MX (domestico 45.21%): è esso stesso un segnale.",
+        "Il 46.25% delle PA usa provider extra-UE soggetti al CLOUD Act statunitense.",
+        "I provider italiani restano la prima scelta (53.17%), ma frammentati.",
+        "Scarto tra controllo legale (53.17%) e collocazione tecnica dell'MX (domestico 45.19%): è esso stesso un segnale.",
         "Settori più esposti al CLOUD Act: Istruzione 77.8% · Sanità 61.76% · Ricerca 56.72%.",
         "Divario territoriale: Molise guida la sovranità (ISD 73.73%), Friuli-Venezia Giulia è la più esposta al CLOUD Act (62.76%)."
       ],
@@ -24,11 +24,11 @@
         },
         {
           "label": "Sovranità italiana (ISD)",
-          "value": "53.18%"
+          "value": "53.17%"
         },
         {
           "label": "Soggette al CLOUD Act",
-          "value": "46.23%"
+          "value": "46.25%"
         },
         {
           "label": "Copertura del dato",
@@ -62,7 +62,7 @@
           "key": "it",
           "label": "Italiano",
           "pct": 50.1,
-          "count": 11501
+          "count": 11498
         },
         {
           "key": "eu_non_it",
@@ -74,7 +74,7 @@
           "key": "extra_eu",
           "label": "Extra-UE (CLOUD Act)",
           "pct": 43.6,
-          "count": 10000
+          "count": 10003
         },
         {
           "key": "unknown",
@@ -86,20 +86,20 @@
       "top_providers": [
         {
           "name": "Provider Italiano",
-          "count": 9767,
+          "count": 9765,
           "pct": 42.6,
           "sovereignty": "it"
         },
         {
           "name": "Google Workspace",
-          "count": 6222,
+          "count": 6220,
           "pct": 27.1,
           "sovereignty": "extra_eu"
         },
         {
           "name": "Microsoft 365",
-          "count": 3771,
-          "pct": 16.4,
+          "count": 3776,
+          "pct": 16.5,
           "sovereignty": "extra_eu"
         },
         {
@@ -110,13 +110,13 @@
         },
         {
           "name": "Cloud Italiano",
-          "count": 893,
+          "count": 894,
           "pct": 3.9,
           "sovereignty": "it"
         },
         {
           "name": "Infrastruttura autonoma",
-          "count": 841,
+          "count": 839,
           "pct": 3.7,
           "sovereignty": "it"
         },
@@ -142,13 +142,13 @@
       "jurisdiction": [
         {
           "key": "domestic",
-          "count": 10369,
-          "pct": 45.21
+          "count": 10366,
+          "pct": 45.19
         },
         {
           "key": "foreign",
-          "count": 11618,
-          "pct": 50.65
+          "count": 11621,
+          "pct": 50.66
         },
         {
           "key": "mixed",
@@ -162,8 +162,8 @@
         }
       ],
       "market": {
-        "top3_pct": 66.1,
-        "hhi": 1801.7
+        "top3_pct": 66.09,
+        "hhi": 1800.9
       }
     },
     {
@@ -180,8 +180,8 @@
         {
           "cluster": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
           "n_entities": 8006,
-          "usa_pct": 20.64,
-          "isd": 79.02
+          "usa_pct": 20.66,
+          "isd": 79.0
         },
         {
           "cluster": "Ordini professionali, Camere di commercio, ACI",
@@ -192,8 +192,8 @@
         {
           "cluster": "Consorzi, Unioni di Comuni, Comunità montane",
           "n_entities": 1429,
-          "usa_pct": 23.53,
-          "isd": 76.21
+          "usa_pct": 23.61,
+          "isd": 76.13
         },
         {
           "cluster": "Società partecipate e fondazioni pubbliche",
@@ -204,8 +204,8 @@
         {
           "cluster": "Stazioni appaltanti",
           "n_entities": 631,
-          "usa_pct": 51.58,
-          "isd": 47.6
+          "usa_pct": 51.74,
+          "isd": 47.43
         },
         {
           "cluster": "Welfare, ASP/IPAB e case popolari",
@@ -350,8 +350,8 @@
         {
           "regione": "Campania",
           "n": 1914,
-          "isd": 54.82,
-          "usa_pct": 44.91
+          "isd": 54.71,
+          "usa_pct": 45.02
         },
         {
           "regione": "Toscana",
@@ -362,8 +362,8 @@
         {
           "regione": "Lazio",
           "n": 1812,
-          "isd": 49.97,
-          "usa_pct": 49.45
+          "isd": 49.91,
+          "usa_pct": 49.5
         },
         {
           "regione": "Puglia",
@@ -418,14 +418,14 @@
         {
           "macroarea": "Sud",
           "n": 5384,
-          "isd": 58.48,
-          "usa_pct": 40.98
+          "isd": 58.44,
+          "usa_pct": 41.02
         },
         {
           "macroarea": "Centro",
           "n": 4015,
-          "isd": 51.01,
-          "usa_pct": 48.3
+          "isd": 50.99,
+          "usa_pct": 48.33
         },
         {
           "macroarea": "Nord",
@@ -454,7 +454,7 @@
       "series": [
         {
           "date": "2026-12",
-          "isd": 53.18
+          "isd": 53.17
         }
       ],
       "note": "Monitoraggio appena avviato: la serie storica parte da questa edizione; i trend compariranno dai prossimi rilevamenti."

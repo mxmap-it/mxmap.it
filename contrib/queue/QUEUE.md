@@ -1,6 +1,6 @@
 # Work queue
 
-Generated 2026-12-19 by `scripts/build_queue.py` from the current data — do not edit by hand.
+Generated 2026-12-20 by `scripts/build_queue.py` from the current data — do not edit by hand.
 Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/README.md`.
 
 | Type | What | Open | Claimed | Evidence submitted | Done |
@@ -22,9 +22,9 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-C14-odadfch` | Ordine Dottori Agronomi e Dottori Forestali della Provincia di Chieti | IT / Abruzzo | ordinechieti.conaf.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-odopla` | Ordine Delle Ostetriche della Provincia di L'Aquila | IT / Abruzzo | ordineostetricheaq.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C7-nscm` | Nuova Scuola Comunale di Musica | IT / Abruzzo | scuolamusicamontesilvano.it | cleared by is_legit gate: unrelated |
-| `IT-DOMAIN:IT-COM-066009` | Comune di Barisciano | IT / Abruzzo | comunebarisciano.it | search engine returned 1 candidates; none yielded MX |
-| `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | search engine returned 1 candidates; none yielded MX |
-| `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | search engine returned 1 candidates; none yielded MX |
+| `IT-DOMAIN:IT-COM-066009` | Comune di Barisciano | IT / Abruzzo | comunebarisciano.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
+| `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
+| `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066044` | Comune di Fossa | IT / Abruzzo | comunedifossa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-066093` | Comune di Scanno | IT / Abruzzo | comune.scanno.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
 | `IT-DOMAIN:IT-COM-066097` | Comune di Secinaro | IT / Abruzzo | secinaro.comnet-ra.it | cleared by is_legit gate: unrelated |
