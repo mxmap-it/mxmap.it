@@ -6,5 +6,5 @@
 |---|---:|
 | Backend dietro gateway non determinabile | 687 |
 | Nessun MX | 625 |
-| Bassa confidenza (<0,60) | 126 |
-| MX non geolocalizzato | 84 |
+| Bassa confidenza (<0,60) | 127 |
+| MX non geolocalizzato | 83 |

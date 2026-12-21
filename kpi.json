@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:48:03Z",
+  "generated_at": "2026-12-21T12:22:59Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
@@ -9,13 +9,13 @@
     "coverage_pct": 94.28
   },
   "indices": {
-    "isd": 53.17,
-    "cloud_act_pct": 46.25,
+    "isd": 53.19,
+    "cloud_act_pct": 46.23,
     "n_classified": 21625
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 10003,
+      "count": 9999,
       "pct": 43.6,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -25,7 +25,7 @@
       "label": "Europeo (non italiano)"
     },
     "it": {
-      "count": 11498,
+      "count": 11502,
       "pct": 50.1,
       "label": "Italiano"
     },
@@ -38,20 +38,20 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9765,
+      "count": 9768,
       "pct": 42.6,
       "sovereignty": "it"
     },
     {
       "name": "Google Workspace",
-      "count": 6220,
+      "count": 6223,
       "pct": 27.1,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Microsoft 365",
-      "count": 3776,
-      "pct": 16.5,
+      "count": 3769,
+      "pct": 16.4,
       "sovereignty": "extra_eu"
     },
     {
@@ -62,13 +62,13 @@
     },
     {
       "name": "Cloud Italiano",
-      "count": 894,
+      "count": 893,
       "pct": 3.9,
       "sovereignty": "it"
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 839,
+      "count": 841,
       "pct": 3.7,
       "sovereignty": "it"
     },
@@ -113,7 +113,7 @@
     {
       "cluster": "Consorzi e Unioni di enti locali",
       "n_entities": 1429,
-      "usa_pct": 19.4,
+      "usa_pct": 19.3,
       "dominant_provider": "Provider Italiano"
     },
     {
@@ -125,7 +125,7 @@
     {
       "cluster": "Stazioni Appaltanti",
       "n_entities": 631,
-      "usa_pct": 49.4,
+      "usa_pct": 49.3,
       "dominant_provider": "Microsoft 365"
     },
     {

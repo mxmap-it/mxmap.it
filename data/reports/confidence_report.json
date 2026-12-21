@@ -7,34 +7,34 @@
   "buckets": {
     "0.90-1.00 (molto alta)": 12163,
     "0.80-0.89 (alta)": 8036,
-    "0.60-0.79 (media)": 1300,
+    "0.60-0.79 (media)": 1299,
     "0.00 (nulla / unknown)": 1312,
-    "0.01-0.59 (bassa)": 126
+    "0.01-0.59 (bassa)": 127
   },
   "rules": {
     "mx_spf": 12163,
-    "dom_mx_spf": 2133,
-    "spf_gw": 292,
-    "mx_only": 5903,
+    "dom_mx_spf": 2134,
+    "spf_gw": 291,
+    "mx_only": 5902,
     "no_mx": 628,
     "dkim_gw": 6,
     "gateway_no_primary": 684,
     "fallback": 49,
-    "frgn_mx_spf": 784,
-    "dom_mx_only": 218,
-    "frgn_mx_only": 77
+    "frgn_mx_spf": 783,
+    "dom_mx_only": 219,
+    "frgn_mx_only": 78
   },
   "jurisdiction": {
-    "foreign": 11621,
-    "domestic": 10366,
+    "foreign": 11619,
+    "domestic": 10369,
     "mixed": 241,
-    "unknown": 709
+    "unknown": 708
   },
-  "domestic_mx_override": 204,
-  "bounce_candidates": 126,
+  "domestic_mx_override": 205,
+  "bounce_candidates": 127,
   "bounce_by_provider": {
     "pa-contractor-private": 21,
-    "independent": 71,
+    "independent": 72,
     "ovh": 1,
     "aruba": 23,
     "microsoft": 9,
@@ -42,7 +42,7 @@
   },
   "bounce_by_jurisdiction": {
     "domestic": 36,
-    "foreign": 45,
+    "foreign": 46,
     "unknown": 45
   },
   "provider_confidence": {
