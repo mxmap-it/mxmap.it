@@ -1,5 +1,5 @@
 {
-  "total": 22937,
+  "total": 22939,
   "average_score": 80.6,
   "high_confidence_pct": 73.9,
   "quality_passed": false,
@@ -3650,11 +3650,12 @@
     },
     "IT-C14-cdpi_060": {
       "name": "Ordine dei Periti Industriali e dei Periti Industriali Laureati della provincia di Frosinone",
-      "provider": "seeweb",
-      "domain": "perindfr.it",
-      "confidence": 70,
+      "provider": "aruba",
+      "domain": "pec.cnpi.it",
+      "confidence": 90,
       "flags": [
-        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -23255,17 +23256,6 @@
         "provider_classified"
       ]
     },
-    "IT-C17-fenpe": {
-      "name": "Fondazione Ente Nazionale di Previdenza Ed Assistenza per gli Psicologi",
-      "provider": "microsoft",
-      "domain": "enpap.it",
-      "confidence": 73,
-      "flags": [
-        "spf_softfail",
-        "provider_classified",
-        "autodiscover_confirms"
-      ]
-    },
     "IT-C17-fnplsam": {
       "name": "Fondo Nazionale di Previdenza per I Lavoratori di Spedizione Corrieri e Delle Agenzie Marittime Racc. e Mediatori Maritt.",
       "provider": "unknown",
@@ -23312,6 +23302,17 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
+      ]
+    },
+    "IT-C17G-fenpe": {
+      "name": "Fondazione Ente Nazionale di Previdenza Ed Assistenza per gli Psicologi",
+      "provider": "microsoft",
+      "domain": "enpap.it",
+      "confidence": 73,
+      "flags": [
+        "spf_softfail",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -120064,6 +120065,18 @@
         "provider_via_gateway_spf"
       ]
     },
+    "IT-L1-09Q4EJSK": {
+      "name": "Fondazione Teatro Città Livorno Carlo Goldoni",
+      "provider": "unknown",
+      "domain": "goldoniteatro.it",
+      "confidence": 78,
+      "flags": [
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_unknown",
+        "provider_via_gateway_spf"
+      ]
+    },
     "IT-L1-0B113W3L": {
       "name": "Istituto Regionale per il Credito Agevolato",
       "provider": "local-isp",
@@ -139088,6 +139101,17 @@
         "provider_classified"
       ]
     },
+    "IT-L33-VB00SGP5": {
+      "name": "ISTITUTO COMPRENSIVO \"C. SENATORE - M. D'UNGHERIA\"",
+      "provider": "pa-contractor-private",
+      "domain": "icsenatoremdu.it",
+      "confidence": 85,
+      "flags": [
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
+      ]
+    },
     "IT-L33-VBWL6VIO": {
       "name": "ISTITUTO SUPERIORE DI ISTRUZIONE SECONDARIA ENRICO CARUSO",
       "provider": "google",
@@ -141108,13 +141132,13 @@
     },
     "IT-L33-cpiapd": {
       "name": "Centro Provinciale Istruzione Adulti di Padova",
-      "provider": "google",
-      "domain": "cpiapadova.it",
-      "confidence": 93,
+      "provider": "istruzione-miur-tenant",
+      "domain": "cpiapadova.edu.it",
+      "confidence": 80,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -163471,13 +163495,12 @@
     },
     "IT-L33-istsc_boic82800e": {
       "name": "ISTITUTO COMPRENSIVO - IC DI OZZANO DELL'EMILIA",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icozzano.edu.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "icozzano.istruzioneer.it",
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -164058,13 +164081,13 @@
     },
     "IT-L33-istsc_bois01900x": {
       "name": "ISTITUTO SUPERIORE - I.I.S. ALDINI VALERIANI - SIRANI",
-      "provider": "google",
-      "domain": "avbo.it",
-      "confidence": 93,
+      "provider": "istruzione-miur-tenant",
+      "domain": "avbo.edu.it",
+      "confidence": 80,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -197055,7 +197078,7 @@
     "IT-L33-istsc_pcps02000t": {
       "name": "LICEO SCIENTIFICO - LS LORENZO RESPIGHI",
       "provider": "google",
-      "domain": "liceorespighi.edu.it",
+      "domain": "liceorespighi.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -197800,13 +197823,13 @@
     },
     "IT-L33-istsc_pdis003009": {
       "name": "IIS CATTANEO-MATTEI",
-      "provider": "istruzione-miur-tenant",
-      "domain": "cattaneo-mattei.edu.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "cattaneomattei.it",
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -200170,13 +200193,13 @@
     },
     "IT-L33-istsc_pnic82800x": {
       "name": "ISTITUTO COMPRENSIVO - IC MANIAGO",
-      "provider": "google",
-      "domain": "icmaniago.it",
-      "confidence": 53,
+      "provider": "istruzione-miur-tenant",
+      "domain": "icmaniago.edu.it",
+      "confidence": 80,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_mismatch",
+        "spf_strict",
+        "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -200338,13 +200361,12 @@
     },
     "IT-L33-istsc_pnis00900p": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - IS IPSIA L. ZANUSSI",
-      "provider": "istruzione-miur-tenant",
-      "domain": "isiszanussi.edu.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "isiszanussi.pn.it",
+      "confidence": 55,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "multiple_mx",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -201012,13 +201034,11 @@
     },
     "IT-L33-istsc_pric83500v": {
       "name": "ISTITUTO COMPRENSIVO - I. C. DI VIA BOCCHI 33 PARMA",
-      "provider": "istruzione-miur-tenant",
-      "domain": "icbocchi.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "icbocchi.istruzioneer.it",
+      "confidence": 50,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -201514,11 +201534,12 @@
     "IT-L33-istsc_psic837002": {
       "name": "ISTITUTO COMPRENSIVO URBINO \"VOLPONI-PASCOLI\"",
       "provider": "google",
-      "domain": "icvolponi.edu.it",
-      "confidence": 55,
+      "domain": "icurbino.edu.it",
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -211270,13 +211291,13 @@
     },
     "IT-L33-istsc_roic808005": {
       "name": "ISTITUTO COMPRENSIVO - POLESELLA",
-      "provider": "google",
-      "domain": "icpolesella.net.in",
-      "confidence": 93,
+      "provider": "istruzione-miur-tenant",
+      "domain": "icpolesella.edu.it",
+      "confidence": 80,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
+        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -218940,7 +218961,7 @@
     "IT-L33-istsc_tris00100e": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - NARNI I.I.S. SC. MAG. GEOM. GANDHI",
       "provider": "google",
-      "domain": "gandhinarni.edu.it",
+      "domain": "gandhinarni.it",
       "confidence": 73,
       "flags": [
         "multiple_mx",
@@ -226773,13 +226794,13 @@
     },
     "IT-L33-itetbg": {
       "name": "Istituto Tecnico Economico Tecnologico Bramante-Genga",
-      "provider": "istruzione-miur-tenant",
-      "domain": "itbramantegenga.edu.it",
-      "confidence": 80,
+      "provider": "google",
+      "domain": "itbramantegenga.it",
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
-        "multi_provider_spf:brevo+microsoft+regional-public",
         "provider_classified"
       ]
     },
@@ -239147,7 +239168,7 @@
     "IT-L37-F21ME6OU": {
       "name": "FLEGREA LAVORO SPA",
       "provider": "local-isp",
-      "domain": "flegrealavoro.com",
+      "domain": "flegrealavoro.portaletrasparenza.net",
       "confidence": 88,
       "flags": [
         "spf_softfail",
@@ -241728,10 +241749,11 @@
     },
     "IT-L37-UBE06MA1": {
       "name": "AZIENDA SPECIALE CONSORTILE AGROPOLI CILENTO SERVIZI",
-      "provider": "microsoft",
-      "domain": "comune.agropoli.sa.it",
-      "confidence": 93,
+      "provider": "ionos",
+      "domain": "agropolicilentoservizi.it",
+      "confidence": 98,
       "flags": [
+        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified",
@@ -242612,7 +242634,7 @@
     "IT-L37-ZV7OSJOH": {
       "name": "UNILAV SCPA",
       "provider": "aruba",
-      "domain": "unilavspa.it",
+      "domain": "unilavspa.portaletrasparenza.net",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -253484,7 +253506,7 @@
     "IT-L44-cdbdb": {
       "name": "Consiglio di Bacino Dolomiti Bellunesi",
       "provider": "google",
-      "domain": "consigliobacinoidrico.belluno.it",
+      "domain": "provincia.belluno.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -262828,13 +262850,13 @@
     },
     "IT-SA-L5KDPNA8": {
       "name": "Fondazione Musei Civici di Venezia",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "visitmuve.it",
-      "confidence": 15,
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-SA-L88YA98S": {

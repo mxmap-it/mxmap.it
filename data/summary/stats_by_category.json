@@ -3,10 +3,10 @@
   {
    "cluster": "education",
    "label": "Istruzione (Scuole, Università, AFAM)",
-   "n": 8314,
-   "n_classified": 8255,
-   "isd": 21.85,
-   "cloud_act_pct": 77.8,
+   "n": 8315,
+   "n_classified": 8256,
+   "isd": 21.86,
+   "cloud_act_pct": 77.79,
    "sovereignty": [
     {
      "bucket": "Italia — Cloud sovrano",
@@ -17,8 +17,8 @@
     {
      "bucket": "Italia — Provider commerciali",
      "group": "ITA",
-     "count": 1684,
-     "pct": 20.4
+     "count": 1685,
+     "pct": 20.41
     },
     {
      "bucket": "Italia — Infrastruttura autonoma",
@@ -36,7 +36,7 @@
      "bucket": "USA (CLOUD Act)",
      "group": "EST",
      "count": 6422,
-     "pct": 77.8
+     "pct": 77.79
     },
     {
      "bucket": "Sconosciuto",
@@ -141,7 +141,7 @@
   {
    "cluster": "consortia",
    "label": "Consorzi, Unioni di Comuni, Comunità montane",
-   "n": 1429,
+   "n": 1430,
    "n_classified": 1173,
    "isd": 76.21,
    "cloud_act_pct": 23.53,
@@ -179,8 +179,8 @@
     {
      "bucket": "Sconosciuto",
      "group": "ND",
-     "count": 256,
-     "pct": 17.91
+     "count": 257,
+     "pct": 17.97
     }
    ]
   },
@@ -190,7 +190,7 @@
    "n": 1176,
    "n_classified": 1073,
    "isd": 52.19,
-   "cloud_act_pct": 46.97,
+   "cloud_act_pct": 46.88,
    "sovereignty": [
     {
      "bucket": "Italia — Cloud sovrano",
@@ -213,14 +213,14 @@
     {
      "bucket": "Altri provider esteri",
      "group": "EST",
-     "count": 9,
-     "pct": 0.84
+     "count": 10,
+     "pct": 0.93
     },
     {
      "bucket": "USA (CLOUD Act)",
      "group": "EST",
-     "count": 504,
-     "pct": 46.97
+     "count": 503,
+     "pct": 46.88
     },
     {
      "bucket": "Sconosciuto",
@@ -234,9 +234,9 @@
    "cluster": "procurement",
    "label": "Stazioni appaltanti",
    "n": 631,
-   "n_classified": 603,
-   "isd": 47.6,
-   "cloud_act_pct": 51.58,
+   "n_classified": 604,
+   "isd": 47.68,
+   "cloud_act_pct": 51.49,
    "sovereignty": [
     {
      "bucket": "Italia — Cloud sovrano",
@@ -248,13 +248,13 @@
      "bucket": "Italia — Provider commerciali",
      "group": "ITA",
      "count": 239,
-     "pct": 39.64
+     "pct": 39.57
     },
     {
      "bucket": "Italia — Infrastruttura autonoma",
      "group": "ITA",
-     "count": 46,
-     "pct": 7.63
+     "count": 47,
+     "pct": 7.78
     },
     {
      "bucket": "Altri provider esteri",
@@ -266,13 +266,13 @@
      "bucket": "USA (CLOUD Act)",
      "group": "EST",
      "count": 311,
-     "pct": 51.58
+     "pct": 51.49
     },
     {
      "bucket": "Sconosciuto",
      "group": "ND",
-     "count": 28,
-     "pct": 4.44
+     "count": 27,
+     "pct": 4.28
     }
    ]
   },
@@ -417,28 +417,28 @@
   {
    "cluster": "pension",
    "label": "Previdenza e casse",
-   "n": 146,
-   "n_classified": 132,
-   "isd": 50.76,
-   "cloud_act_pct": 49.24,
+   "n": 145,
+   "n_classified": 131,
+   "isd": 51.15,
+   "cloud_act_pct": 48.85,
    "sovereignty": [
     {
      "bucket": "Italia — Cloud sovrano",
      "group": "ITA",
      "count": 2,
-     "pct": 1.52
+     "pct": 1.53
     },
     {
      "bucket": "Italia — Provider commerciali",
      "group": "ITA",
      "count": 59,
-     "pct": 44.7
+     "pct": 45.04
     },
     {
      "bucket": "Italia — Infrastruttura autonoma",
      "group": "ITA",
      "count": 6,
-     "pct": 4.55
+     "pct": 4.58
     },
     {
      "bucket": "Altri provider esteri",
@@ -449,14 +449,14 @@
     {
      "bucket": "USA (CLOUD Act)",
      "group": "EST",
-     "count": 65,
-     "pct": 49.24
+     "count": 64,
+     "pct": 48.85
     },
     {
      "bucket": "Sconosciuto",
      "group": "ND",
      "count": 14,
-     "pct": 9.59
+     "pct": 9.66
     }
    ]
   },
@@ -689,7 +689,47 @@
      "pct": 5.88
     }
    ]
+  },
+  {
+   "cluster": "other",
+   "label": "Altre categorie",
+   "n": 1,
+   "n_classified": 1,
+   "isd": 0.0,
+   "cloud_act_pct": 100.0,
+   "sovereignty": [
+    {
+     "bucket": "Italia — Cloud sovrano",
+     "group": "ITA",
+     "count": 0,
+     "pct": 0.0
+    },
+    {
+     "bucket": "Italia — Provider commerciali",
+     "group": "ITA",
+     "count": 0,
+     "pct": 0.0
+    },
+    {
+     "bucket": "Italia — Infrastruttura autonoma",
+     "group": "ITA",
+     "count": 0,
+     "pct": 0.0
+    },
+    {
+     "bucket": "Altri provider esteri",
+     "group": "EST",
+     "count": 0,
+     "pct": 0.0
+    },
+    {
+     "bucket": "USA (CLOUD Act)",
+     "group": "EST",
+     "count": 1,
+     "pct": 100.0
+    }
+   ]
   }
  ],
- "generated": "2026-12-21T11:43:59Z"
+ "generated": "2026-12-22T11:18:04Z"
 }

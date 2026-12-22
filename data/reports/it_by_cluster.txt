@@ -1,25 +1,26 @@
 ====================================================================================================
 Italian PA — citizen-friendly cluster report
 ====================================================================================================
-Total classified IT entries: 22937
+Total classified IT entries: 22939
 Distinct clusters:           15
+Uncategorised entries:       1
 
 === Aggregate (all clusters) ===
   USA share:  40.1%
-    Google Workspace            6223  ( 27.1%)
-    Provider Italiano           5107  ( 22.3%)
-    Microsoft 365               2964  ( 12.9%)
-    Contractor PA privato       2389  ( 10.4%)
+    Google Workspace            6224  ( 27.1%)
+    Provider Italiano           5108  ( 22.3%)
+    Microsoft 365               2962  ( 12.9%)
+    Contractor PA privato       2390  ( 10.4%)
     Provider Italiano           1538  (  6.7%)
     Sconosciuto                 1312  (  5.7%)
     Cloud Italiano               893  (  3.9%)
-    Infrastruttura autonoma      841  (  3.7%)
-    istruzione-miur-tenant       805  (  3.5%)
+    Infrastruttura autonoma      842  (  3.7%)
+    istruzione-miur-tenant       804  (  3.5%)
     Provider Italiano            661  (  2.9%)
     ovh                           78  (  0.3%)
-    Provider Italiano             73  (  0.3%)
+    Provider Italiano             72  (  0.3%)
     hetzner                       30  (  0.1%)
-    ionos                          8  (  0.0%)
+    ionos                          9  (  0.0%)
     infomaniak                     6  (  0.0%)
     AWS                            5  (  0.0%)
     gandi                          2  (  0.0%)
@@ -57,14 +58,14 @@ Distinct clusters:           15
 ====================================================================================================
 ## Istruzione  (cluster: istruzione, viz=map)
 ====================================================================================================
-  N: 8314    USA share:  67.6%
+  N: 8315    USA share:  67.6%
   Scuole statali di ogni ordine e grado, università pubbliche, istituzioni AFAM (alta formazione artistica/musicale/coreutica), enti per il diritto allo studio universitario, consorzi interuniversitari di ricerca.
 
-    Google Workspace           5104  ( 61.4%)
+    Google Workspace           5105  ( 61.4%)
     Provider Italiano           810  (  9.7%)
-    istruzione-miur-tenant      805  (  9.7%)
+    istruzione-miur-tenant      804  (  9.7%)
     Microsoft 365               513  (  6.2%)
-    Contractor PA privato       460  (  5.5%)
+    Contractor PA privato       461  (  5.5%)
     Provider Italiano           380  (  4.6%)
     Infrastruttura autonoma     118  (  1.4%)
     Sconosciuto                  59  (  0.7%)
@@ -76,7 +77,7 @@ Distinct clusters:           15
     ionos                         1  (  0.0%)
 
   --- breakdown per Codice IPA ---
-    L33   N=8078   USA=67.7%   top: Google Workspace=5016, istruzione-miur-tenant=805, Provider Italiano=769
+    L33   N=8079   USA=67.7%   top: Google Workspace=5017, istruzione-miur-tenant=804, Provider Italiano=769
     L17   N=71     USA=88.7%   top: Google Workspace=34, Microsoft 365=29, Provider Italiano=5
     L43   N=105    USA=66.7%   top: Google Workspace=47, Provider Italiano=25, Microsoft 365=23
     L15   N=30     USA=36.7%   top: Provider Italiano=9, Microsoft 365=6, Google Workspace=5
@@ -130,7 +131,7 @@ Distinct clusters:           15
   N: 2018    USA share:  22.1%
   Federazioni nazionali, ordini, collegi e consigli professionali (Avvocati, Medici, Ingegneri, ecc.), Camere di Commercio Industria Artigianato e Agricoltura, Automobile Club federati ACI.
 
-    Provider Italiano           774  ( 38.4%)
+    Provider Italiano           775  ( 38.4%)
     Provider Italiano           338  ( 16.7%)
     Google Workspace            230  ( 11.4%)
     Microsoft 365               214  ( 10.6%)
@@ -139,14 +140,14 @@ Distinct clusters:           15
     Provider Italiano            67  (  3.3%)
     Contractor PA privato        64  (  3.2%)
     ovh                          44  (  2.2%)
-    Provider Italiano            24  (  1.2%)
+    Provider Italiano            23  (  1.1%)
     ionos                         5  (  0.2%)
     Cloud Italiano                2  (  0.1%)
     AWS                           2  (  0.1%)
     gandi                         1  (  0.0%)
 
   --- breakdown per Codice IPA ---
-    C14   N=1837   USA=16.0%   top: Provider Italiano=770, Provider Italiano=334, Microsoft 365=208
+    C14   N=1837   USA=16.0%   top: Provider Italiano=771, Provider Italiano=334, Microsoft 365=208
     L35   N=80     USA=73.8%   top: Google Workspace=57, Infrastruttura autonoma=10, Provider Italiano=4
     C13   N=101    USA=92.1%   top: Google Workspace=89, Microsoft 365=4, Contractor PA privato=2
 
@@ -260,11 +261,11 @@ Distinct clusters:           15
 ====================================================================================================
 ## Consorzi e Unioni di enti locali  (cluster: consorzi_unioni_locali, viz=table)
 ====================================================================================================
-  N: 1251    USA share:  20.6%
+  N: 1252    USA share:  20.6%
   Unioni di Comuni, Consorzi tra Amministrazioni Locali, Comunità Montane, Consorzi di Bacino Imbrifero Montano, altri Enti Locali, Commissari Straordinari Governativi, Agenzie Regionali e Provinciali per la Rappresentanza Negoziale.
 
     Provider Italiano           300  ( 24.0%)
-    Sconosciuto                 225  ( 18.0%)
+    Sconosciuto                 226  ( 18.1%)
     Contractor PA privato       151  ( 12.1%)
     Microsoft 365               140  ( 11.2%)
     Google Workspace            118  (  9.4%)
@@ -280,7 +281,7 @@ Distinct clusters:           15
     L36   N=176    USA=15.9%   top: Provider Italiano=54, Sconosciuto=28, Microsoft 365=19
     L12   N=164    USA=19.5%   top: Provider Italiano=39, Sconosciuto=34, Microsoft 365=18
     L24   N=49     USA=24.5%   top: Contractor PA privato=11, Provider Italiano=9, Microsoft 365=7
-    L1    N=355    USA=36.1%   top: Google Workspace=71, Sconosciuto=58, Microsoft 365=57
+    L1    N=356    USA=36.0%   top: Google Workspace=71, Sconosciuto=59, Microsoft 365=57
     L47   N=50     USA=30.0%   top: Sconosciuto=14, Microsoft 365=13, Provider Italiano=8
     L20   N=1      USA= 0.0%   top: Provider Italiano=1
 
@@ -308,10 +309,10 @@ Distinct clusters:           15
 ====================================================================================================
 ## Gestori di pubblici servizi  (cluster: gestori_pubblici_servizi, viz=table)
 ====================================================================================================
-  N: 1241    USA share:  42.8%
+  N: 1241    USA share:  42.7%
   Gestori di Pubblici Servizi (utility, trasporto, etc.), Società in Conto Economico Consolidato, Enti Pubblici Non Economici.
 
-    Microsoft 365               406  ( 32.7%)
+    Microsoft 365               405  ( 32.6%)
     Provider Italiano           305  ( 24.6%)
     Google Workspace            124  ( 10.0%)
     Provider Italiano           112  (  9.0%)
@@ -323,9 +324,10 @@ Distinct clusters:           15
     ovh                           9  (  0.7%)
     Provider Italiano             6  (  0.5%)
     AWS                           1  (  0.1%)
+    ionos                         1  (  0.1%)
 
   --- breakdown per Codice IPA ---
-    L37   N=1043   USA=41.4%   top: Microsoft 365=331, Provider Italiano=267, Google Workspace=100
+    L37   N=1043   USA=41.3%   top: Microsoft 365=330, Provider Italiano=267, Google Workspace=100
     S01   N=129    USA=52.7%   top: Microsoft 365=53, Provider Italiano=24, Google Workspace=15
     S01G  N=4      USA=100.0%   top: Microsoft 365=3, Google Workspace=1
     C3    N=65     USA=41.5%   top: Microsoft 365=19, Provider Italiano=14, Google Workspace=8
@@ -340,8 +342,8 @@ Distinct clusters:           15
     Provider Italiano           146  ( 23.1%)
     Google Workspace             84  ( 13.3%)
     Provider Italiano            50  (  7.9%)
-    Infrastruttura autonoma      46  (  7.3%)
-    Sconosciuto                  28  (  4.4%)
+    Infrastruttura autonoma      47  (  7.4%)
+    Sconosciuto                  27  (  4.3%)
     Provider Italiano            22  (  3.5%)
     Contractor PA privato        20  (  3.2%)
     ovh                           3  (  0.5%)
@@ -356,15 +358,20 @@ Distinct clusters:           15
 ====================================================================================================
 ## Previdenza e Assistenza Sociale  (cluster: previdenza_assistenza, viz=table)
 ====================================================================================================
-  N: 22    USA share:  63.6%
+  N: 21    USA share:  61.9%
   Enti di Previdenza ed Assistenza Sociale (privati e pubblici) in Conto Economico Consolidato.
 
-    Microsoft 365                14  ( 63.6%)
-    Infrastruttura autonoma       3  ( 13.6%)
-    Provider Italiano             2  (  9.1%)
-    Sconosciuto                   2  (  9.1%)
-    Provider Italiano             1  (  4.5%)
+    Microsoft 365                13  ( 61.9%)
+    Infrastruttura autonoma       3  ( 14.3%)
+    Provider Italiano             2  (  9.5%)
+    Sconosciuto                   2  (  9.5%)
+    Provider Italiano             1  (  4.8%)
 
   --- breakdown per Codice IPA ---
     C16   N=2      USA=50.0%   top: Microsoft 365=1, Infrastruttura autonoma=1
-    C17   N=20     USA=65.0%   top: Microsoft 365=13, Infrastruttura autonoma=2, Provider Italiano=2
+    C17   N=19     USA=63.2%   top: Microsoft 365=12, Infrastruttura autonoma=2, Provider Italiano=2
+
+====================================================================================================
+## UNCATEGORISED (categories not in any citizen cluster — bug?)
+====================================================================================================
+  C17G: 1
