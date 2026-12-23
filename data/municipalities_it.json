@@ -118155,7 +118155,9 @@
     "district": "Torino",
     "domain": "comune.villarfocchiardo.to.it",
     "osm_relation_id": 44154,
-    "domain_fallbacks": [],
+    "domain_fallbacks": [
+      "pec.comune.villarfocchiardo.to.it"
+    ],
     "ipa_codice_ipa": "c_m007",
     "ipa_codice_categoria": "L6",
     "ipa_codice_istat": "11128195",
@@ -155971,6 +155973,21 @@
     "domain_source": "sito_istituzionale"
   },
   {
+    "id": "IT-C14-U5A2QPW9",
+    "name": "ORDINE REGIONALE PROFESSIONE SANITARIA FISIOTERAPISTA DEL LAZIO",
+    "country": "IT",
+    "region": null,
+    "district": null,
+    "domain": "ofilazio.it",
+    "osm_relation_id": null,
+    "domain_fallbacks": [],
+    "ipa_codice_ipa": "U5A2QPW9",
+    "ipa_codice_categoria": "C14",
+    "ipa_codice_istat": null,
+    "ipa_codice_comune_istat": "058091",
+    "domain_source": "sito_istituzionale"
+  },
+  {
     "id": "IT-C14-WUYXOHHW",
     "name": "Ordine  interprovinciale  della  professione   sanitaria   di fisioterapista di Belluno, Treviso, Vicenza e Verona",
     "country": "IT",
@@ -159570,21 +159587,6 @@
     "domain_source": "sito_istituzionale"
   },
   {
-    "id": "IT-L1-09Q4EJSK",
-    "name": "Fondazione Teatro Città Livorno Carlo Goldoni",
-    "country": "IT",
-    "region": null,
-    "district": null,
-    "domain": "goldoniteatro.it",
-    "osm_relation_id": null,
-    "domain_fallbacks": [],
-    "ipa_codice_ipa": "09Q4EJSK",
-    "ipa_codice_categoria": "L1",
-    "ipa_codice_istat": null,
-    "ipa_codice_comune_istat": "049009",
-    "domain_source": "sito_istituzionale"
-  },
-  {
     "id": "IT-L1-0B113W3L",
     "name": "Istituto Regionale per il Credito Agevolato",
     "country": "IT",
@@ -163077,9 +163079,7 @@
     "district": null,
     "domain": "egrib.it",
     "osm_relation_id": null,
-    "domain_fallbacks": [
-      "pec.egrib.it"
-    ],
+    "domain_fallbacks": [],
     "ipa_codice_ipa": "egrib",
     "ipa_codice_categoria": "L1",
     "ipa_codice_istat": "30463816",
@@ -189813,7 +189813,7 @@
   },
   {
     "id": "IT-L33-icgl",
-    "name": "ISTITUTO COMPRENSIVO \"G.LEOPARDI - PARINI ROVIGLIANO\"",
+    "name": "ISTITUTO COMPRENSIVO LEOPARDI PARINI ROVIGLIANO",
     "country": "IT",
     "region": null,
     "district": null,
@@ -277516,7 +277516,7 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "lsvolta.it",
+    "domain": "lsvolta.edu.it",
     "osm_relation_id": null,
     "domain_fallbacks": [
       "istruzione.it"
@@ -281755,9 +281755,7 @@
     "district": null,
     "domain": "icgalicecivitavecchia.edu.it",
     "osm_relation_id": null,
-    "domain_fallbacks": [
-      "istruzione.it"
-    ],
+    "domain_fallbacks": [],
     "ipa_codice_ipa": "istsc_rmic8b900g",
     "ipa_codice_categoria": "L33",
     "ipa_codice_istat": null,

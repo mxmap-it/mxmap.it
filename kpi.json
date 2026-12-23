@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-22T11:53:53Z",
+  "generated_at": "2026-12-23T12:02:06Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
     "n_entities": 22939,
-    "n_with_mx": 22315,
+    "n_with_mx": 22313,
     "coverage_pct": 94.28
   },
   "indices": {
-    "isd": 53.19,
+    "isd": 53.2,
     "cloud_act_pct": 46.22,
-    "n_classified": 21627
+    "n_classified": 21626
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 9998,
+      "count": 9997,
       "pct": 43.6,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -30,7 +30,7 @@
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1312,
+      "count": 1313,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -38,13 +38,13 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9769,
+      "count": 9770,
       "pct": 42.6,
       "sovereignty": "it"
     },
     {
       "name": "Google Workspace",
-      "count": 6224,
+      "count": 6223,
       "pct": 27.1,
       "sovereignty": "extra_eu"
     },
@@ -56,7 +56,7 @@
     },
     {
       "name": "Sconosciuto",
-      "count": 1312,
+      "count": 1313,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
@@ -68,7 +68,7 @@
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 842,
+      "count": 841,
       "pct": 3.7,
       "sovereignty": "it"
     },
@@ -106,13 +106,13 @@
     },
     {
       "cluster": "Ordini professionali e Camere",
-      "n_entities": 2018,
+      "n_entities": 2019,
       "usa_pct": 22.1,
       "dominant_provider": "Provider Italiano"
     },
     {
       "cluster": "Consorzi e Unioni di enti locali",
-      "n_entities": 1430,
+      "n_entities": 1429,
       "usa_pct": 19.3,
       "dominant_provider": "Provider Italiano"
     },

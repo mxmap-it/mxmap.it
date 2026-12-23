@@ -2473,6 +2473,18 @@
         "autodiscover_confirms"
       ]
     },
+    "IT-C14-U5A2QPW9": {
+      "name": "ORDINE REGIONALE PROFESSIONE SANITARIA FISIOTERAPISTA DEL LAZIO",
+      "provider": "aruba",
+      "domain": "ofilazio.it",
+      "confidence": 83,
+      "flags": [
+        "spf_softfail",
+        "independent_mx_with_cloud_spf",
+        "provider_classified",
+        "autodiscover_confirms"
+      ]
+    },
     "IT-C14-WUYXOHHW": {
       "name": "Ordine  interprovinciale  della  professione   sanitaria   di fisioterapista di Belluno, Treviso, Vicenza e Verona",
       "provider": "aruba",
@@ -27604,13 +27616,13 @@
     },
     "IT-COM-001145": {
       "name": "Comune di Massello",
-      "provider": "independent",
-      "domain": "cert.ruparpiemonte.it",
-      "confidence": 80,
+      "provider": "unknown",
+      "domain": "comune.massello.to.it",
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-COM-001146": {
@@ -77199,7 +77211,7 @@
     "IT-COM-052009": {
       "name": "Comune di Chianciano Terme",
       "provider": "microsoft",
-      "domain": "comune.chianciano-terme.si.it",
+      "domain": "comune.chianciano-terme.siena.it",
       "confidence": 95,
       "flags": [
         "spf_strict",
@@ -77211,13 +77223,12 @@
     "IT-COM-052010": {
       "name": "Comune di Chiusdino",
       "provider": "unknown",
-      "domain": "comune.chiusdino.siena.it",
+      "domain": "comune.chiusdino.si.it",
       "confidence": 78,
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_unknown",
-        "provider_via_gateway_spf"
+        "provider_unknown"
       ]
     },
     "IT-COM-052011": {
@@ -77378,13 +77389,12 @@
     "IT-COM-052025": {
       "name": "Comune di Radicondoli",
       "provider": "unknown",
-      "domain": "comune.radicondoli.siena.it",
+      "domain": "comune.radicondoli.si.it",
       "confidence": 78,
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_unknown",
-        "provider_via_gateway_spf"
+        "provider_unknown"
       ]
     },
     "IT-COM-052026": {
@@ -90513,12 +90523,13 @@
     },
     "IT-COM-066093": {
       "name": "Comune di Scanno",
-      "provider": "aruba",
+      "provider": "unknown",
       "domain": "comune.scanno.aq.it",
-      "confidence": 68,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "IT-COM-066094": {
@@ -120065,18 +120076,6 @@
         "provider_via_gateway_spf"
       ]
     },
-    "IT-L1-09Q4EJSK": {
-      "name": "Fondazione Teatro Città Livorno Carlo Goldoni",
-      "provider": "unknown",
-      "domain": "goldoniteatro.it",
-      "confidence": 78,
-      "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_unknown",
-        "provider_via_gateway_spf"
-      ]
-    },
     "IT-L1-0B113W3L": {
       "name": "Istituto Regionale per il Credito Agevolato",
       "provider": "local-isp",
@@ -144443,7 +144442,7 @@
       ]
     },
     "IT-L33-icgl": {
-      "name": "ISTITUTO COMPRENSIVO \"G.LEOPARDI - PARINI ROVIGLIANO\"",
+      "name": "ISTITUTO COMPRENSIVO LEOPARDI PARINI ROVIGLIANO",
       "provider": "local-isp",
       "domain": "comprensivoleopardiparinirovigliano.edu.it",
       "confidence": 95,
@@ -176064,7 +176063,7 @@
     "IT-L33-istsc_fiis00700q": {
       "name": "ISTRUZIONE SECONDARIA SUPERIORE - ISTITUTO TECNICO AGRARIO STATALE",
       "provider": "google",
-      "domain": "agrariofirenze.eu",
+      "domain": "agrariofirenze.edu.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -204369,13 +204368,12 @@
     },
     "IT-L33-istsc_rcps030006": {
       "name": "LICEO SCIENTIFICO - L. S. A. VOLTA REGGIO CAL.",
-      "provider": "google",
-      "domain": "lsvolta.it",
-      "confidence": 93,
+      "provider": "aruba",
+      "domain": "lsvolta.edu.it",
+      "confidence": 80,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
+        "spf_strict",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
