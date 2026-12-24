@@ -1,20 +1,20 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "candidates": 3,
  "by_action": {
-  "accepted_none": 1,
-  "carried": 2
+  "carried": 2,
+  "expired": 1
  },
  "systemic": false,
  "entities": [
   {
-   "id": "IT-COM-066093",
-   "name": "Comune di Scanno",
-   "domain": "comune.scanno.aq.it",
-   "previous_provider": "aruba",
-   "mx_status": "none",
-   "action": "accepted_none",
-   "since": null
+   "id": "IT-COM-023003",
+   "name": "Comune di Angiari",
+   "domain": "comune.angiari.vr.it",
+   "previous_provider": "local-isp",
+   "mx_status": "ok",
+   "action": "carried",
+   "since": "2026-12-24"
   },
   {
    "id": "IT-COM-096004",
@@ -22,17 +22,17 @@
    "domain": "comune.biella.it",
    "previous_provider": "pa-contractor-private",
    "mx_status": "ok",
-   "action": "carried",
-   "since": "2026-12-17"
+   "action": "expired",
+   "since": null
   },
   {
-   "id": "IT-L2-arpa_laz",
-   "name": "Agenzia Regionale per la Protezione dell'Ambiente del Lazio",
-   "domain": "arpalazio.it",
-   "previous_provider": "aruba",
+   "id": "IT-L37-gsaspa",
+   "name": "Gran Sasso Acqua S.P.A.",
+   "domain": "gransassoacqua.it",
+   "previous_provider": "local-isp",
    "mx_status": "ok",
    "action": "carried",
-   "since": "2026-12-17"
+   "since": "2026-12-24"
   }
  ]
 }

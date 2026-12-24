@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-23T12:02:06Z",
+  "generated_at": "2026-12-24T12:28:51Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
     "n_entities": 22939,
-    "n_with_mx": 22313,
-    "coverage_pct": 94.28
+    "n_with_mx": 22310,
+    "coverage_pct": 94.26
   },
   "indices": {
-    "isd": 53.2,
-    "cloud_act_pct": 46.22,
-    "n_classified": 21626
+    "isd": 53.13,
+    "cloud_act_pct": 46.28,
+    "n_classified": 21623
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 9997,
+      "count": 10010,
       "pct": 43.6,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -25,12 +25,12 @@
       "label": "Europeo (non italiano)"
     },
     "it": {
-      "count": 11504,
-      "pct": 50.2,
+      "count": 11488,
+      "pct": 50.1,
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1313,
+      "count": 1316,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -38,37 +38,37 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9770,
-      "pct": 42.6,
+      "count": 9757,
+      "pct": 42.5,
       "sovereignty": "it"
     },
     {
       "name": "Google Workspace",
-      "count": 6223,
-      "pct": 27.1,
+      "count": 6231,
+      "pct": 27.2,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Microsoft 365",
-      "count": 3767,
+      "count": 3772,
       "pct": 16.4,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Sconosciuto",
-      "count": 1313,
+      "count": 1316,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
     {
       "name": "Cloud Italiano",
-      "count": 893,
+      "count": 892,
       "pct": 3.9,
       "sovereignty": "it"
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 841,
+      "count": 839,
       "pct": 3.7,
       "sovereignty": "it"
     },
@@ -95,13 +95,13 @@
     {
       "cluster": "Istruzione",
       "n_entities": 8315,
-      "usa_pct": 77.2,
+      "usa_pct": 77.3,
       "dominant_provider": "Google Workspace"
     },
     {
       "cluster": "Enti territoriali",
       "n_entities": 8006,
-      "usa_pct": 19.1,
+      "usa_pct": 19.2,
       "dominant_provider": "Provider Italiano"
     },
     {
@@ -113,13 +113,13 @@
     {
       "cluster": "Consorzi e Unioni di enti locali",
       "n_entities": 1429,
-      "usa_pct": 19.3,
+      "usa_pct": 19.5,
       "dominant_provider": "Provider Italiano"
     },
     {
       "cluster": "Gestori di pubblici servizi",
       "n_entities": 1176,
-      "usa_pct": 42.8,
+      "usa_pct": 42.9,
       "dominant_provider": "Microsoft 365"
     },
     {
@@ -191,6 +191,6 @@
   ],
   "confidence": {
     "mean": 0.8087,
-    "high_pct": 88.1
+    "high_pct": 88.0
   }
 }

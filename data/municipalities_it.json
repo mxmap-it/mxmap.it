@@ -7299,9 +7299,11 @@
     "country": "IT",
     "region": null,
     "district": null,
-    "domain": "comuneditortoli.it",
+    "domain": "comune.tortoli.og.it",
     "osm_relation_id": 40121,
-    "domain_fallbacks": [],
+    "domain_fallbacks": [
+      "comuneditortoli.it"
+    ],
     "ipa_codice_ipa": "c_a355",
     "ipa_codice_categoria": "L6",
     "ipa_codice_istat": "11116017",
@@ -118155,9 +118157,7 @@
     "district": "Torino",
     "domain": "comune.villarfocchiardo.to.it",
     "osm_relation_id": 44154,
-    "domain_fallbacks": [
-      "pec.comune.villarfocchiardo.to.it"
-    ],
+    "domain_fallbacks": [],
     "ipa_codice_ipa": "c_m007",
     "ipa_codice_categoria": "L6",
     "ipa_codice_istat": "11128195",
@@ -185239,6 +185239,23 @@
     "ipa_codice_categoria": "L33",
     "ipa_codice_istat": null,
     "ipa_codice_comune_istat": "089017",
+    "domain_source": "sito_istituzionale"
+  },
+  {
+    "id": "IT-L33-FGG8DHRO",
+    "name": "IC VALLE DEL BIDENTE",
+    "country": "IT",
+    "region": null,
+    "district": null,
+    "domain": "icvalbidente.edu.it",
+    "osm_relation_id": null,
+    "domain_fallbacks": [
+      "istruzione.it"
+    ],
+    "ipa_codice_ipa": "FGG8DHRO",
+    "ipa_codice_categoria": "L33",
+    "ipa_codice_istat": null,
+    "ipa_codice_comune_istat": "040009",
     "domain_source": "sito_istituzionale"
   },
   {
@@ -266066,23 +266083,6 @@
       "istruzione.it"
     ],
     "ipa_codice_ipa": "istsc_pcee00400c",
-    "ipa_codice_categoria": "L33",
-    "ipa_codice_istat": null,
-    "ipa_codice_comune_istat": "033032",
-    "domain_source": "sito_istituzionale"
-  },
-  {
-    "id": "IT-L33-istsc_pcee005008",
-    "name": "DIREZIONE DIDATTICA - CD QUINTO CIRCOLO",
-    "country": "IT",
-    "region": null,
-    "district": null,
-    "domain": "quintocircolopc.edu.it",
-    "osm_relation_id": null,
-    "domain_fallbacks": [
-      "istruzione.it"
-    ],
-    "ipa_codice_ipa": "istsc_pcee005008",
     "ipa_codice_categoria": "L33",
     "ipa_codice_istat": null,
     "ipa_codice_comune_istat": "033032",

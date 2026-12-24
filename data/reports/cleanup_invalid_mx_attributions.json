@@ -1,5 +1,5 @@
 {
-  "n_purged": 506,
+  "n_purged": 509,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -231,6 +231,17 @@
       "old_mx": "alt1.aspmx.l.google.com",
       "old_provider": "google",
       "old_reason": "MX record (alt1.aspmx.l.google.com, alt2.aspmx.l.google.com) matches Google"
+    },
+    {
+      "id": "IT-C14-cdpfg",
+      "name": "Collegio Dei Periti Industriali e Dei Periti Industriali Laureati della Provincia di Foggia",
+      "codice_ipa": "cdpfg",
+      "seed_domain": "peritindustriali-foggia.it",
+      "claimed_domain": "comune.foggia.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mx.arubamail.it",
+      "old_provider": "aruba",
+      "old_reason": "MX (mx.arubamail.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)"
     },
     {
       "id": "IT-C14-cdpi_020",
@@ -4468,6 +4479,17 @@
       "old_reason": "MX record (comune-civitavecchia-rm-it.mail.protection.outlook.com) matches Microsoft"
     },
     {
+      "id": "IT-L37-acpdp",
+      "name": "Associazione della Conferenza Permanente Dei Presidenti di Consiglio di Corso di Laurea Magistrale in Medicina e Chirurgia Delle Universita' Italiane",
+      "codice_ipa": "acpdp",
+      "seed_domain": "presidenti-medicina.it",
+      "claimed_domain": "comune.roma.it",
+      "reject_reason": "unrelated",
+      "old_mx": "comune-roma-it.mail.protection.outlook.com",
+      "old_provider": "microsoft",
+      "old_reason": "MX record (comune-roma-it.mail.protection.outlook.com) matches Microsoft"
+    },
+    {
       "id": "IT-L37-agtmsr",
       "name": "A.G.T. Multiservizi S.R.L.",
       "codice_ipa": "agtmsr",
@@ -4708,6 +4730,17 @@
       "old_mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
       "old_provider": "unknown",
       "old_reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+    },
+    {
+      "id": "IT-L37-csisp",
+      "name": "Consorzio Sviluppo Industriale Sud Pontino",
+      "codice_ipa": "csisp",
+      "seed_domain": "consorzioindustrialesudpontino.it",
+      "claimed_domain": "comune.gaeta.lt.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mx.comune.gaeta.lt.it",
+      "old_provider": "aruba",
+      "old_reason": "MX (mx.comune.gaeta.lt.it) on AS31034 (Aruba.it (IT)) -> aruba (ASN-based override)"
     },
     {
       "id": "IT-L37-dser",
