@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-24T12:28:51Z",
+  "generated_at": "2026-12-25T12:37:11Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
-    "n_entities": 22939,
-    "n_with_mx": 22310,
-    "coverage_pct": 94.26
+    "n_entities": 22940,
+    "n_with_mx": 22311,
+    "coverage_pct": 94.27
   },
   "indices": {
-    "isd": 53.13,
-    "cloud_act_pct": 46.28,
-    "n_classified": 21623
+    "isd": 53.12,
+    "cloud_act_pct": 46.29,
+    "n_classified": 21625
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 10010,
+      "count": 10013,
       "pct": 43.6,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -25,12 +25,12 @@
       "label": "Europeo (non italiano)"
     },
     "it": {
-      "count": 11488,
+      "count": 11487,
       "pct": 50.1,
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1316,
+      "count": 1315,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -38,7 +38,7 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9757,
+      "count": 9756,
       "pct": 42.5,
       "sovereignty": "it"
     },
@@ -50,25 +50,25 @@
     },
     {
       "name": "Microsoft 365",
-      "count": 3772,
-      "pct": 16.4,
+      "count": 3775,
+      "pct": 16.5,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Sconosciuto",
-      "count": 1316,
+      "count": 1315,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
     {
       "name": "Cloud Italiano",
-      "count": 892,
+      "count": 893,
       "pct": 3.9,
       "sovereignty": "it"
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 839,
+      "count": 838,
       "pct": 3.7,
       "sovereignty": "it"
     },
@@ -124,8 +124,8 @@
     },
     {
       "cluster": "Stazioni Appaltanti",
-      "n_entities": 631,
-      "usa_pct": 49.3,
+      "n_entities": 632,
+      "usa_pct": 49.4,
       "dominant_provider": "Microsoft 365"
     },
     {

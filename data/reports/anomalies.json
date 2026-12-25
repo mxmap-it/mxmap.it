@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24 12:28 UTC",
+ "generated_at": "2026-12-25 12:36 UTC",
  "country": "IT",
- "total_entities": 22939,
+ "total_entities": 22940,
  "anomalies_total": 1479,
  "anomalies_pct": 6.45,
  "by_type": {
   "no_mx": 629,
-  "gateway_no_primary": 687,
-  "low_confidence": 126,
+  "gateway_no_primary": 686,
+  "low_confidence": 127,
   "geo_unknown": 84
  },
  "by_type_label": {
@@ -17,15 +17,15 @@
   "low_confidence": "Bassa confidenza (<0,60)"
  },
  "by_provider": {
-  "unknown": 1316,
-  "independent": 100,
+  "unknown": 1315,
+  "independent": 101,
   "aruba": 23,
   "pa-contractor-private": 21,
   "microsoft": 16,
   "google": 2,
   "ovh": 1
  },
- "classified_but_anomalous": 163,
+ "classified_but_anomalous": 164,
  "entries": [
   {
    "name": "ISTITUTO COMPRENSIVO  SANTE GIUFFRIDA - DON LA MELA",
@@ -2270,7 +2270,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Arbus",
@@ -2798,7 +2798,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Cairo Montenotte",
@@ -2809,7 +2809,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Calderara di Reno",
@@ -3359,7 +3359,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Cavasso Nuovo",
@@ -4374,17 +4374,6 @@
    "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
-   "name": "Comune di Gerano",
-   "domain": "comune.gerano.rm.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "gateway_no_primary"
-   ],
-   "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
-   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
-  },
-  {
    "name": "Comune di Germagnano",
    "domain": "comune.germagnano.to.it",
    "provider": "unknown",
@@ -4580,7 +4569,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Lapedona",
@@ -4679,7 +4668,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Lozio",
@@ -6021,7 +6010,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Porcia",
@@ -7132,7 +7121,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "Comune di Schilpario",
@@ -7506,7 +7495,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Terlizzi",
@@ -7528,7 +7517,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Terzo di Aquileia",
@@ -8452,7 +8441,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "search engine returned 1 candidates; none yielded MX"
+   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
   },
   {
    "name": "Comune di Sesta Godano",
@@ -11675,7 +11664,7 @@
     "no_mx"
    ],
    "mx": null,
-   "reason": "all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 search engine)"
+   "reason": "search engine returned 1 candidates; none yielded MX"
   },
   {
    "name": "AZIENDA OSPEDALIERA SANTA CROCE E CARLE",
@@ -12538,17 +12527,6 @@
   {
    "name": "Provincia di Treviso",
    "domain": "provincia.treviso.it",
-   "provider": "unknown",
-   "confidence": 0.0,
-   "anomaly": [
-    "gateway_no_primary"
-   ],
-   "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
-   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
-  },
-  {
-   "name": "Provincia di Verona",
-   "domain": "provincia.vr.it",
    "provider": "unknown",
    "confidence": 0.0,
    "anomaly": [
@@ -14429,6 +14407,17 @@
    "reason": "cleared by is_legit gate: unrelated"
   },
   {
+   "name": "Provincia di Verona",
+   "domain": "web.provincia.vr.it",
+   "provider": "unknown",
+   "confidence": 0.0,
+   "anomaly": [
+    "gateway_no_primary"
+   ],
+   "mx": "mx-01-eu-west-1.prod.hydra.sophos.com",
+   "reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
+  },
+  {
    "name": "Consiglio Notarile Dei Distretti Riuniti di Forli' e Rimini",
    "domain": "webrun.notariato.it",
    "provider": "unknown",
@@ -15221,6 +15210,17 @@
    "reason": "MX (mail.comune.frabosasoprana.cn.it) is self-hosted"
   },
   {
+   "name": "Comune di Gerano",
+   "domain": "comune.gerano.rm.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.comune.gerano.rm.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
+  },
+  {
    "name": "Comune di Gradisca d'Isonzo",
    "domain": "comune.gradisca-d-isonzo.go.it",
    "provider": "independent",
@@ -15516,17 +15516,6 @@
    ],
    "mx": "mail.comune.torresina.cn.it",
    "reason": "MX (mail.comune.torresina.cn.it) is self-hosted"
-  },
-  {
-   "name": "Comune di Torrita Tiberina",
-   "domain": "comune.torritatiberina.rm.it",
-   "provider": "independent",
-   "confidence": 0.5,
-   "anomaly": [
-    "low_confidence"
-   ],
-   "mx": "mx.comune.torritatiberina.rm.it",
-   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
    "name": "Comune di Trisobbio",
@@ -15924,6 +15913,17 @@
    ],
    "mx": "mbox.provincia.padova.it",
    "reason": "MX (mbox.provincia.padova.it) is self-hosted"
+  },
+  {
+   "name": "Unione Montana Mombarone",
+   "domain": "um-mombarone.to.it",
+   "provider": "independent",
+   "confidence": 0.5,
+   "anomaly": [
+    "low_confidence"
+   ],
+   "mx": "mx.um-mombarone.to.it",
+   "reason": "riclassificato da aws: segnale cloud (tenant/DKIM) presente ma MX in entrata self-hosted domestico (il tenant cloud riflette uso Teams/Share"
   },
   {
    "name": "Unione Dei Comuni Antico Clanis",

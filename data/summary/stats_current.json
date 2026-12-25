@@ -1,32 +1,32 @@
 {
- "n_entities": 22939,
- "n_classified": 21623,
- "coverage_pct": 94.26,
+ "n_entities": 22940,
+ "n_classified": 21625,
+ "coverage_pct": 94.27,
  "mean_confidence": 0.8087,
- "isd": 53.13,
+ "isd": 53.12,
  "headline": {
-  "isd": 53.13,
-  "cloud_act_pct": 46.28,
-  "coverage_pct": 94.26,
-  "n_entities": 22939
+  "isd": 53.12,
+  "cloud_act_pct": 46.29,
+  "coverage_pct": 94.27,
+  "n_entities": 22940
  },
  "sovereignty": [
   {
    "bucket": "Italia — Cloud sovrano",
    "group": "ITA",
-   "count": 892,
+   "count": 893,
    "pct": 4.13
   },
   {
    "bucket": "Italia — Provider commerciali",
    "group": "ITA",
-   "count": 9757,
-   "pct": 45.12
+   "count": 9756,
+   "pct": 45.11
   },
   {
    "bucket": "Italia — Infrastruttura autonoma",
    "group": "ITA",
-   "count": 839,
+   "count": 838,
    "pct": 3.88
   },
   {
@@ -38,26 +38,26 @@
   {
    "bucket": "USA (CLOUD Act)",
    "group": "EST",
-   "count": 10008,
-   "pct": 46.28
+   "count": 10011,
+   "pct": 46.29
   },
   {
    "bucket": "Sconosciuto",
    "group": "ND",
-   "count": 1316,
-   "pct": 5.74
+   "count": 1315,
+   "pct": 5.73
   }
  ],
  "jurisdiction": [
   {
    "key": "domestic",
-   "count": 10353,
-   "pct": 45.13
+   "count": 10351,
+   "pct": 45.12
   },
   {
    "key": "foreign",
-   "count": 11630,
-   "pct": 50.7
+   "count": 11633,
+   "pct": 50.71
   },
   {
    "key": "mixed",
@@ -75,25 +75,25 @@
    "provider": "google",
    "display": "Google Workspace",
    "count": 6231,
-   "pct": 28.82
+   "pct": 28.81
   },
   {
    "provider": "aruba",
    "display": "Provider Italiano",
-   "count": 5107,
-   "pct": 23.62
+   "count": 5105,
+   "pct": 23.61
   },
   {
    "provider": "microsoft",
    "display": "Microsoft 365",
-   "count": 2967,
-   "pct": 13.72
+   "count": 2970,
+   "pct": 13.73
   },
   {
    "provider": "pa-contractor-private",
    "display": "Provider Italiano",
-   "count": 2386,
-   "pct": 11.03
+   "count": 2387,
+   "pct": 11.04
   },
   {
    "provider": "local-isp",
@@ -104,19 +104,19 @@
   {
    "provider": "unknown",
    "display": "Sconosciuto",
-   "count": 1316,
-   "pct": 5.74
+   "count": 1315,
+   "pct": 5.73
   },
   {
    "provider": "regional-public",
    "display": "Cloud Italiano",
-   "count": 892,
+   "count": 893,
    "pct": 4.13
   },
   {
    "provider": "independent",
    "display": "Infrastruttura autonoma",
-   "count": 839,
+   "count": 838,
    "pct": 3.88
   },
   {
@@ -181,13 +181,13 @@
   }
  ],
  "market": {
-  "top3_pct": 66.16,
-  "hhi": 1804.2
+  "top3_pct": 66.15,
+  "hhi": 1803.6
  },
  "confidence_bands": [
   {
    "band": "alta",
-   "count": 20195,
+   "count": 20197,
    "pct": 88.04
   },
   {
@@ -197,16 +197,16 @@
   },
   {
    "band": "bassa",
-   "count": 1365,
+   "count": 1364,
    "pct": 5.95
   }
  ],
  "signals": {
   "mx_pct": 97.26,
   "spf_pct": 87.99,
-  "dkim_pct": 17.09,
-  "gateway_pct": 14.99
+  "dkim_pct": 17.11,
+  "gateway_pct": 14.98
  },
- "generated": "2026-12-24T11:51:25Z",
+ "generated": "2026-12-25T11:38:34Z",
  "country": "IT"
 }

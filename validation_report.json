@@ -1,5 +1,5 @@
 {
-  "total": 22939,
+  "total": 22940,
   "average_score": 80.6,
   "high_confidence_pct": 73.9,
   "quality_passed": false,
@@ -25344,7 +25344,7 @@
     "IT-C8-csgp": {
       "name": "Centro Studi Giuridici e Politici",
       "provider": "google",
-      "domain": "alumbria.it",
+      "domain": "centrostudi.alumbria.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -25657,7 +25657,7 @@
     "IT-C8-isuc": {
       "name": "Istituto per La Storia dell'Umbria Contemporanea",
       "provider": "google",
-      "domain": "alumbria.it",
+      "domain": "isuc.alumbria.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
@@ -35791,7 +35791,7 @@
     "IT-COM-006002": {
       "name": "Comune di Albera Ligure",
       "provider": "independent",
-      "domain": "cert.ruparpiemonte.it",
+      "domain": "comune.alberaligure.al.it",
       "confidence": 80,
       "flags": [
         "spf_strict",
@@ -63538,14 +63538,15 @@
     },
     "IT-COM-025063": {
       "name": "Comune di Valle di Cadore",
-      "provider": "independent",
+      "provider": "pa-contractor-private",
       "domain": "comune.valledicadore.bl.it",
       "confidence": 93,
       "flags": [
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "IT-COM-025065": {
@@ -80893,15 +80894,12 @@
     },
     "IT-COM-058044": {
       "name": "Comune di Gerano",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "comune.gerano.rm.it",
-      "confidence": 85,
+      "confidence": 50,
       "flags": [
-        "multiple_mx",
-        "spf_strict",
-        "mx_spf_match",
-        "provider_unknown",
-        "provider_via_gateway_spf"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-COM-058045": {
@@ -81596,12 +81594,13 @@
     },
     "IT-COM-058106": {
       "name": "Comune di Torrita Tiberina",
-      "provider": "independent",
+      "provider": "aruba",
       "domain": "comune.torritatiberina.rm.it",
-      "confidence": 50,
+      "confidence": 55,
       "flags": [
         "no_spf",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-058107": {
@@ -81774,12 +81773,14 @@
     },
     "IT-COM-058122": {
       "name": "Comune di Fonte Nuova",
-      "provider": "independent",
-      "domain": "cert.fonte-nuova.it",
-      "confidence": 50,
+      "provider": "microsoft",
+      "domain": "comune.fontenuova.rm.it",
+      "confidence": 95,
       "flags": [
-        "no_spf",
-        "provider_classified"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "IT-COM-059001": {
@@ -122251,11 +122252,10 @@
     "IT-L1-azcv": {
       "name": "Azienda Calabria Verde",
       "provider": "aruba",
-      "domain": "calabriaverde.regione.calabria.it",
-      "confidence": 78,
+      "domain": "pec.calabriaverde.eu",
+      "confidence": 50,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -132749,14 +132749,12 @@
     },
     "IT-L18-ummto": {
       "name": "Unione Montana Mombarone",
-      "provider": "aruba",
+      "provider": "independent",
       "domain": "um-mombarone.to.it",
-      "confidence": 83,
+      "confidence": 50,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "IT-L18-ump": {
@@ -179678,10 +179676,10 @@
       "name": "ISTITUTO COMPRENSIVO - ICS A. VOLTA MANDELLO",
       "provider": "google",
       "domain": "icmandellolario.edu.it",
-      "confidence": 55,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -228643,7 +228641,7 @@
     "IT-L34-XQZEJ3XC": {
       "name": "arciconfraternita sant'angelo dei rossi",
       "provider": "aruba",
-      "domain": "arciconfraternitadeirossi.it",
+      "domain": "arciconfraternitadeiross.altervista.org",
       "confidence": 83,
       "flags": [
         "spf_softfail",
@@ -243760,7 +243758,7 @@
     "IT-L37-asaspa": {
       "name": "PLURES S.P.A.",
       "provider": "microsoft",
-      "domain": "aliaserviziambientali.it",
+      "domain": "plures.aliaserviziambientali.it",
       "confidence": 95,
       "flags": [
         "spf_strict",
@@ -254257,11 +254255,11 @@
     },
     "IT-L47-csdpcm": {
       "name": "Commissario Straordinario D.P.C.M. del 21 Gennaio 2011",
-      "provider": "aruba",
-      "domain": "pec.regione.campania.it",
-      "confidence": 88,
+      "provider": "microsoft",
+      "domain": "mitigazione-rischioidrogeologico.regione.campania.it",
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -257033,14 +257031,13 @@
     "IT-PRO-123395": {
       "name": "Provincia di Verona",
       "provider": "unknown",
-      "domain": "provincia.vr.it",
+      "domain": "web.provincia.vr.it",
       "confidence": 83,
       "flags": [
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_unknown",
-        "provider_via_gateway_spf"
+        "provider_unknown"
       ]
     },
     "IT-PRO-12537612": {
@@ -257915,7 +257912,7 @@
     "IT-PRO-7503982": {
       "name": "Provincia di Massa Carrara",
       "provider": "google",
-      "domain": "provincia.ms.it",
+      "domain": "portale.provincia.ms.it",
       "confidence": 90,
       "flags": [
         "spf_strict",
@@ -263011,11 +263008,11 @@
     },
     "IT-SA-MH8PWLTO": {
       "name": "Fondazione POL.I.S.",
-      "provider": "aruba",
-      "domain": "pec.regione.campania.it",
-      "confidence": 88,
+      "provider": "microsoft",
+      "domain": "fondazionepolis.regione.campania.it",
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -263426,6 +263423,17 @@
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
+      ]
+    },
+    "IT-SA-OMDN34HF": {
+      "name": "Agenzia Regionale Recupero Risorse S.p.A.",
+      "provider": "regional-public",
+      "domain": "arrr.it",
+      "confidence": 90,
+      "flags": [
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "IT-SA-OOIL1IO1": {
