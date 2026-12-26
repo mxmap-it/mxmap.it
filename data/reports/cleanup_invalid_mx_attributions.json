@@ -1,5 +1,5 @@
 {
-  "n_purged": 509,
+  "n_purged": 512,
   "items": [
     {
       "id": "IT-C1-m_pi",
@@ -44,6 +44,17 @@
       "old_mx": "comune-catanzaro-it.mail.protection.outlook.com",
       "old_provider": "microsoft",
       "old_reason": "MX record (comune-catanzaro-it.mail.protection.outlook.com) matches Microsoft"
+    },
+    {
+      "id": "IT-C14-GB6QL6FQ",
+      "name": "Ordine dei Dottori Agronomi e dei Dottori Forestali della Provincia di Pescara",
+      "codice_ipa": "gb6ql6fq",
+      "seed_domain": "ordinepescara.conaf.it",
+      "claimed_domain": "comune.pescara.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mx1.hc1174-38.eu.iphmx.com",
+      "old_provider": "unknown",
+      "old_reason": "MX is cisco-ironport gateway; no primary signal identifies the backend (gateway_no_primary)"
     },
     {
       "id": "IT-C14-M1GDRYTZ",
@@ -750,6 +761,17 @@
       "old_reason": "MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary)"
     },
     {
+      "id": "IT-C14-odafbr",
+      "name": "Ordine Dei Dottori Agronomi e Dei Dottori Forestali della Provincia di Brindisi",
+      "codice_ipa": "odafbr",
+      "seed_domain": "ordinebrindisi.conaf.it",
+      "claimed_domain": "comune.ostuni.br.it",
+      "reject_reason": "unrelated",
+      "old_mx": "mx.zimbraopen.it",
+      "old_provider": "pa-contractor-private",
+      "old_reason": "MX is zimbraopen mailbox host (Zimbra/Carbonio farm); mailboxes hosted at the vendor's farm"
+    },
+    {
       "id": "IT-C14-odafna",
       "name": "Federazione Regionale Degli Ordini Dei Dottori Agronomi e Dei Dottori Forestali della Campania",
       "codice_ipa": "odafna",
@@ -957,6 +979,17 @@
       "old_mx": "comune-vicenza.esvacloud.com",
       "old_provider": "unknown",
       "old_reason": "MX is libraesva gateway; no primary signal identifies the backend (gateway_no_primary)"
+    },
+    {
+      "id": "IT-C14-odft",
+      "name": "Ordine Dei Dottori Agronomi e Dei Dottori Forestali della Provincia di Torino",
+      "codice_ipa": "odft",
+      "seed_domain": "ordinetorino.conaf.it",
+      "claimed_domain": "comune.torino.it",
+      "reject_reason": "unrelated",
+      "old_mx": "comune-torino-it.mail.protection.outlook.com",
+      "old_provider": "microsoft",
+      "old_reason": "MX record (comune-torino-it.mail.protection.outlook.com) matches Microsoft"
     },
     {
       "id": "IT-C14-odmcd",
@@ -2472,9 +2505,9 @@
       "seed_domain": "montanacigno.com",
       "claimed_domain": "casacalendacomune.it",
       "reject_reason": "unrelated",
-      "old_mx": "alltheemails.com",
-      "old_provider": "independent",
-      "old_reason": "MX (alltheemails.com) is self-hosted"
+      "old_mx": "mail.h-email.net",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.h-email.net) hosted on Local ISP (Hetzner (DE))"
     },
     {
       "id": "IT-L12-CMMC",
@@ -2857,9 +2890,9 @@
       "seed_domain": "unionecastellodigerionecb.it",
       "claimed_domain": "casacalendacomune.it",
       "reject_reason": "unrelated",
-      "old_mx": "alltheemails.com",
-      "old_provider": "independent",
-      "old_reason": "MX (alltheemails.com) is self-hosted"
+      "old_mx": "mail.h-email.net",
+      "old_provider": "local-isp",
+      "old_reason": "MX (mail.h-email.net) hosted on Local ISP (Hetzner (DE))"
     },
     {
       "id": "IT-L18-uco",

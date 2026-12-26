@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:37:12Z",
+  "generated_at": "2026-12-26T11:50:46Z",
   "run_id": "2026-05-05",
   "edition": "dicembre 2026",
   "title": "Stato della sovranità digitale della posta elettronica della PA italiana",
@@ -13,8 +13,8 @@
       "findings": [
         "Il 46.29% delle PA usa provider extra-UE soggetti al CLOUD Act statunitense.",
         "I provider italiani restano la prima scelta (53.12%), ma frammentati.",
-        "Scarto tra controllo legale (53.12%) e collocazione tecnica dell'MX (domestico 45.12%): è esso stesso un segnale.",
-        "Settori più esposti al CLOUD Act: Istruzione 77.82% · Sanità 61.76% · Ricerca 56.72%.",
+        "Scarto tra controllo legale (53.12%) e collocazione tecnica dell'MX (domestico 45.14%): è esso stesso un segnale.",
+        "Settori più esposti al CLOUD Act: Istruzione 77.81% · Sanità 61.76% · Ricerca 56.72%.",
         "Divario territoriale: Molise guida la sovranità (ISD 73.73%), Friuli-Venezia Giulia è la più esposta al CLOUD Act (62.76%)."
       ],
       "metrics": [
@@ -32,7 +32,7 @@
         },
         {
           "label": "Copertura del dato",
-          "value": "94.27%"
+          "value": "94.26%"
         }
       ],
       "recommendations": [
@@ -62,7 +62,7 @@
           "key": "it",
           "label": "Italiano",
           "pct": 50.1,
-          "count": 11487
+          "count": 11486
         },
         {
           "key": "eu_non_it",
@@ -74,49 +74,49 @@
           "key": "extra_eu",
           "label": "Extra-UE (CLOUD Act)",
           "pct": 43.6,
-          "count": 10013
+          "count": 10012
         },
         {
           "key": "unknown",
           "label": "Sconosciuto",
           "pct": 5.7,
-          "count": 1315
+          "count": 1317
         }
       ],
       "top_providers": [
         {
           "name": "Provider Italiano",
-          "count": 9756,
+          "count": 9751,
           "pct": 42.5,
           "sovereignty": "it"
         },
         {
           "name": "Google Workspace",
-          "count": 6231,
-          "pct": 27.2,
+          "count": 6228,
+          "pct": 27.1,
           "sovereignty": "extra_eu"
         },
         {
           "name": "Microsoft 365",
-          "count": 3775,
+          "count": 3777,
           "pct": 16.5,
           "sovereignty": "extra_eu"
         },
         {
           "name": "Sconosciuto",
-          "count": 1315,
+          "count": 1317,
           "pct": 5.7,
           "sovereignty": "unknown"
         },
         {
           "name": "Cloud Italiano",
-          "count": 893,
+          "count": 894,
           "pct": 3.9,
           "sovereignty": "it"
         },
         {
           "name": "Infrastruttura autonoma",
-          "count": 838,
+          "count": 841,
           "pct": 3.7,
           "sovereignty": "it"
         },
@@ -142,28 +142,28 @@
       "jurisdiction": [
         {
           "key": "domestic",
-          "count": 10351,
-          "pct": 45.12
+          "count": 10354,
+          "pct": 45.14
         },
         {
           "key": "foreign",
-          "count": 11633,
-          "pct": 50.71
+          "count": 11629,
+          "pct": 50.69
         },
         {
           "key": "mixed",
-          "count": 243,
-          "pct": 1.06
+          "count": 242,
+          "pct": 1.05
         },
         {
           "key": "unknown",
-          "count": 713,
-          "pct": 3.11
+          "count": 715,
+          "pct": 3.12
         }
       ],
       "market": {
         "top3_pct": 66.15,
-        "hhi": 1803.6
+        "hhi": 1803.0
       }
     },
     {
@@ -174,20 +174,20 @@
         {
           "cluster": "Istruzione (Scuole, Università, AFAM)",
           "n_entities": 8315,
-          "usa_pct": 77.82,
-          "isd": 21.83
+          "usa_pct": 77.81,
+          "isd": 21.84
         },
         {
           "cluster": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
           "n_entities": 8006,
           "usa_pct": 20.73,
-          "isd": 78.93
+          "isd": 78.94
         },
         {
           "cluster": "Ordini professionali, Camere di commercio, ACI",
           "n_entities": 2019,
-          "usa_pct": 23.87,
-          "isd": 73.47
+          "usa_pct": 23.9,
+          "isd": 73.42
         },
         {
           "cluster": "Consorzi, Unioni di Comuni, Comunità montane",
@@ -271,7 +271,7 @@
       "spotlight": [
         {
           "cluster": "Istruzione (Scuole, Università, AFAM)",
-          "usa_pct": 77.82,
+          "usa_pct": 77.81,
           "n_entities": 8315
         },
         {
@@ -314,20 +314,20 @@
         {
           "regione": "Piemonte",
           "n": 2272,
-          "isd": 69.06,
-          "usa_pct": 30.67
+          "isd": 69.09,
+          "usa_pct": 30.64
+        },
+        {
+          "regione": "Sardegna",
+          "n": 903,
+          "isd": 66.13,
+          "usa_pct": 33.06
         },
         {
           "regione": "Calabria",
           "n": 925,
           "isd": 66.07,
           "usa_pct": 33.48
-        },
-        {
-          "regione": "Sardegna",
-          "n": 903,
-          "isd": 66.01,
-          "usa_pct": 33.18
         },
         {
           "regione": "Abruzzo",
@@ -356,8 +356,8 @@
         {
           "regione": "Campania",
           "n": 1915,
-          "isd": 54.63,
-          "usa_pct": 45.05
+          "isd": 54.57,
+          "usa_pct": 45.1
         },
         {
           "regione": "Toscana",
@@ -374,8 +374,8 @@
         {
           "regione": "Puglia",
           "n": 1221,
-          "isd": 47.32,
-          "usa_pct": 51.83
+          "isd": 47.28,
+          "usa_pct": 51.87
         },
         {
           "regione": "Umbria",
@@ -418,14 +418,14 @@
         {
           "macroarea": "Isole",
           "n": 2685,
-          "isd": 60.63,
-          "usa_pct": 38.9
+          "isd": 60.67,
+          "usa_pct": 38.86
         },
         {
           "macroarea": "Sud",
           "n": 5385,
-          "isd": 58.4,
-          "usa_pct": 41.04
+          "isd": 58.37,
+          "usa_pct": 41.07
         },
         {
           "macroarea": "Centro",
@@ -437,7 +437,7 @@
           "macroarea": "Nord",
           "n": 10853,
           "isd": 49.32,
-          "usa_pct": 50.09
+          "usa_pct": 50.08
         }
       ],
       "most_sovereign": {
@@ -469,7 +469,7 @@
       "id": "metodologia",
       "title": "Metodologia, limiti e dati aperti",
       "kind": "methodology",
-      "coverage_pct": 94.27,
+      "coverage_pct": 94.26,
       "mean_confidence": 0.8087,
       "limits": "IndicePA non è una base dati pulita da cui inferire in modo immediato e senza rielaborazioni i domini email (non-PEC) degli enti: la bonifica continua è una dipendenza funzionale core, tracciata in mxmap.it#2.",
       "license": "CC BY-SA 4.0"

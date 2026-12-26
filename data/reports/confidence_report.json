@@ -5,36 +5,36 @@
   "median": 0.9,
   "mean_nonzero": 0.858,
   "buckets": {
-    "0.90-1.00 (molto alta)": 12179,
-    "0.80-0.89 (alta)": 8018,
-    "0.60-0.79 (media)": 1301,
-    "0.00 (nulla / unknown)": 1315,
-    "0.01-0.59 (bassa)": 127
+    "0.90-1.00 (molto alta)": 12181,
+    "0.80-0.89 (alta)": 8013,
+    "0.60-0.79 (media)": 1300,
+    "0.00 (nulla / unknown)": 1317,
+    "0.01-0.59 (bassa)": 129
   },
   "rules": {
-    "mx_spf": 12179,
-    "dom_mx_spf": 2127,
+    "mx_spf": 12181,
+    "dom_mx_spf": 2128,
     "spf_gw": 291,
-    "mx_only": 5891,
-    "no_mx": 635,
+    "mx_only": 5885,
+    "no_mx": 636,
     "dkim_gw": 6,
-    "gateway_no_primary": 680,
+    "gateway_no_primary": 681,
     "fallback": 49,
-    "frgn_mx_spf": 786,
+    "frgn_mx_spf": 785,
     "dom_mx_only": 218,
-    "frgn_mx_only": 78
+    "frgn_mx_only": 80
   },
   "jurisdiction": {
-    "foreign": 11633,
-    "domestic": 10351,
-    "mixed": 243,
-    "unknown": 713
+    "foreign": 11629,
+    "domestic": 10354,
+    "mixed": 242,
+    "unknown": 715
   },
-  "domestic_mx_override": 206,
-  "bounce_candidates": 127,
+  "domestic_mx_override": 209,
+  "bounce_candidates": 129,
   "bounce_by_provider": {
     "pa-contractor-private": 21,
-    "independent": 72,
+    "independent": 74,
     "ovh": 1,
     "aruba": 23,
     "microsoft": 9,
@@ -42,7 +42,7 @@
   },
   "bounce_by_jurisdiction": {
     "domestic": 36,
-    "foreign": 46,
+    "foreign": 48,
     "unknown": 45
   },
   "provider_confidence": {
@@ -51,13 +51,13 @@
     "local-isp": 0.801,
     "unknown": 0.0,
     "google": 0.871,
-    "aruba": 0.884,
+    "aruba": 0.885,
     "seeweb": 0.842,
     "pa-contractor-private": 0.744,
     "register-it": 0.8,
     "ovh": 0.894,
     "ionos": 0.9,
-    "regional-public": 0.867,
+    "regional-public": 0.866,
     "aws": 0.86,
     "gandi": 0.9,
     "zoho": 0.9,

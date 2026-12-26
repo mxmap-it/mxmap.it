@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-25T12:37:11Z",
+  "generated_at": "2026-12-26T11:50:45Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
   "totals": {
     "n_entities": 22940,
-    "n_with_mx": 22311,
-    "coverage_pct": 94.27
+    "n_with_mx": 22309,
+    "coverage_pct": 94.26
   },
   "indices": {
     "isd": 53.12,
     "cloud_act_pct": 46.29,
-    "n_classified": 21625
+    "n_classified": 21623
   },
   "sovereignty": {
     "extra_eu": {
-      "count": 10013,
+      "count": 10012,
       "pct": 43.6,
       "label": "Extra-UE (CLOUD Act)"
     },
@@ -25,12 +25,12 @@
       "label": "Europeo (non italiano)"
     },
     "it": {
-      "count": 11487,
+      "count": 11486,
       "pct": 50.1,
       "label": "Italiano"
     },
     "unknown": {
-      "count": 1315,
+      "count": 1317,
       "pct": 5.7,
       "label": "Sconosciuto"
     }
@@ -38,37 +38,37 @@
   "top_providers": [
     {
       "name": "Provider Italiano",
-      "count": 9756,
+      "count": 9751,
       "pct": 42.5,
       "sovereignty": "it"
     },
     {
       "name": "Google Workspace",
-      "count": 6231,
-      "pct": 27.2,
+      "count": 6228,
+      "pct": 27.1,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Microsoft 365",
-      "count": 3775,
+      "count": 3777,
       "pct": 16.5,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Sconosciuto",
-      "count": 1315,
+      "count": 1317,
       "pct": 5.7,
       "sovereignty": "unknown"
     },
     {
       "name": "Cloud Italiano",
-      "count": 893,
+      "count": 894,
       "pct": 3.9,
       "sovereignty": "it"
     },
     {
       "name": "Infrastruttura autonoma",
-      "count": 838,
+      "count": 841,
       "pct": 3.7,
       "sovereignty": "it"
     },

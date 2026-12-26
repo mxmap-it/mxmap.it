@@ -1,19 +1,20 @@
 # Work queue
 
-Generated 2026-12-25 by `scripts/build_queue.py` from the current data — do not edit by hand.
+Generated 2026-12-26 by `scripts/build_queue.py` from the current data — do not edit by hand.
 Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/README.md`.
 
 | Type | What | Open | Claimed | Evidence submitted | Done |
 |---|---|---:|---:|---:|---:|
-| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 635 | 0 | 0 | 0 |
-| `IT-BACKEND` | Find public evidence of the mailbox provider behind a security gateway | 680 | 0 | 0 | 0 |
-| `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 127 | 0 | 0 | 0 |
+| `IT-DOMAIN` | Find the official mail domain of an Italian PA entity with no MX | 636 | 0 | 0 | 0 |
+| `IT-BACKEND` | Find public evidence of the mailbox provider behind a security gateway | 681 | 0 | 0 | 0 |
+| `IT-VERIFY` | Verify a low-confidence classification (0 < confidence < 0.60) | 129 | 0 | 0 | 0 |
 | `EU-DOMAIN` | Document with an official source the mail domain of an EU security body | 114 | 0 | 0 | 0 |
 
 ## IT-DOMAIN — Find the official mail domain of an Italian PA entity with no MX
 
 | Task id | Entity | Country/region | Domain | Hint |
 |---|---|---|---|---|
+| `IT-DOMAIN:IT-C14-GB6QL6FQ` | Ordine dei Dottori Agronomi e dei Dottori Forestali della Provincia di | IT / Abruzzo | ordinepescara.conaf.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-ZMK7OVXU` | FEDERAZIONE REGIONALE DEI DOTTORI AGRONOMI E DEI DOTTORI FORESTALI DEL | IT / Abruzzo | federazioneabruzzo.conaf.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-apacp` | Albo Professionale Agrotecnici Collegio di Pescara | IT / Abruzzo | agrotecnicipescara.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-cdpappt` | Collegio Dei Periti Agrari e Dei Periti Agrari Laureati Delle Province | IT / Abruzzo | peritiagrariascolipescarateramo.it | cleared by is_legit gate: unrelated |
@@ -22,11 +23,10 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-C14-odadfch` | Ordine Dottori Agronomi e Dottori Forestali della Provincia di Chieti | IT / Abruzzo | ordinechieti.conaf.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-odopla` | Ordine Delle Ostetriche della Provincia di L'Aquila | IT / Abruzzo | ordineostetricheaq.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C7-nscm` | Nuova Scuola Comunale di Musica | IT / Abruzzo | scuolamusicamontesilvano.it | cleared by is_legit gate: unrelated |
-| `IT-DOMAIN:IT-COM-066009` | Comune di Barisciano | IT / Abruzzo | comunebarisciano.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
-| `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
-| `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | all strategies exhausted (S0 AOO/UO Tier-6, S1 PEC, S2 Wikidata, S3 scrape primary, S4 sea |
+| `IT-DOMAIN:IT-COM-066009` | Comune di Barisciano | IT / Abruzzo | comunebarisciano.it | search engine returned 1 candidates; none yielded MX |
+| `IT-DOMAIN:IT-COM-066015` | Comune di Campo di Giove | IT / Abruzzo | comune.campodigiove.aq.it | search engine returned 1 candidates; none yielded MX |
+| `IT-DOMAIN:IT-COM-066031` | Comune di Castelvecchio Subequo | IT / Abruzzo | castelvecchio-subequo.it | search engine returned 1 candidates; none yielded MX |
 | `IT-DOMAIN:IT-COM-066044` | Comune di Fossa | IT / Abruzzo | comunedifossa.it | cleared by is_legit gate: unrelated |
-| `IT-DOMAIN:IT-COM-066093` | Comune di Scanno | IT / Abruzzo | comune.scanno.aq.it | search engine returned 1 candidates; none yielded MX |
 | `IT-DOMAIN:IT-COM-066097` | Comune di Secinaro | IT / Abruzzo | secinaro.comnet-ra.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-067021` | Comune di Corropoli | IT / Abruzzo | comune.corropoli.te.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-COM-067023` | Comune di Crognaleto | IT / Abruzzo | comune.crognaleto.te.it | cleared by is_legit gate: unrelated |
@@ -54,7 +54,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-DOMAIN:IT-L37-fccsa` | Tribuzio Mobility Srl | IT / Abruzzo | farmacomcsa.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-L47-cslssaq` | Commissario Straordinario per La Sicurezza del Sistema Idrico del Gran | IT / Abruzzo | commissario.gransasso.gov.it | cleared by is_legit gate: unrelated |
 | `IT-DOMAIN:IT-C14-cdpid_ax` | Collegio Dei Periti Industriali e Dei Periti Industriali Laureati dell | IT / Basilicata | perindpotenza.it | cleared by is_legit gate: unrelated |
-| … | 595 more in tasks.jsonl | | | |
+| … | 596 more in tasks.jsonl | | | |
 
 ## IT-BACKEND — Find public evidence of the mailbox provider behind a security gateway
 
@@ -100,7 +100,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-BACKEND:IT-COM-037007` | Comune di Borgo Tossignano | IT / Emilia-Romagna | comune.borgotossignano.bo.it | MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary) |
 | `IT-BACKEND:IT-COM-037009` | Comune di Calderara di Reno | IT / Emilia-Romagna | comune.calderaradireno.bo.it | MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary) |
 | `IT-BACKEND:IT-COM-037012` | Comune di Casalfiumanese | IT / Emilia-Romagna | comune.casalfiumanese.bo.it | MX is sophos gateway; no primary signal identifies the backend (gateway_no_primary) |
-| … | 640 more in tasks.jsonl | | | |
+| … | 641 more in tasks.jsonl | | | |
 
 ## IT-VERIFY — Verify a low-confidence classification (0 < confidence < 0.60)
 
@@ -146,7 +146,7 @@ Full list: `contrib/queue/tasks.jsonl`. How to claim and deliver: `contrib/READM
 | `IT-VERIFY:IT-COM-059020` | Comune di Prossedi | IT / Lazio | comune.prossedi.lt.it | MX (mail.global.frontbridge.com) is self-hosted |
 | `IT-VERIFY:IT-COM-060001` | Comune di Acquafondata | IT / Lazio | comune.acquafondata.fr.it | MX (mail.comune.acquafondata.fr.it) is self-hosted |
 | `IT-VERIFY:IT-L18-udcvt` | Unione Dei Comuni Valle del Tevere Soratte | IT / Lazio | santoreste.rm.gov.it | MX is sophos gateway; autodiscover points to aruba |
-| … | 87 more in tasks.jsonl | | | |
+| … | 89 more in tasks.jsonl | | | |
 
 ## EU-DOMAIN — Document with an official source the mail domain of an EU security body
 
